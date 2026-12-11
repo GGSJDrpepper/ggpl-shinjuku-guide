@@ -956,7 +956,7 @@ a {
 
 .event-card {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   align-items: stretch;
   position: relative;
@@ -1444,122 +1444,15 @@ a {
   line-height: 1.45;
 }
 
-.event-action {
-  display: grid;
-  place-items: center;
-  align-self: center;
-  min-width: 112px;
-  min-height: 48px;
-  padding: 0 14px;
-  border-radius: 8px;
-  background: var(--white);
-  color: var(--ink);
-  border: 1px solid var(--ink);
-  cursor: pointer;
-  font: inherit;
-  font-weight: 900;
-  text-align: center;
-  text-decoration: none;
-}
-
-.event-card:not(.event-card-fixed) .event-action {
-  min-height: 56px;
-  border-color: rgba(26, 23, 20, 0.2);
-  background: linear-gradient(180deg, var(--white), var(--accent-gold-wash));
-  box-shadow: 0 10px 20px rgba(46, 38, 30, 0.08);
-}
-
-.event-card:not(.event-card-fixed) .event-action:hover {
-  border-color: var(--accent-gold);
-  background: var(--accent-gold-wash);
-}
-
-.event-action:hover,
-.event-action:focus-visible {
-  background: var(--control-soft);
-}
-
-.is-dialog-open {
-  overflow: hidden;
-}
-
-.prize-dialog[hidden] {
-  display: none;
-}
-
-.prize-dialog {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: grid;
-  place-items: center;
-  padding: 24px;
-}
-
-.prize-dialog-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(21, 19, 15, 0.38);
-}
-
-.prize-dialog-panel {
-  position: relative;
-  z-index: 1;
-  width: min(760px, 100%);
-  max-height: min(820px, calc(100vh - 48px));
-  overflow: auto;
-  padding: 30px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--white);
-  box-shadow: var(--shadow);
-  outline: none;
-}
-
-.prize-dialog-close {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: var(--white);
-  color: var(--ink);
-  cursor: pointer;
-  font: inherit;
-  font-size: 24px;
-  line-height: 1;
-}
-
-.prize-dialog-body {
-  display: grid;
-  gap: 18px;
-}
-
-.prize-dialog-body .section-kicker {
-  margin: 0;
-}
-
-.prize-dialog-body h2 {
-  max-width: 92%;
-  margin: 0;
-  font-size: clamp(28px, 4vw, 42px);
-  line-height: 1.08;
-}
-
 .prize-breakdown {
   display: grid;
-  gap: 12px;
-  padding: 14px;
-  border: 1px solid var(--ink);
-  border-radius: 8px;
-  background: var(--white);
+  gap: 6px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
 }
 
-.prize-breakdown h3 {
+.prize-breakdown h4 {
   margin: 0;
   color: var(--ink);
   font-size: 18px;
@@ -1570,16 +1463,18 @@ a {
 .prize-rank-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 10px;
 }
 
 .prize-rank-card {
   display: grid;
-  gap: 8px;
-  padding: 12px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--control-soft);
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  padding-block: 6px;
+}
+
+.prize-rank-card + .prize-rank-card {
+  border-top: 1px solid var(--line);
 }
 
 .prize-rank-card strong {
@@ -1600,7 +1495,9 @@ a {
   display: grid;
   gap: 4px;
   margin: 0;
-  padding-left: 18px;
+  padding: 4px 0;
+  list-style: none;
+  overflow-wrap: anywhere;
 }
 
 .prize-rank-card li {
@@ -1608,29 +1505,6 @@ a {
   font-size: 15px;
   font-weight: 850;
   line-height: 1.45;
-}
-
-.prize-dialog-note {
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 750;
-  line-height: 1.6;
-}
-
-.prize-dialog-link {
-  justify-self: start;
-  display: inline-grid;
-  place-items: center;
-  min-height: 42px;
-  padding: 0 14px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--white);
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 900;
-  text-decoration: none;
 }
 
 .empty-state {
@@ -2062,19 +1936,6 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .prize-dialog {
-    padding: 14px;
-  }
-
-  .prize-dialog-panel {
-    max-height: calc(100vh - 28px);
-    padding: 22px;
-  }
-
-  .prize-dialog-body h2 {
-    max-width: 86%;
-    font-size: 26px;
-  }
 
   .cash-game-rate-grid {
     grid-template-columns: 1fr;

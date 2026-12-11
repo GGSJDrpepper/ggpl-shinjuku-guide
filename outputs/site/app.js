@@ -4979,8 +4979,6 @@ let currentCashGamePeriod = "day";
 let selectedDate = "";
 const fallbackRingEvents = fallbackEvents.filter((event) => event.category === "ring");
 let events = fallbackRingEvents;
-let openPrizeEventId = "";
-let lastPrizeTrigger = null;
 
 function textFor(value) {
   if (!value) return "";
@@ -5127,13 +5125,6 @@ function applyLanguage(lang) {
 
   renderGameIdGuide();
   renderEvents();
-  if (openPrizeEventId) {
-    const event = findEventById(openPrizeEventId);
-    const body = document.querySelector("#prize-dialog-body");
-    if (event && body) {
-      body.innerHTML = renderPrizeDialogContent(event);
-    }
-  }
 }
 
 function formatDate(dateValue) {
@@ -5429,52 +5420,10 @@ function renderPrizeBreakdown(details) {
 
   return `
     <section class="prize-breakdown" aria-label="${t("prizeBreakdownTitle")}">
-      <h3>${t("prizeBreakdownTitle")}</h3>
+      <h4>${t("prizeBreakdownTitle")}</h4>
       <div class="prize-rank-grid">${rows}</div>
     </section>
   `;
-}
-
-function findEventById(eventId) {
-  return events.find((event) => event.id === eventId);
-}
-
-function renderPrizeDialogContent(event) {
-  const title = textFor(event.title);
-
-  return `
-    <p class="section-kicker">${t("eventApply")}</p>
-    <h2 id="prize-dialog-title">${escapeHtml(title)}</h2>
-    ${renderPrizeBreakdown(event.prizeDetails)}
-  `;
-}
-
-function openPrizeDialog(eventId, trigger = null) {
-  const event = findEventById(eventId);
-  const dialog = document.querySelector("#prize-dialog");
-  const body = document.querySelector("#prize-dialog-body");
-  const panel = document.querySelector(".prize-dialog-panel");
-  if (!event || !dialog || !body || !panel) return;
-
-  openPrizeEventId = eventId;
-  lastPrizeTrigger = trigger || document.activeElement;
-  body.innerHTML = renderPrizeDialogContent(event);
-  dialog.hidden = false;
-  document.body.classList.add("is-dialog-open");
-  panel.focus();
-}
-
-function closePrizeDialog() {
-  const dialog = document.querySelector("#prize-dialog");
-  if (!dialog || dialog.hidden) return;
-
-  dialog.hidden = true;
-  document.body.classList.remove("is-dialog-open");
-  openPrizeEventId = "";
-  if (lastPrizeTrigger && typeof lastPrizeTrigger.focus === "function") {
-    lastPrizeTrigger.focus();
-  }
-  lastPrizeTrigger = null;
 }
 
 function renderEvents() {
@@ -5501,7 +5450,7 @@ function renderEvents() {
     : renderTournamentDateNav(dates);
 
   const cards = currentDateEvents
-    .map((event, index) => {
+    .map((event) => {
       const isTournament = event.category === "tournament";
       const isCashGame = event.category === "ring";
 
@@ -5517,8 +5466,6 @@ function renderEvents() {
 
       const label = isTournament ? event.game || "Tournament" : "";
       const description = textFor(event.description);
-      const eventActionId = event.id || `${event.category}-${event.date || "fixed"}-${event.start}-${index}`;
-      const hasPrizeDetails = Array.isArray(event.prizeDetails) && event.prizeDetails.length > 0;
       const metaItems = isTournament
         ? `
           ${requiredEventMeta(t("eventStartLate"), pairedValue(event.start, event.late))}
@@ -5547,8 +5494,8 @@ function renderEvents() {
             </div>
             ${!isTournament && description ? `<p>${description}</p>` : ""}
             ${metaItems ? `<dl class="event-meta">${metaItems}</dl>` : ""}
+            ${isTournament ? renderPrizeBreakdown(event.prizeDetails) : ""}
           </div>
-          ${!hasPrizeDetails ? "" : `<button class="event-action" type="button" data-prize-event-id="${escapeHtml(eventActionId)}">${t("eventApply")}</button>`}
         </article>
       `;
     })
@@ -5593,17 +5540,6 @@ document.querySelectorAll("[data-filter]").forEach((button) => {
 });
 
 document.addEventListener("click", (event) => {
-  const prizeDialogClose = event.target.closest("[data-prize-dialog-close]");
-  if (prizeDialogClose) {
-    closePrizeDialog();
-    return;
-  }
-
-  const prizeButton = event.target.closest("[data-prize-event-id]");
-  if (prizeButton) {
-    openPrizeDialog(prizeButton.dataset.prizeEventId, prizeButton);
-    return;
-  }
 
   const gameIdMoreButton = event.target.closest("[data-gameid-more]");
   if (gameIdMoreButton) {
@@ -5628,12 +5564,6 @@ document.addEventListener("click", (event) => {
       selectedDate = dates[nextIndex];
     }
     renderEvents();
-  }
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
-    closePrizeDialog();
   }
 });
 
