@@ -41,8 +41,8 @@
 公開ページのトーナメント情報は、GitHub ActionsがPokerGuildから自動取得します。
 
 - 自動更新: 日本時間の 00:00 / 06:00 / 12:00 / 18:00
-- 取得範囲: 実行日から直近14日分
-- 取得元: `https://pokerguild.jp/room?ik=4&tb=1`
+- 取得範囲: 実行日当日から14日先まで（日本時間）
+- 取得元: [PokerGuildの新宿店ページ](https://pokerguild.jp/en/clubs/goodgame-poker-live-shinjuku-ehd6s3) と各大会の詳細ページ
 - 取得内容: 開始時間、レイトレジスト、参加費、リエントリー、ゲーム種目、スタック、プライズ、順位別プライズ詳細
 - 反映先: `outputs/site/events.json` と `docs/events.json`
 - リングゲーム: 現在稼働卓は取得せず、日中・深夜の固定システムだけ表示

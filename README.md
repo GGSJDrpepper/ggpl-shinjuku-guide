@@ -26,7 +26,7 @@ When updating the site, copy `outputs/site` into `docs` before pushing to GitHub
 
 The public guide reads the latest published `docs/events.json` file. GitHub Actions refreshes the tournament data from PokerGuild four times per day: 00:00, 06:00, 12:00, and 18:00 in Japan time.
 
-The update script imports the upcoming GoodGame Poker Live Shinjuku tournaments from PokerGuild, including start time, late registration, entry, re-entry, starting stack, prize label, and ranked prize details when PokerGuild exposes them in the event detail page.
+The update script reads the next 14 days (plus today, Japan time) from the [PokerGuild Shinjuku club page](https://pokerguild.jp/en/clubs/goodgame-poker-live-shinjuku-ehd6s3). It uses individual tournament pages for re-entry and ranked prize details where published. Failed or empty imports leave the last published data intact. After the import the workflow requests a Pages build.
 
 The amusement cash game section is fixed store-rule data. It is not updated from the live ring-game table sheet.
 

@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: update-pokerguild-events
@@ -47,3 +48,9 @@ jobs:
           git add outputs/site/events.json docs/events.json
           git commit -m "Update PokerGuild tournament data"
           git push origin HEAD:main
+
+      # A push made with GITHUB_TOKEN does not trigger a branch-based Pages build.
+      - name: Request GitHub Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -9,18 +9,18 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
-import html
 import json
 import re
 import sys
 import urllib.request
-from html.parser import HTMLParser
 from pathlib import Path
+from collections.abc import Iterator
 from typing import Any
 
 
-ROOM_URL = "https://pokerguild.jp/room?ik=4&tb=1"
-TOURNAMENT_URL = "https://pokerguild.jp/tournament?ik={id}"
+ROOM_URL = "https://pokerguild.jp/en/clubs/goodgame-poker-live-shinjuku-ehd6s3"
+TOURNAMENT_URL = "https://pokerguild.jp/en/tournaments/{id}"
+CLUB_ID = "138"
 JST = dt.timezone(dt.timedelta(hours=9))
 
 
@@ -39,90 +39,6 @@ def fetch_text(url: str) -> str:
         return response.read().decode(charset, errors="replace")
 
 
-def clean_text(value: str) -> str:
-    value = re.sub(r"<br\s*/?>", "\n", value, flags=re.I)
-    value = re.sub(r"<[^>]+>", "", value)
-    value = html.unescape(value)
-    lines = [" ".join(line.split()) for line in value.replace("\xa0", " ").splitlines()]
-    return "\n".join(line for line in lines if line).strip()
-
-
-class ClassTextCollector(HTMLParser):
-    """Collect visible text from elements with selected CSS classes."""
-
-    def __init__(self, target_classes: set[str]):
-        super().__init__(convert_charrefs=True)
-        self.target_classes = target_classes
-        self.results: list[tuple[str, str]] = []
-        self._capture_class = ""
-        self._capture_depth = 0
-        self._buffer: list[str] = []
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if self._capture_class:
-            self._capture_depth += 1
-            if tag.lower() == "br":
-                self._buffer.append("\n")
-            return
-
-        classes = set()
-        for key, value in attrs:
-            if key == "class" and value:
-                classes.update(value.split())
-
-        matched = classes & self.target_classes
-        if matched:
-            self._capture_class = sorted(matched)[0]
-            self._capture_depth = 1
-            self._buffer = []
-
-    def handle_endtag(self, tag: str) -> None:
-        if not self._capture_class:
-            return
-
-        self._capture_depth -= 1
-        if self._capture_depth <= 0:
-            text = clean_text("".join(self._buffer))
-            if text:
-                self.results.append((self._capture_class, text))
-            self._capture_class = ""
-            self._capture_depth = 0
-            self._buffer = []
-
-    def handle_data(self, data: str) -> None:
-        if self._capture_class:
-            self._buffer.append(data)
-
-
-def yen_to_jpy(value: str) -> str:
-    match = re.search(r"([\d,]+)\s*円", value)
-    return f"{match.group(1)} JPY" if match else value
-
-
-def points_to_stack(value: str) -> str:
-    match = re.search(r"([\d,]+)\s*点", value)
-    return match.group(1) if match else ""
-
-
-def svg_time(block: str) -> str:
-    tokens = re.findall(r"svg_num_(?:bold|medium)_(\d|colon)_svg", block)
-    if not tokens:
-        return ""
-    return "".join(":" if token == "colon" else token for token in tokens[:5])
-
-
-def date_from_label(label: str, today: dt.date) -> dt.date | None:
-    match = re.search(r"(\d{2})\.(\d{2})", label)
-    if not match:
-        return None
-    month, day = map(int, match.groups())
-    try:
-        candidate = dt.date(today.year, month, day)
-    except ValueError:
-        return None
-    if candidate < today - dt.timedelta(days=180):
-        return dt.date(today.year + 1, month, day)
-    return candidate
 
 
 DETAIL_LANGS = (
@@ -276,69 +192,6 @@ TITLE_TRANSLATIONS = [
             "de": "JOPT Mega Satellite",
             "it": "JOPT Mega Satellite",
             "ptBR": "JOPT Mega Satellite",
-        },
-    ),
-]
-
-PRIZE_TRANSLATIONS = [
-    (
-        "SPADIE権利",
-        {
-            "en": "SPADIE ticket",
-            "ja": "SPADIE権利",
-            "zh": "SPADIE参赛资格",
-            "zhTW": "SPADIE參賽資格",
-            "zhHK": "SPADIE參賽資格",
-            "ko": "SPADIE 참가권",
-            "th": "SPADIE ticket",
-            "vi": "vé SPADIE",
-            "id": "tiket SPADIE",
-            "tl": "SPADIE ticket",
-            "es": "entrada SPADIE",
-            "fr": "ticket SPADIE",
-            "de": "SPADIE-Ticket",
-            "it": "ticket SPADIE",
-            "ptBR": "ticket SPADIE",
-        },
-    ),
-    (
-        "JOPT権利",
-        {
-            "en": "JOPT ticket",
-            "ja": "JOPT権利",
-            "zh": "JOPT参赛资格",
-            "zhTW": "JOPT參賽資格",
-            "zhHK": "JOPT參賽資格",
-            "ko": "JOPT 참가권",
-            "th": "JOPT ticket",
-            "vi": "vé JOPT",
-            "id": "tiket JOPT",
-            "tl": "JOPT ticket",
-            "es": "entrada JOPT",
-            "fr": "ticket JOPT",
-            "de": "JOPT-Ticket",
-            "it": "ticket JOPT",
-            "ptBR": "ticket JOPT",
-        },
-    ),
-    (
-        "戦国権利",
-        {
-            "en": "SENGOKU ticket",
-            "ja": "戦国権利",
-            "zh": "SENGOKU参赛资格",
-            "zhTW": "SENGOKU參賽資格",
-            "zhHK": "SENGOKU參賽資格",
-            "ko": "SENGOKU 참가권",
-            "th": "SENGOKU ticket",
-            "vi": "vé SENGOKU",
-            "id": "tiket SENGOKU",
-            "tl": "SENGOKU ticket",
-            "es": "entrada SENGOKU",
-            "fr": "ticket SENGOKU",
-            "de": "SENGOKU-Ticket",
-            "it": "ticket SENGOKU",
-            "ptBR": "ticket SENGOKU",
         },
     ),
 ]
@@ -546,24 +399,6 @@ def localized_title(title: str) -> dict[str, str]:
     return {lang: translate_title(title, lang) for lang in DETAIL_LANGS}
 
 
-def translate_prize(prize: str, lang: str) -> str:
-    translated = prize
-    for source, replacements in PRIZE_TRANSLATIONS:
-        translated = translated.replace(source, replacements.get(lang, source))
-    separator = {
-        "en": " / ",
-        "zh": "、",
-        "zhTW": "、",
-        "zhHK": "、",
-        "ko": " / ",
-    }.get(lang, "・")
-    return translated.replace("・", separator)
-
-
-def localized_prize(prize: str) -> dict[str, str]:
-    return {lang: translate_prize(prize, lang) for lang in DETAIL_LANGS}
-
-
 def translate_prize_detail_line(line: str, lang: str) -> str:
     value = " ".join(line.split())
     if lang == "ja":
@@ -595,33 +430,6 @@ def localized_prize_detail_lines(lines: list[str]) -> dict[str, list[str]]:
         lang: [translate_prize_detail_line(line, lang) for line in lines if line.strip()]
         for lang in DETAIL_LANGS
     }
-
-
-def parse_prize_details(detail_html: str) -> list[dict[str, Any]]:
-    collector = ClassTextCollector({"ggsj-contract-rank", "ggsj-contract-content"})
-    collector.feed(detail_html)
-
-    details: list[dict[str, Any]] = []
-    pending_rank = ""
-    for class_name, text in collector.results:
-        if class_name == "ggsj-contract-rank":
-            pending_rank = text
-            continue
-
-        if class_name != "ggsj-contract-content" or not pending_rank:
-            continue
-
-        lines = [line for line in text.splitlines() if line.strip()]
-        if lines:
-            details.append(
-                {
-                    "rank": pending_rank,
-                    "items": localized_prize_detail_lines(lines),
-                }
-            )
-        pending_rank = ""
-
-    return details
 
 
 def localized_description(prize: dict[str, str], end_time: str = "") -> dict[str, str]:
@@ -731,106 +539,6 @@ def localized_description(prize: dict[str, str], end_time: str = "") -> dict[str
     return descriptions
 
 
-def row_map_from_detail(detail_html: str) -> dict[str, str]:
-    rows: dict[str, str] = {}
-    for th, td in re.findall(
-        r"<tr[^>]*>\s*<th[^>]*>(.*?)</th>\s*<td[^>]*>(.*?)</td>\s*</tr>",
-        detail_html,
-        flags=re.S,
-    ):
-        key = clean_text(th)
-        value = clean_text(td)
-        if key:
-            rows[key] = value
-    return rows
-
-
-def parse_detail(detail_html: str) -> dict[str, str]:
-    rows = row_map_from_detail(detail_html)
-    title_match = re.search(r'<h1 class="panel_title">(.*?)</h1>', detail_html, flags=re.S)
-    title = clean_text(title_match.group(1)) if title_match else ""
-    entry = rows.get("エントリ", "")
-    re_entry = rows.get("リエントリ", "")
-    return {
-        "title": title,
-        "date": rows.get("開催日", "").replace(".", "-"),
-        "start": rows.get("開始時間", ""),
-        "late": rows.get("受付締切", ""),
-        "end": rows.get("終了予定", ""),
-        "entry": yen_to_jpy(entry),
-        "reEntry": yen_to_jpy(re_entry),
-        "game": rows.get("ゲーム", ""),
-        "prize": rows.get("プライズ", ""),
-        "stack": points_to_stack(entry) or points_to_stack(re_entry),
-    }
-
-
-def split_room_boards(room_html: str) -> list[str]:
-    section_match = re.search(
-        r'<section class="list tournament_list">(.*?)(?:<section class="tab_game"|</article>)',
-        room_html,
-        flags=re.S,
-    )
-    section = section_match.group(1) if section_match else room_html
-    return re.split(r'<div class="list_item_board">', section)[1:]
-
-
-def parse_room_list(room_html: str, today: dt.date, days: int) -> list[dict[str, str]]:
-    current_date: dt.date | None = None
-    end_date = today + dt.timedelta(days=days)
-    events: list[dict[str, str]] = []
-
-    for board in split_room_boards(room_html):
-        date_match = re.search(
-            r'<div class="list_label_date[^>]*>.*?<label class="label_text">(.*?)</label>',
-            board,
-            flags=re.S,
-        )
-        if date_match:
-            current_date = date_from_label(clean_text(date_match.group(1)), today)
-
-        if (
-            current_date is None
-            or current_date < today
-            or current_date > end_date
-            or 'class="list_item"' not in board
-        ):
-            continue
-
-        item_key = re.search(r'<div class="list_item"[^>]*data-itemkey="(\d+)"', board)
-        title = re.search(r'<div class="item_main_title">(.*?)</div>', board, flags=re.S)
-        price = re.search(r'<div class="item_icon_price_text">(.*?)</div>', board, flags=re.S)
-        labels = [clean_text(label) for label in re.findall(r'<div class="label">(.*?)</div>', board, flags=re.S)]
-
-        before_main = board.split('<div class="item_main">', 1)[0]
-        open_block = before_main.split('<div class="item_time_due"', 1)[0]
-        due_block = before_main.split('<div class="item_time_due"', 1)[1] if '<div class="item_time_due"' in before_main else ""
-
-        key = item_key.group(1) if item_key else ""
-        raw_title = clean_text(title.group(1)) if title else "Tournament"
-        prize = labels[1] if len(labels) > 1 else ""
-
-        events.append(
-            {
-                "id": key or re.sub(r"\W+", "-", raw_title).strip("-").lower(),
-                "category": "tournament",
-                "date": current_date.isoformat(),
-                "start": svg_time(open_block),
-                "late": svg_time(due_block),
-                "titleText": raw_title,
-                "entry": f"{clean_text(price.group(1))} JPY" if price else "",
-                "reEntry": "",
-                "addon": "",
-                "game": labels[0] if labels else "",
-                "stack": "",
-                "prize": prize,
-                "link": TOURNAMENT_URL.format(id=key) if key else ROOM_URL,
-            }
-        )
-
-    return events
-
-
 def detail_html_for(event_id: str, detail_dir: Path | None, fetch_details: bool) -> str:
     if detail_dir:
         for name in (
@@ -848,21 +556,105 @@ def detail_html_for(event_id: str, detail_dir: Path | None, fetch_details: bool)
     return fetch_text(TOURNAMENT_URL.format(id=event_id))
 
 
+def page_data_values(page: str, key: str) -> Iterator[Any]:
+    decoder = json.JSONDecoder()
+    # The public pages embed their data in JSON-encoded Next.js stream chunks.
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)</script>', page)
+    if not chunks:
+        raise ValueError("PokerGuild page data was not found")
+    payload = "".join(json.loads(chunk) for chunk in chunks)
+    for match in re.finditer(r'"' + re.escape(key) + r'":(?=[{\[])', payload):
+        yield decoder.raw_decode(payload, match.end())[0]
+
+
+def schedule_time(value: str | None) -> str:
+    return dt.datetime.fromisoformat(value).strftime("%H:%M") if value else ""
+
+
+def club_tournaments(page: str, today: dt.date, days: int) -> list[dict[str, Any]]:
+    for items in page_data_values(page, "tournaments"):
+        if not isinstance(items, list) or not items or "tournament_no" not in items[0]:
+            continue
+        events = {}
+        for item in items:
+            if not item["start_time"] or item["status_label"] in {"CANCELED", "CANCELLED"}:
+                continue
+            day = dt.datetime.fromisoformat(item["start_time"]).date()
+            if not today <= day <= today + dt.timedelta(days=days):
+                continue
+            event_id = item["tournament_no"]
+            if not re.fullmatch(r"T\d+", event_id or "") or not (item["name_ja"] or item["name"]):
+                raise ValueError(f"Invalid PokerGuild tournament on {day}")
+            events[event_id] = {
+                "id": event_id,
+                "date": day.isoformat(),
+                "start": schedule_time(item["start_time"]),
+                "late": schedule_time(item["registration_close_time"]),
+                "end": schedule_time(item["end_time"]),
+                "titleText": item["name_ja"] or item["name"],
+                "entry": f"{item['buy_in']:,} JPY" if item["buy_in"] is not None else "",
+                "stack": f"{item['starting_stack']:,}" if item["starting_stack"] else "",
+                "description": item["description"] or "",
+                "link": TOURNAMENT_URL.format(id=event_id),
+            }
+        return list(events.values())
+    raise ValueError("PokerGuild club tournament list was not found")
+
+
+def club_prize_details(description: str) -> list[dict[str, Any]]:
+    # Only rank groups in the published player-contract section count as prizes.
+    heading = re.search(r"【\s*選手契約想定\s*】[^\n]*\n", description)
+    if not heading:
+        return []
+    body = re.split(r"※|【", description[heading.end():], maxsplit=1)[0]
+    ranks: dict[str, list[str]] = {}
+    rank = ""
+    for raw in body.splitlines():
+        line = raw.strip().strip("*").strip()
+        if not line:
+            continue
+        match = re.fullmatch(r"(\d+)位(?:\s*[:：]?\s*(.*))?|上位\s*(\d+)名\s*(?:選出)?", line)
+        if match:
+            rank = match[1] or f"Top {match[3]}"
+            ranks.setdefault(rank, [])
+            if not match[2]:
+                continue
+            line = match[2]
+        if rank:
+            ranks[rank].append(line)
+    return [
+        {"rank": rank, "items": localized_prize_detail_lines(lines)}
+        for rank, lines in sorted(ranks.items(), key=lambda row: (not row[0].isdigit(), int(row[0].split()[-1])))
+        if lines
+    ]
+
+
 def enrich_with_details(
-    events: list[dict[str, str]],
+    events: list[dict[str, Any]],
     detail_dir: Path | None,
     fetch_details: bool,
 ) -> list[dict[str, Any]]:
     enriched: list[dict[str, Any]] = []
     for event in events:
         detail_html = detail_html_for(event["id"], detail_dir, fetch_details)
-        detail = parse_detail(detail_html) if detail_html else {}
-
-        title = detail.get("title") or event["titleText"]
-        prize = detail.get("prize") or event.get("prize", "")
-        prize_by_lang = localized_prize(prize)
-        end_time = detail.get("end", "")
-        prize_details = parse_prize_details(detail_html) if detail_html else []
+        detail = next(
+            (value for value in page_data_values(detail_html, "detail")
+             if isinstance(value, dict) and value.get("id") == event["id"] and value.get("clubId") == CLUB_ID),
+            {},
+        ) if detail_html else {}
+        if detail_html and not detail:
+            raise ValueError(f"PokerGuild details did not match {event['id']} and club {CLUB_ID}")
+        fees = detail.get("fees", {})
+        reentry = fees.get("reentry")
+        reentry_fee = reentry.get("fee", "") if isinstance(reentry, dict) else ""
+        if reentry_fee.startswith("¥"):
+            reentry_fee = f"{reentry_fee[1:]} JPY"
+        prize_details = club_prize_details(detail.get("announcementText") or event["description"])
+        prize_lines = [line for row in prize_details for line in row["items"]["ja"]]
+        prize_labels = [name for name in ("JG Free", "JOPT", "SPADIE", "SENGOKU")
+                        if any(name.casefold() in line.casefold() for line in prize_lines)]
+        prize_by_lang = dict.fromkeys(DETAIL_LANGS, " / ".join(prize_labels))
+        end_time = event["end"]
 
         enriched.append(
             {
@@ -870,16 +662,16 @@ def enrich_with_details(
                 "source": "PokerGuild",
                 "sourceId": event["id"],
                 "category": "tournament",
-                "date": detail.get("date") or event["date"],
-                "start": detail.get("start") or event["start"],
-                "late": detail.get("late") or event["late"],
-                "title": localized_title(title),
+                "date": event["date"],
+                "start": event["start"],
+                "late": event["late"],
+                "title": localized_title(event["titleText"]),
                 "description": localized_description(prize_by_lang, end_time),
-                "entry": detail.get("entry") or event["entry"],
-                "reEntry": detail.get("reEntry") or event["reEntry"],
+                "entry": event["entry"],
+                "reEntry": reentry_fee,
                 "addon": "",
-                "game": detail.get("game") or event["game"],
-                "stack": detail.get("stack") or event["stack"],
+                "game": ", ".join(detail.get("games") or []),
+                "stack": event["stack"],
                 "prize": prize_by_lang,
                 "prizeDetails": prize_details,
                 "end": end_time,
@@ -908,7 +700,7 @@ def load_preserved_events(path: Path, today: dt.date) -> list[dict[str, Any]]:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--room-url", default=ROOM_URL)
-    parser.add_argument("--room-html", type=Path, help="Use a saved PokerGuild room HTML file instead of fetching.")
+    parser.add_argument("--room-html", type=Path, help="Use a saved PokerGuild club page instead of fetching.")
     parser.add_argument("--detail-html-dir", type=Path, help="Directory containing saved detail HTML files.")
     parser.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "events.json")
     parser.add_argument("--today", help="Override today's date, YYYY-MM-DD, in Japan time.")
@@ -932,7 +724,9 @@ def main() -> int:
         else fetch_text(args.room_url)
     )
 
-    tournaments = parse_room_list(room_html, today, args.days)
+    tournaments = club_tournaments(room_html, today, args.days)
+    if not tournaments:
+        raise SystemExit("No upcoming PokerGuild tournaments found; keeping existing data.")
     tournaments = enrich_with_details(
         tournaments,
         args.detail_html_dir,
