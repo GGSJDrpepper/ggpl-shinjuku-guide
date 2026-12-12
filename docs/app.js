@@ -5184,38 +5184,47 @@ function pairedValue(primary, secondary) {
   return `${primary || "—"} / ${secondary || "—"}`;
 }
 
-function cashGamePeriodData(event) {
-  if (event?.cashGamePeriods?.[currentCashGamePeriod]) {
-    const period = event.cashGamePeriods[currentCashGamePeriod];
-    return {
-      rates: period.rates || [],
-      chipPurchase: period.chipPurchase || [],
-      chipWithdrawal: period.chipWithdrawal || [],
-      notice: textFor(period.notice)
-    };
+// Store rules from the daytime and late-night posters, independent of the event feed.
+const ringGameRates = [
+  { blind: "1 / 3", ante: "3", minimum: "", maximum: "600", rake: "10% / 5 BB" },
+  { blind: "2 / 5", ante: "5", minimum: "250", maximum: "1,000", rake: "10% / 2 BB" },
+  { blind: "5 / 10", ante: "10", minimum: "500", maximum: "2,000", rake: "5% / 1 BB" }
+];
+
+const ringGameGuideCopy = {
+  en: ["Minimum buy-in", "No minimum", "Rake / cap", "Fri, Sat and eves of public holidays", "Unlimited (over 300 chips)", "per day", "Stored chips are kept until your next visit. Ask staff for your balance; it is not shown in the app."],
+  ja: ["最低バイイン", "下限なし", "レーキ / 上限", "金曜・土曜・祝前日", "無制限（300チップ超）", "1日あたり", "お預かりしたチップは次回来店まで保管します。残高はアプリに表示されないため、スタッフにご確認ください。"],
+  zh: ["最低买入", "无下限", "抽成 / 上限", "周五、周六和节假日前一天", "不限量（超过300筹码）", "每天", "筹码会保管至下次到店。应用不显示余额，请向工作人员查询。"],
+  zhTW: ["最低買入", "無下限", "抽成 / 上限", "週五、週六及國定假日前一天", "不限量（超過300籌碼）", "每日", "籌碼會保管至下次到店。應用程式不顯示餘額，請向工作人員查詢。"],
+  zhHK: ["最低買入", "無下限", "抽成 / 上限", "星期五、星期六及公眾假期前夕", "不限量（超過300籌碼）", "每日", "籌碼會保管至下次到店。應用程式不顯示結餘，請向職員查詢。"],
+  ko: ["최소 바이인", "최소 제한 없음", "레이크 / 상한", "금요일·토요일·공휴일 전날", "무제한 (300칩 초과)", "하루 기준", "보관 칩은 다음 방문까지 보관됩니다. 앱에서 잔액을 볼 수 없으니 직원에게 문의해 주세요."],
+  th: ["บายอินขั้นต่ำ", "ไม่มีขั้นต่ำ", "เรค / เพดาน", "ศุกร์ เสาร์ และวันก่อนวันหยุดนักขัตฤกษ์", "ไม่จำกัด (มากกว่า 300 ชิป)", "ต่อวัน", "ชิปฝากจะเก็บไว้จนถึงครั้งถัดไป โปรดสอบถามยอดจากพนักงาน เนื่องจากแอปไม่แสดงยอด"],
+  vi: ["Buy-in tối thiểu", "Không có mức tối thiểu", "Rake / mức trần", "Thứ Sáu, thứ Bảy và ngày trước ngày lễ", "Không giới hạn (trên 300 chip)", "mỗi ngày", "Chip gửi được giữ đến lần ghé sau. Hãy hỏi nhân viên vì ứng dụng không hiển thị số dư."],
+  id: ["Buy-in minimum", "Tanpa minimum", "Rake / batas", "Jumat, Sabtu, dan sehari sebelum hari libur nasional", "Tanpa batas (lebih dari 300 chip)", "per hari", "Chip disimpan hingga kunjungan berikutnya. Tanyakan saldo kepada staf karena tidak ditampilkan di aplikasi."],
+  tl: ["Minimum na buy-in", "Walang minimum", "Rake / limitasyon", "Biyernes, Sabado, at bisperas ng pampublikong holiday", "Walang limitasyon (higit sa 300 chips)", "bawat araw", "Itatabi ang chips hanggang sa susunod mong pagbisita. Tanungin ang staff tungkol sa balanse; hindi ito makikita sa app."],
+  es: ["Compra mínima", "Sin mínimo", "Comisión / tope", "Viernes, sábados y vísperas de festivos", "Sin límite (más de 300 fichas)", "por día", "Guardamos tus fichas hasta tu próxima visita. Consulta el saldo con el personal; no aparece en la aplicación."],
+  fr: ["Cave minimale", "Aucun minimum", "Prélèvement / plafond", "Vendredis, samedis et veilles de jours fériés", "Illimité (plus de 300 jetons)", "par jour", "Vos jetons sont gardés jusqu'à votre prochaine visite. Demandez votre solde au personnel : il ne figure pas dans l'application."],
+  de: ["Mindest-Buy-in", "Kein Mindestbetrag", "Rake / Obergrenze", "Freitag, Samstag und vor Feiertagen", "Unbegrenzt (mehr als 300 Chips)", "pro Tag", "Hinterlegte Chips bleiben bis zum nächsten Besuch verwahrt. Der Stand ist nicht in der App sichtbar; fragen Sie das Personal."],
+  it: ["Buy-in minimo", "Nessun minimo", "Rake / tetto", "Venerdì, sabato e prefestivi", "Illimitato (oltre 300 chip)", "al giorno", "Le chip restano custodite fino alla prossima visita. Chiedi il saldo al personale, perché non è visibile nell'app."],
+  ptBR: ["Buy-in mínimo", "Sem mínimo", "Rake / limite", "Sextas, sábados e vésperas de feriados", "Ilimitado (mais de 300 fichas)", "por dia", "As fichas ficam guardadas até sua próxima visita. Consulte a equipe para saber o saldo, pois ele não aparece no aplicativo."]
+};
+
+const ringGamePrices = {
+  day: {
+    chipPurchase: [{ chips: "250", price: "3,000" }, { chips: "600", price: "5,000" }, { chips: "1,300", price: "10,000" }],
+    chipWithdrawal: [
+      { chips: "300", price: "1,000", upTo: true },
+      { chips: "600", price: "2,000", upTo: true },
+      { chips: "1,000", price: "3,000", upTo: true },
+      { chips: "2,000", price: "4,000", upTo: true },
+      { chips: "unlimited", price: "5,000" }
+    ]
+  },
+  night: {
+    chipPurchase: [{ chips: "600", price: "5,000" }, { chips: "1,000", price: "8,000" }, { chips: "1,300", price: "10,000" }],
+    chipWithdrawal: [{ chips: "1,000", price: "3,000", upTo: true }, { chips: "2,000", price: "4,000", upTo: true }]
   }
-
-  if (currentCashGamePeriod === "night") {
-    const rates = event.nightRates || [];
-    const chipPurchase = event.nightChipPurchase || [];
-    const chipWithdrawal = event.nightChipWithdrawal || [];
-    const hasNightData = rates.length || chipPurchase.length || chipWithdrawal.length;
-    return {
-      rates,
-      chipPurchase,
-      chipWithdrawal,
-      notice: hasNightData ? "" : textFor(event.nightNotice) || t("cashGamePeriodPending")
-    };
-  }
-
-  return {
-    rates: event.rates || [],
-    chipPurchase: event.chipPurchase || [],
-    chipWithdrawal: event.chipWithdrawal || [],
-    notice: ""
-  };
-}
-
+};
 function renderCashGamePeriodNav() {
   return `
     <div class="cash-game-period-nav" aria-label="${t("cashGamePeriodSelect")}">
@@ -5259,38 +5268,29 @@ function renderTournamentDateNav(dates) {
   `;
 }
 
-function renderCashGamePeriodNotice(notice) {
-  if (!notice) return "";
-  return `<section class="cash-game-period-notice"><p>${escapeHtml(notice)}</p></section>`;
-}
-
-function renderCashGameGuideImage() {
+function renderCashGameGuide(event) {
   const isNight = currentCashGamePeriod === "night";
-  const src = isNight
-    ? "assets/cash-game-late-night-guide.jpg"
-    : "assets/cash-game-daytime-guide.jpg";
-  const alt = isNight
-    ? "Amusement Cash Game Late Night guide"
-    : "Amusement Cash Game No Limit Hold'em guide";
-
+  const copy = ringGameGuideCopy[currentLang] || ringGameGuideCopy.en;
   return `
-    <section class="cash-game-guide-image ${isNight ? "is-night" : "is-day"}" aria-label="${escapeHtml(alt)}">
-      <div class="cash-game-guide-frame">
-        <img src="${src}" alt="${escapeHtml(alt)}" loading="lazy" decoding="async">
+    <article class="event-card event-card-fixed">
+      <div class="event-content">
+        <div class="event-title-row">
+          <div class="event-title-copy">
+            <h3>${escapeHtml(textFor(event.title))}</h3>
+            <small class="event-subtitle">No Limit Hold'em</small>
+          </div>
+        </div>
+        ${isNight ? `<section class="cash-game-late-status">
+          <div class="cash-game-late-row">
+            <span>${t("cashGamePeriodNight")}</span>
+            <strong>${copy[3]}</strong>
+          </div>
+        </section>` : ""}
+        ${renderCashGameChipInfo(ringGamePrices[currentCashGamePeriod], copy)}
+        ${renderCashGameRates(isNight ? ringGameRates.slice(1) : ringGameRates, copy, isNight)}
+        <p class="cash-game-storage">${copy[6]}</p>
       </div>
-    </section>
-  `;
-}
-
-function renderLateNightAvailability() {
-  return `
-    <section class="cash-game-late-status" aria-label="${t("cashGameLateNightHoursTitle")}">
-      <div class="cash-game-late-row">
-        <span>${t("cashGameLateNightHoursTitle")}</span>
-        <strong>${t("cashGameLateNightHours")}</strong>
-      </div>
-      <p>${t("cashGameLateNightAskStaff")}</p>
-    </section>
+    </article>
   `;
 }
 
@@ -5303,6 +5303,8 @@ function formatChipAmount(item) {
     if (currentLang === "zh") return `${chips}筹码`;
     if (currentLang === "zhTW" || currentLang === "zhHK") return `${chips}籌碼`;
     if (currentLang === "ko") return `${chips}칩`;
+    if (currentLang === "th") return `${chips} ชิป`;
+    if (currentLang === "vi" || currentLang === "id") return `${chips} chip`;
     if (currentLang === "es") return `${chips} fichas`;
     if (currentLang === "fr") return `${chips} jetons`;
     if (currentLang === "de") return `${chips} Chips`;
@@ -5344,57 +5346,56 @@ function formatYenAmount(price) {
   return `${value} yen`;
 }
 
-function renderChipRows(rows) {
+function renderChipRows(rows, copy) {
   if (!Array.isArray(rows) || !rows.length) return "";
   return rows.map((row) => {
-    const note = row.note === "rebuyOnly"
-      ? `<small> (${t("cashGameRebuyOnly")})</small>`
-      : "";
+    const isUnlimited = row.chips === "unlimited";
     return `
-      <div class="cash-game-chip-row ${note ? "cash-game-chip-row-note" : ""}">
-        <span>${formatChipAmount(row)}</span>
-        <strong>${formatYenAmount(row.price)}${note}</strong>
+      <div class="cash-game-chip-row">
+        <span>${isUnlimited ? copy[4] : formatChipAmount(row)}</span>
+        <strong>${formatYenAmount(row.price)}${isUnlimited ? ` <small>${copy[5]}</small>` : ""}</strong>
       </div>
     `;
   }).join("");
 }
 
-function renderCashGameChipInfo(event) {
+function renderCashGameChipInfo(event, copy) {
   if (!event?.chipPurchase?.length && !event?.chipWithdrawal?.length) return "";
   return `
     <section class="cash-game-chips" aria-label="${t("cashGameChipPurchaseTitle")} / ${t("cashGameChipWithdrawalTitle")}">
       <div class="cash-game-chip-panel">
         <h4>${t("cashGameChipPurchaseTitle")}</h4>
-        <p class="cash-game-chip-note">${t("oneDrinkNote")}</p>
-        <div class="cash-game-chip-list">${renderChipRows(event.chipPurchase)}</div>
+        <div class="cash-game-chip-list">${renderChipRows(event.chipPurchase, copy)}</div>
       </div>
       <div class="cash-game-chip-panel">
         <h4>${t("cashGameChipWithdrawalTitle")}</h4>
-        <p class="cash-game-chip-note">${t("oneDrinkNote")}</p>
-        <div class="cash-game-chip-list">${renderChipRows(event.chipWithdrawal)}</div>
+        <div class="cash-game-chip-list">${renderChipRows(event.chipWithdrawal, copy)}</div>
       </div>
     </section>
   `;
 }
 
-function renderCashGameRates(rates) {
+function renderCashGameRates(rates, copy, isNight) {
   if (!Array.isArray(rates) || !rates.length) return "";
   const rows = rates.map((rate) => {
     const ante = rate.ante ? `<span>${t("cashGameAnte")} ${escapeHtml(rate.ante)}</span>` : "";
     return `
       <div class="cash-game-rate-row">
         <div class="cash-game-rate-main">
-          <strong>${escapeHtml(rate.game)} ${escapeHtml(rate.blind)}</strong>
+          <strong>SB / BB: ${escapeHtml(rate.blind)}</strong>
           ${ante}
         </div>
-        <span class="cash-game-rate-max">${t("cashGameMaximum")} ${escapeHtml(rate.maximum)}</span>
+        <span class="cash-game-rate-max">${t("cashGameMaximum")}: ${formatChipAmount({ chips: rate.maximum })}</span>
+        ${isNight ? "" : `<span class="cash-game-rate-max">${copy[0]}: ${rate.minimum ? formatChipAmount({ chips: rate.minimum }) : copy[1]}</span>`}
+        <span class="cash-game-rate-max">${copy[2]}: ${rate.rake}</span>
+        <span class="cash-game-rate-max">Jackpot: +${formatChipAmount({ chips: "1" })}</span>
       </div>
     `;
   }).join("");
 
   return `
     <section class="cash-game-rates" aria-label="${t("cashGameRatesTitle")}">
-      <strong>${t("cashGameRatesTitle")}</strong>
+      <h4>${t("cashGameRatesTitle")}</h4>
       <div class="cash-game-rate-grid">${rows}</div>
     </section>
   `;
@@ -5454,15 +5455,7 @@ function renderEvents() {
       const isTournament = event.category === "tournament";
       const isCashGame = event.category === "ring";
 
-      if (isCashGame) {
-        return `
-          <article class="event-card event-card-fixed event-card-cash-guide-only">
-            <div class="event-content">
-              ${renderCashGameGuideImage()}
-            </div>
-          </article>
-        `;
-      }
+      if (isCashGame) return renderCashGameGuide(event);
 
       const label = isTournament ? event.game || "Tournament" : "";
       const description = textFor(event.description);
