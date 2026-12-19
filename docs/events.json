@@ -836,21 +836,21 @@
     "start": "17:00",
     "late": "20:20",
     "title": {
-      "en": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ja": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zh": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhTW": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhHK": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ko": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "th": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "vi": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "id": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "tl": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "es": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "fr": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "de": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "it": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ptBR": "【上位7名合計21チケット】JOPTバズーカサテライト"
+      "en": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ja": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zh": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhTW": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhHK": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ko": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "th": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "vi": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "id": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "tl": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "es": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "fr": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "de": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "it": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ptBR": "【上位7名合計21権利】JOPTバズーカサテライト"
     },
     "description": {
       "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JOPT. Expected end: 23:00. Check PokerGuild for full terms.",
@@ -896,49 +896,49 @@
         "rank": "Top 7",
         "items": {
           "en": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ja": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zh": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhTW": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhHK": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ko": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "th": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "vi": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "id": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "tl": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "es": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "fr": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "de": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "it": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ptBR": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ]
         }
       }
@@ -1612,21 +1612,21 @@
     "start": "17:45",
     "late": "20:55",
     "title": {
-      "en": "[Top 5: 15 tickets total] JOPT Mega Satellite",
-      "ja": "【上位5名合計15チケット】JOPTメガサテライト",
-      "zh": "【前5名合计15张门票】JOPT大型卫星赛",
-      "zhTW": "【前5名合計15張門票】JOPT大型衛星賽",
-      "zhHK": "【前5名合共15張門票】JOPT大型衛星賽",
-      "ko": "[상위 5명: 총 15장 티켓] JOPT 메가 새틀라이트",
-      "th": "[Top 5: รวมตั๋ว 15 ใบ] JOPT Mega Satellite",
-      "vi": "[Top 5: tổng cộng 15 vé] JOPT Mega Satellite",
-      "id": "[Top 5: total 15 tiket] JOPT Mega Satellite",
-      "tl": "[Top 5: 15 tickets total] JOPT Mega Satellite",
-      "es": "[Top 5: 15 entradas en total] JOPT Mega Satellite",
-      "fr": "[Top 5 : 15 tickets au total] JOPT Mega Satellite",
-      "de": "[Top 5: insgesamt 15 Tickets] JOPT Mega Satellite",
-      "it": "[Top 5: 15 ticket totali] JOPT Mega Satellite",
-      "ptBR": "[Top 5: 15 tickets no total] JOPT Mega Satellite"
+      "en": "【上位5名合計15権利】JOPT Mega Satellite",
+      "ja": "【上位5名合計15権利】JOPTメガサテライト",
+      "zh": "【上位5名合計15権利】JOPT大型卫星赛",
+      "zhTW": "【上位5名合計15権利】JOPT大型衛星賽",
+      "zhHK": "【上位5名合計15権利】JOPT大型衛星賽",
+      "ko": "【上位5名合計15権利】JOPT 메가 새틀라이트",
+      "th": "【上位5名合計15権利】JOPT Mega Satellite",
+      "vi": "【上位5名合計15権利】JOPT Mega Satellite",
+      "id": "【上位5名合計15権利】JOPT Mega Satellite",
+      "tl": "【上位5名合計15権利】JOPT Mega Satellite",
+      "es": "【上位5名合計15権利】JOPT Mega Satellite",
+      "fr": "【上位5名合計15権利】JOPT Mega Satellite",
+      "de": "【上位5名合計15権利】JOPT Mega Satellite",
+      "it": "【上位5名合計15権利】JOPT Mega Satellite",
+      "ptBR": "【上位5名合計15権利】JOPT Mega Satellite"
     },
     "description": {
       "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JOPT. Expected end: 23:00. Check PokerGuild for full terms.",
@@ -1672,49 +1672,49 @@
         "rank": "Top 5",
         "items": {
           "en": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ja": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zh": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhTW": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhHK": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ko": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "th": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "vi": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "id": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "tl": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "es": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "fr": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "de": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "it": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ptBR": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ]
         }
       }
@@ -3752,21 +3752,21 @@
     "start": "17:00",
     "late": "20:20",
     "title": {
-      "en": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ja": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zh": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhTW": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhHK": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ko": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "th": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "vi": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "id": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "tl": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "es": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "fr": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "de": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "it": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ptBR": "【上位7名合計21チケット】JOPTバズーカサテライト"
+      "en": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ja": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zh": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhTW": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhHK": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ko": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "th": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "vi": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "id": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "tl": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "es": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "fr": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "de": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "it": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ptBR": "【上位7名合計21権利】JOPTバズーカサテライト"
     },
     "description": {
       "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JOPT. Expected end: 23:00. Check PokerGuild for full terms.",
@@ -3812,49 +3812,49 @@
         "rank": "Top 7",
         "items": {
           "en": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ja": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zh": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhTW": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhHK": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ko": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "th": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "vi": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "id": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "tl": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "es": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "fr": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "de": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "it": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ptBR": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ]
         }
       }
@@ -4528,21 +4528,21 @@
     "start": "17:45",
     "late": "20:55",
     "title": {
-      "en": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ja": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zh": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhTW": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "zhHK": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ko": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "th": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "vi": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "id": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "tl": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "es": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "fr": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "de": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "it": "【上位7名合計21チケット】JOPTバズーカサテライト",
-      "ptBR": "【上位7名合計21チケット】JOPTバズーカサテライト"
+      "en": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ja": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zh": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhTW": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "zhHK": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ko": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "th": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "vi": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "id": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "tl": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "es": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "fr": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "de": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "it": "【上位7名合計21権利】JOPTバズーカサテライト",
+      "ptBR": "【上位7名合計21権利】JOPTバズーカサテライト"
     },
     "description": {
       "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JOPT. Expected end: 23:00. Check PokerGuild for full terms.",
@@ -4588,49 +4588,49 @@
         "rank": "Top 7",
         "items": {
           "en": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ja": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zh": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhTW": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "zhHK": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ko": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "th": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "vi": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "id": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "tl": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "es": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "fr": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "de": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "it": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ],
           "ptBR": [
-            "JOPT 3 TICKET"
+            "JOPT権利 3権利"
           ]
         }
       }
