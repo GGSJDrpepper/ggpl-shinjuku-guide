@@ -10,7 +10,7 @@
       content="International visitor guide for GoodGame Poker Live Shinjuku, an amusement poker room in Shinjuku, Tokyo."
     >
     <link rel="icon" href="assets/logo-shinjuku.png">
-    <link rel="stylesheet" href="styles.css?v=languages30">
+    <link rel="stylesheet" href="styles.css?v=jg-registration">
   </head>
   <body>
     <header class="site-header">
@@ -21,6 +21,7 @@
         <a href="#events" data-i18n="navEvents">Game</a>
         <a href="#apply" data-i18n="navApply">Review</a>
         <a href="#gameid" data-i18n="navGameId">Game ID setup</a>
+        <a href="#jg-free" dir="ltr">JG Free</a>
       </nav>
       <button type="button" class="language-switcher" id="language-select" aria-haspopup="dialog" aria-controls="languages">
         <svg class="jg-icon" aria-hidden="true"><use href="#icon-globe"></use></svg>
@@ -148,6 +149,58 @@
         </div>
       </section>
 
+      <section id="jg-free" class="section section-light" aria-labelledby="jg-free-title">
+        <div class="section-inner">
+          <div class="section-heading jg-heading">
+            <h2 id="jg-free-title" data-i18n="jgGuideTitle">JG Free guide</h2>
+            <div class="filter-tabs" role="group" aria-labelledby="jg-free-title">
+              <button type="button" aria-controls="jg-setup" aria-pressed="true" data-i18n="jgSetup">Registration</button>
+              <button type="button" aria-controls="jg-claim" aria-pressed="false" data-i18n="jgClaim">After qualifying</button>
+            </div>
+          </div>
+          <ol class="jg-steps" id="jg-setup">
+            <li>
+              <div>
+                <h3 data-i18n="jgDownload">Download JOPT Games</h3>
+                <p data-i18n="jgCreate"></p>
+              </div>
+              <div class="jg-codes" data-links-from=".jg-stores"></div>
+            </li>
+            <li>
+              <div>
+                <p data-i18n="jgJoin"></p>
+                <div class="jg-clubs">
+                  <bdi dir="ltr">JG Free <span>ID: 100000</span></bdi>
+                  <bdi dir="ltr">JG Pro <span>ID: 200000</span></bdi>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 data-i18n="jgLine">JG Club’s official LINE account</h3>
+                <p data-i18n="jgAddLine"></p>
+              </div>
+              <div class="jg-codes" data-links-from=".jg-line"></div>
+            </li>
+            <li><p data-i18n="jgLink"></p></li>
+            <li><p data-i18n="jgShare"></p></li>
+          </ol>
+          <ol class="jg-steps" id="jg-claim" hidden>
+            <li><p data-i18n="jgQualify"></p></li>
+            <li><div><h3 data-i18n="jgApply"></h3><p data-i18n="jgSubmit"></p></div></li>
+            <li>
+              <div>
+                <h3 data-i18n="jgCheck"></h3>
+                <p data-i18n="jgCheckText"></p>
+                <p data-i18n="jgEnter"></p>
+                <p class="jg-credit" data-i18n="jgCredit"></p>
+              </div>
+            </li>
+            <li><p data-i18n="jgSponsor"></p></li>
+          </ol>
+        </div>
+      </section>
+
       <section class="translation-note-section" aria-labelledby="translation-note-title">
         <div class="translation-note-inner">
           <p class="section-kicker" data-i18n="translationNoticeKicker">Translation notice</p>
@@ -262,6 +315,6 @@
       </div>
     </dialog>
 
-    <script src="app.js?v=languages30"></script>
+    <script src="app.js?v=jg-registration"></script>
   </body>
 </html>

@@ -164,6 +164,11 @@ test("all language options have complete page, ring game and registration copy",
     }
     assert.match(page.t("reviewOffer"), /800/);
     assert.match(page.t("jgCheckText"), /30/);
+    assert.match(page.t("jgLink"), /JOPT Games/);
+    assert.match(page.t("jgLink"), /Game ID/);
+    assert.match(page.t("jgShare"), /JG Club/);
+    assert.match(page.t("jgSponsor"), /3[.,\s]000/);
+    assert.match(page.t("jgCredit"), /JG Pro/);
     assert.match(page.t("jgExample"), /8.*3.*5/);
     assert.doesNotMatch(page.renderCashGameGuide({}), /undefined|NaN/);
   }
