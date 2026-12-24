@@ -1657,40 +1657,75 @@ html:has(#jg-guide[open]) {
   margin: 0;
 }
 
-.jg-intro {
+.jg-access {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 265px;
-  gap: 28px;
-  align-items: center;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+  text-align: center;
+  color: #235780;
+}
+
+.jg-access section {
+  display: grid;
+  align-content: start;
+  gap: 10px 16px;
+}
+
+@media (min-width: 601px) {
+  @supports (grid-template-rows: subgrid) {
+    .jg-access section {
+      grid-row: span 2;
+      grid-template-rows: subgrid;
+      align-items: end;
+    }
+    .jg-access a { align-self: start; }
+  }
+}
+
+.jg-stores {
+  grid-column: span 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.jg-access h3 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 18px;
 }
 
 .jg-line {
-  display: grid;
-  justify-items: center;
-  gap: 6px;
   color: #006b3e;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.jg-access a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-content: start;
+  gap: 5px;
   font-size: 16px;
   line-height: 1.35;
-  text-align: center;
   text-decoration: none;
   text-wrap: balance;
 }
 
-.jg-line img {
+.jg-access img {
   display: block;
   width: 100%;
   height: auto;
-  max-width: 265px;
+  aspect-ratio: 1;
   background: white;
 }
 
-.jg-line > span {
+.jg-access a > span {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.jg-line:focus-visible {
+.jg-access a:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 4px;
 }
@@ -1754,8 +1789,9 @@ html:has(#jg-guide[open]) {
   .jg-content h2 { font-size: 26px; }
   .jg-content h3 { font-size: 18px; }
   .jg-content li { padding-left: 42px; }
-  .jg-intro { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .jg-line { justify-self: center; }
+  .jg-access { grid-template-columns: minmax(0, 1fr); }
+  .jg-stores { grid-column: auto; }
+  .jg-line { padding-top: 16px; border-top: 1px solid var(--line); }
   .jg-line img { max-width: 212px; }
 }
 

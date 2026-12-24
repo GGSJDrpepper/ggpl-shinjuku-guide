@@ -10,7 +10,7 @@
       content="International visitor guide for GoodGame Poker Live Shinjuku, an amusement poker room in Shinjuku, Tokyo."
     >
     <link rel="icon" href="assets/logo-shinjuku.png">
-    <link rel="stylesheet" href="styles.css?v=20261224-jg-line">
+    <link rel="stylesheet" href="styles.css?v=20261224-jg-download">
   </head>
   <body>
     <header class="site-header" aria-label="Primary">
@@ -212,16 +212,30 @@
         </div>
       </header>
       <div class="jg-content">
-        <div class="jg-intro">
-          <div>
-            <h2 id="jg-title" data-i18n="jgTitle"></h2>
-            <p data-i18n="jgIntro"></p>
-          </div>
-          <a class="jg-line" href="https://jopt-line-harness-200049708357.asia-northeast1.run.app/join?ref=rdupsh5nr6e" target="_blank" rel="noopener noreferrer">
-            <strong data-i18n="jgLine"></strong>
-            <img src="assets/jg-club-line.png" width="265" height="265" alt="">
-            <span data-i18n="jgRegister"></span>
-          </a>
+        <h2 id="jg-title" data-i18n="jgTitle"></h2>
+        <p data-i18n="jgIntro"></p>
+        <div class="jg-access">
+          <section class="jg-stores" aria-labelledby="jg-download-title">
+            <h3 id="jg-download-title" data-i18n="jgDownload"></h3>
+            <a href="https://apps.apple.com/jp/app/jopt-games/id6761042302" target="_blank" rel="noopener noreferrer">
+              <img src="assets/jopt-games-ios.png" width="225" height="225" alt="">
+              <strong>iPhone / iPad</strong>
+              <span>App Store</span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.jopt.joptgames" target="_blank" rel="noopener noreferrer">
+              <img src="assets/jopt-games-android.png" width="245" height="245" alt="">
+              <strong>Android</strong>
+              <span>Google Play</span>
+            </a>
+          </section>
+          <section class="jg-line" aria-labelledby="jg-line-title">
+            <h3 id="jg-line-title" data-i18n="jgLine"></h3>
+            <a href="https://jopt-line-harness-200049708357.asia-northeast1.run.app/join?ref=rdupsh5nr6e" target="_blank" rel="noopener noreferrer">
+              <img src="assets/jg-club-line.png" width="265" height="265" alt="">
+              <strong>LINE</strong>
+              <span data-i18n="jgRegister"></span>
+            </a>
+          </section>
         </div>
         <ol>
           <li><h3 data-i18n="jgApply"></h3><p data-i18n="jgApplyText"></p></li>
@@ -235,6 +249,6 @@
       </div>
     </dialog>
 
-    <script src="app.js?v=20261224-jg-line"></script>
+    <script src="app.js?v=20261224-jg-download"></script>
   </body>
 </html>
