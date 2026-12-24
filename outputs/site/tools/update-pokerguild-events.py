@@ -733,6 +733,11 @@ def main() -> int:
         fetch_details=not args.no_fetch_details,
     )
 
+    # Keep the array format for already-open guides. Stamp only a complete import.
+    imported_at = dt.datetime.now(JST).isoformat(timespec="seconds")
+    for tournament in tournaments:
+        tournament["importedAt"] = imported_at
+
     preserved = [] if args.replace_all else load_preserved_events(args.out, today)
     events = sorted(tournaments + preserved, key=lambda event: (event.get("date", ""), event.get("start", "")))
 

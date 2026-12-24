@@ -1518,90 +1518,120 @@ Object.entries(prizeDialogTranslations).forEach(([lang, values]) => {
 const autoScheduleTranslations = {
   en: {
     eventsTitle: "Upcoming schedule",
+    eventsUpdated: "Last updated",
+    eventsUpdateError: "Could not refresh the schedule.",
     eventsSource: "Tournament data is refreshed automatically from PokerGuild several times per day. Please confirm final terms with staff or PokerGuild.",
     eventDateSelect: "Select tournament date",
     eventEmpty: "No tournaments are listed for this date."
   },
   ja: {
     eventsTitle: "近日のスケジュール",
+    eventsUpdated: "最終更新",
+    eventsUpdateError: "大会情報を更新できませんでした。",
     eventsSource: "トーナメント情報はPokerGuildから1日4回自動更新しています。最終条件はスタッフまたはPokerGuildで確認してください。",
     eventDateSelect: "トーナメントの日付を選択",
     eventEmpty: "この日に表示できるトーナメントはありません。"
   },
   zh: {
     eventsTitle: "近期赛程",
+    eventsUpdated: "最后更新",
+    eventsUpdateError: "无法更新赛程。",
     eventsSource: "锦标赛信息每天从 PokerGuild 自动更新四次。最终条件请向工作人员或 PokerGuild 确认。",
     eventDateSelect: "选择锦标赛日期",
     eventEmpty: "该日期没有可显示的锦标赛。"
   },
   zhTW: {
     eventsTitle: "近期賽程",
+    eventsUpdated: "最後更新",
+    eventsUpdateError: "無法更新賽程。",
     eventsSource: "錦標賽資訊每天會從 PokerGuild 自動更新四次。最終條件請向工作人員或 PokerGuild 確認。",
     eventDateSelect: "選擇錦標賽日期",
     eventEmpty: "該日期沒有可顯示的錦標賽。"
   },
   zhHK: {
     eventsTitle: "近期賽程",
+    eventsUpdated: "最後更新",
+    eventsUpdateError: "未能更新賽程。",
     eventsSource: "錦標賽資訊每天會從 PokerGuild 自動更新四次。最終條件請向職員或 PokerGuild 確認。",
     eventDateSelect: "選擇錦標賽日期",
     eventEmpty: "該日期沒有可顯示的錦標賽。"
   },
   ko: {
     eventsTitle: "다가오는 일정",
+    eventsUpdated: "마지막 업데이트",
+    eventsUpdateError: "대회 일정을 업데이트하지 못했습니다.",
     eventsSource: "토너먼트 정보는 PokerGuild에서 하루 4회 자동 갱신됩니다. 최종 조건은 직원 또는 PokerGuild에서 확인해 주세요.",
     eventDateSelect: "토너먼트 날짜 선택",
     eventEmpty: "이 날짜에 표시할 토너먼트가 없습니다."
   },
   th: {
     eventsTitle: "ตารางที่กำลังจะมาถึง",
+    eventsUpdated: "อัปเดตล่าสุด",
+    eventsUpdateError: "ไม่สามารถอัปเดตตารางการแข่งขันได้",
     eventsSource: "ข้อมูลทัวร์นาเมนต์จะอัปเดตอัตโนมัติจาก PokerGuild วันละ 4 ครั้ง โปรดยืนยันเงื่อนไขสุดท้ายกับพนักงานหรือ PokerGuild",
     eventDateSelect: "เลือกวันที่ของทัวร์นาเมนต์",
     eventEmpty: "ไม่มีทัวร์นาเมนต์สำหรับวันนี้"
   },
   vi: {
     eventsTitle: "Lịch sắp tới",
+    eventsUpdated: "Cập nhật lần cuối",
+    eventsUpdateError: "Không thể cập nhật lịch thi đấu.",
     eventsSource: "Thông tin giải đấu được tự động cập nhật từ PokerGuild 4 lần mỗi ngày. Vui lòng xác nhận điều kiện cuối cùng với nhân viên hoặc PokerGuild.",
     eventDateSelect: "Chọn ngày giải đấu",
     eventEmpty: "Không có giải đấu nào được hiển thị cho ngày này."
   },
   id: {
     eventsTitle: "Jadwal mendatang",
+    eventsUpdated: "Terakhir diperbarui",
+    eventsUpdateError: "Jadwal turnamen gagal diperbarui.",
     eventsSource: "Data turnamen diperbarui otomatis dari PokerGuild empat kali sehari. Konfirmasi syarat final kepada staf atau PokerGuild.",
     eventDateSelect: "Pilih tanggal turnamen",
     eventEmpty: "Tidak ada turnamen untuk tanggal ini."
   },
   tl: {
     eventsTitle: "Upcoming schedule",
+    eventsUpdated: "Huling na-update",
+    eventsUpdateError: "Hindi ma-update ang iskedyul ng paligsahan.",
     eventsSource: "Tournament data is refreshed automatically from PokerGuild four times per day. Please confirm final terms with staff or PokerGuild.",
     eventDateSelect: "Select tournament date",
     eventEmpty: "No tournaments are listed for this date."
   },
   es: {
     eventsTitle: "Próximos eventos",
+    eventsUpdated: "Última actualización",
+    eventsUpdateError: "No se pudo actualizar el calendario.",
     eventsSource: "Los datos de los torneos se actualizan automáticamente desde PokerGuild cuatro veces al día. Confirma las condiciones finales con el personal o en PokerGuild.",
     eventDateSelect: "Selecciona la fecha del torneo",
     eventEmpty: "No hay torneos para esta fecha."
   },
   fr: {
     eventsTitle: "Programme à venir",
+    eventsUpdated: "Dernière mise à jour",
+    eventsUpdateError: "Impossible de mettre à jour le programme.",
     eventsSource: "Les données des tournois sont actualisées automatiquement depuis PokerGuild quatre fois par jour. Confirmez les conditions finales auprès du personnel ou de PokerGuild.",
     eventDateSelect: "Choisir la date du tournoi",
     eventEmpty: "Aucun tournoi n'est listé pour cette date."
   },
   de: {
     eventsTitle: "Kommender Zeitplan",
+    eventsUpdated: "Letzte Aktualisierung",
+    eventsUpdateError: "Der Turnierplan konnte nicht aktualisiert werden.",
     eventsSource: "Turnierdaten werden viermal täglich automatisch von PokerGuild aktualisiert. Bitte bestätigen Sie die endgültigen Bedingungen beim Personal oder auf PokerGuild.",
     eventDateSelect: "Turnierdatum auswählen",
     eventEmpty: "Für dieses Datum sind keine Turniere eingetragen."
   },
   it: {
     eventsTitle: "Programma in arrivo",
+    eventsUpdated: "Ultimo aggiornamento",
+    eventsUpdateError: "Impossibile aggiornare il calendario.",
     eventsSource: "I dati dei tornei vengono aggiornati automaticamente da PokerGuild quattro volte al giorno. Conferma le condizioni finali con lo staff o su PokerGuild.",
     eventDateSelect: "Seleziona la data del torneo",
     eventEmpty: "Nessun torneo indicato per questa data."
   },
   ptBR: {
     eventsTitle: "Agenda de próximos eventos",
+    eventsUpdated: "Última atualização",
+    eventsUpdateError: "Não foi possível atualizar a programação.",
     eventsSource: "Os dados dos torneios são atualizados automaticamente a partir do PokerGuild quatro vezes por dia. Confirme as condições finais com a equipe ou no PokerGuild.",
     eventDateSelect: "Selecione a data do torneio",
     eventEmpty: "Não há torneios listados para esta data."
@@ -4976,9 +5006,11 @@ const locales = {
 let currentLang = "en";
 let currentFilter = "tournament";
 let currentCashGamePeriod = "day";
-let selectedDate = "";
+let scheduleDay = todayInJst();
+let selectedDate = scheduleDay;
 const fallbackRingEvents = fallbackEvents.filter((event) => event.category === "ring");
 let events = fallbackRingEvents;
+let eventsUpdateFailed = false;
 
 function textFor(value) {
   if (!value) return "";
@@ -5131,6 +5163,7 @@ function formatDate(dateValue) {
   const date = new Date(`${dateValue}T00:00:00+09:00`);
   if (Number.isNaN(date.getTime())) return dateValue;
   return new Intl.DateTimeFormat(locales[currentLang], {
+    timeZone: "Asia/Tokyo",
     month: "short",
     day: "numeric",
     weekday: "short"
@@ -5159,21 +5192,31 @@ function sortedEvents(eventList) {
 }
 
 function availableDates(eventList) {
-  return Array.from(new Set(eventList.map((event) => event.date).filter(Boolean))).sort();
+  // Keep today selectable even on a day off or before the first new import.
+  const upcoming = eventList.map((event) => event.date).filter((date) => date > scheduleDay);
+  return [...new Set([scheduleDay, ...upcoming])].sort();
 }
 
-function preferredEventDate(dates) {
-  const today = todayInJst();
-  return dates.find((date) => date >= today) || dates[0] || "";
+function renderScheduleStatus() {
+  const timestamp = events.find((event) => event.category === "tournament")?.importedAt;
+  const updated = new Date(timestamp);
+  const warning = eventsUpdateFailed ? `<span class="event-update-error">${t("eventsUpdateError")}</span>` : "";
+  if (!timestamp || !Number.isFinite(updated.getTime())) return warning;
+
+  const formatted = new Intl.DateTimeFormat(locales[currentLang], {
+    timeZone: "Asia/Tokyo", year: "numeric", month: "short", day: "numeric",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).format(updated);
+  return `<p class="event-updated">${t("eventsUpdated")} <time datetime="${updated.toISOString()}">${formatted} JST</time>${warning}</p>`;
 }
 
 function eventMeta(label, value) {
   if (!value) return "";
-  return `<div class="event-meta-item"><dt>${label}</dt><dd>${value}</dd></div>`;
+  return `<div class="event-meta-item"><dt>${label}</dt><dd>${escapeHtml(value)}</dd></div>`;
 }
 
 function requiredEventMeta(label, value) {
-  return `<div class="event-meta-item"><dt>${label}</dt><dd>${value || "—"}</dd></div>`;
+  return eventMeta(label, value || "—");
 }
 
 function combinedValue(...values) {
@@ -5433,13 +5476,13 @@ function renderEvents() {
   const isFixedCashGame = currentFilter === "ring";
   const dates = isFixedCashGame ? [] : availableDates(filteredByCategory);
 
-  if (!filteredByCategory.length || (!isFixedCashGame && !dates.length)) {
-    list.innerHTML = `<p class="empty-state">${t("eventEmpty")}</p>`;
+  if (!filteredByCategory.length) {
+    list.innerHTML = eventsUpdateFailed ? `<p class="empty-state">${t("eventsUpdateError")}</p>` : "";
     return;
   }
 
   if (!isFixedCashGame && !dates.includes(selectedDate)) {
-    selectedDate = preferredEventDate(dates);
+    selectedDate = scheduleDay;
   }
 
   const currentDateEvents = isFixedCashGame
@@ -5448,7 +5491,7 @@ function renderEvents() {
 
   const scheduleNav = isFixedCashGame
     ? renderCashGamePeriodNav()
-    : renderTournamentDateNav(dates);
+    : `<div>${renderTournamentDateNav(dates)}${renderScheduleStatus()}</div>`;
 
   const cards = currentDateEvents
     .map((event) => {
@@ -5479,13 +5522,13 @@ function renderEvents() {
         <article class="event-card ${isCashGame ? "event-card-fixed" : ""}">
           <div class="event-content">
             <div class="event-title-row">
-              ${label ? `<span class="category-pill">${label}</span>` : ""}
+              ${label ? `<span class="category-pill">${escapeHtml(label)}</span>` : ""}
               <div class="event-title-copy">
-                <h3>${textFor(event.title)}</h3>
+                <h3>${escapeHtml(textFor(event.title))}</h3>
                 ${isTournament ? `<small class="event-subtitle event-drink-note">${t("oneDrinkNote")}</small>` : ""}
               </div>
             </div>
-            ${!isTournament && description ? `<p>${description}</p>` : ""}
+            ${!isTournament && description ? `<p>${escapeHtml(description)}</p>` : ""}
             ${metaItems ? `<dl class="event-meta">${metaItems}</dl>` : ""}
             ${isTournament ? renderPrizeBreakdown(event.prizeDetails) : ""}
           </div>
@@ -5498,25 +5541,71 @@ function renderEvents() {
     ? `<p class="event-source-note">${t("eventsSource")}</p>`
     : "";
 
-  list.innerHTML = `${scheduleNav}<div class="event-day-list">${cards}</div>${sourceNote}`;
+  const content = cards || `<p class="empty-state">${t("eventEmpty")}</p>`;
+  list.innerHTML = `${scheduleNav}<div class="event-day-list">${content}</div>${sourceNote}`;
 }
+
+const refreshInterval = 5 * 60 * 1000;
+const eventsUrl = window.location.protocol === "file:"
+  ? "https://ggsjdrpepper.github.io/ggpl-shinjuku-guide/events.json"
+  : "events.json";
+let refreshTimer;
+let activeRequest;
 
 async function loadEvents() {
-  if (typeof window !== "undefined" && window.location?.protocol === "file:") {
-    events = fallbackRingEvents;
-    renderEvents();
-    return;
+  const today = todayInJst();
+  if (today !== scheduleDay) {
+    scheduleDay = today;
+    selectedDate = today;
+    if (currentFilter === "tournament") renderEvents();
   }
 
+  // Set the next deadline before fetching so a slow connection cannot delay midnight.
+  const midnight = Date.parse(`${today}T00:00:00+09:00`) + 86400000;
+  clearTimeout(refreshTimer);
+  refreshTimer = setTimeout(loadEvents, Math.min(refreshInterval, midnight - Date.now()));
+
+  activeRequest?.abort();
+  const request = new AbortController();
+  activeRequest = request;
+  const timeout = setTimeout(() => request.abort(), 15000);
   try {
-    const response = await fetch("events.json", { cache: "no-store" });
+    // Pages can cache files for ten minutes. Share one URL per five-minute window.
+    const url = `${eventsUrl}?v=${Math.floor(Date.now() / refreshInterval)}`;
+    const response = await fetch(url, { cache: "no-store", signal: request.signal });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    events = await response.json();
-  } catch (error) {
-    events = fallbackRingEvents;
+    const data = await response.json();
+    if (request !== activeRequest) return;
+    if (!Array.isArray(data) || !data.some((event) => event.category === "tournament" && event.date)) {
+      throw new Error("Missing tournament data");
+    }
+    if (!data.some((event) => event.category === "ring")) data.push(...fallbackRingEvents);
+    if (!eventsUpdateFailed && JSON.stringify(data) === JSON.stringify(events)) return;
+    events = data;
+    eventsUpdateFailed = false;
+  } catch {
+    // Keep the previous schedule (and its timestamp) during an outage.
+    if (request !== activeRequest || eventsUpdateFailed) return;
+    eventsUpdateFailed = true;
+  } finally {
+    clearTimeout(timeout);
+    if (request === activeRequest) activeRequest = null;
   }
-  renderEvents();
+  if (currentFilter === "tournament") renderEvents();
 }
+
+// iPadOS may fire several of these together when Safari resumes.
+function resumeEvents() {
+  clearTimeout(refreshTimer);
+  if (!document.hidden) refreshTimer = setTimeout(loadEvents, 100);
+}
+
+document.addEventListener("visibilitychange", resumeEvents);
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted) resumeEvents();
+});
+window.addEventListener("focus", resumeEvents);
+window.addEventListener("online", resumeEvents);
 
 document.querySelector("#language-select")?.addEventListener("change", (event) => {
   applyLanguage(event.target.value);

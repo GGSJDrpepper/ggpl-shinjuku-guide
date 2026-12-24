@@ -32,4 +32,4 @@ The amusement cash game section is fixed store-rule data. It is not updated from
 
 For urgent updates, run the workflow manually: `Actions` → `Update PokerGuild tournament data` → `Run workflow`. GitHub Pages usually reflects the new JSON within a few minutes.
 
-Directly opening `index.html` from a computer does not run the automatic update. Use the GitHub Pages URL for the live version.
+While visible, the guide checks the published schedule every five minutes, at midnight in Tokyo and when the page resumes or reconnects. Opening `index.html` directly uses the public GitHub Pages feed, so it also needs an internet connection. The displayed time is the last successful PokerGuild import (JST), not the browser check. Failed refreshes keep the previous schedule and timestamp.

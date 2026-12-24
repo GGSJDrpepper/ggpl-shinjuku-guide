@@ -857,10 +857,30 @@ a {
 
 .event-date-nav {
   display: grid;
-  grid-template-columns: 44px minmax(180px, auto) 44px;
+  grid-template-columns: 44px minmax(min(180px, 48%), auto) 44px;
   gap: 12px;
   align-items: center;
   justify-content: center;
+}
+
+.event-updated {
+  margin: 8px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.event-updated time {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.event-update-error {
+  display: block;
+  text-align: center;
+  color: #993a25;
 }
 
 .event-weekday-nav {
