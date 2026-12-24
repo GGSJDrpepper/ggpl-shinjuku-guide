@@ -1575,6 +1575,89 @@ const translations = {
     languageLabel: "Taal",
     seatDiscount: "{yen} yen korting als je uiterlijk aan het einde van level {level} aan tafel zit",
     satelliteRights: "In totaal {rights} voor de beste {players} spelers"
+  },
+  tr: {
+    navEvents: "Oyunlar",
+    navApply: "Yorumlar",
+    navGameId: "Game ID kaydı",
+    eyebrow: "Tokyo’da eğlence amaçlı poker kulübü",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "GoodGame Poker Live Shinjuku’ya hoş geldiniz! Kulübümüz, Japonya’nın en büyük poker gruplarından birinin parçasıdır. Tokyo’nun merkezinde dünyanın dört bir yanından gelen oyuncularla ring oyunlarına ve turnuvalara katılabilirsiniz.",
+    compliance: "Japonya’da gerçek parayla poker oynamak yasa dışıdır. Kulübümüzde para üzerine bahis oynanmaz ve fişler nakde çevrilemez.",
+    ctaEvents: "Programı görüntüle",
+    eventsKicker: "PokerGuild takvimi",
+    eventsTitle: "Oyun programı",
+    filterTournament: "Turnuvalar",
+    filterRing: "Ring oyunları",
+    hoursKicker: "Kulüp",
+    hoursTitle: "Çalışma saatleri",
+    hoursMondayLabel: "Pazartesi",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "Salı",
+    hoursWednesdayLabel: "Çarşamba",
+    hoursThursdayLabel: "Perşembe",
+    hoursFridayLabel: "Cuma",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "Cumartesi",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "Pazar",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "Resmî tatillerden önceki gün",
+    hoursHolidayEveTime: "Ertesi sabah 05:00’e kadar",
+    applyKicker: "Google yorumları",
+    applyTitle: "Google’da yorum yazın, bir içecek bizden olsun!",
+    reviewCopy: "Ziyaretinizden sonra deneyiminizi Google’da dilediğiniz dilde ayrıntılı olarak anlatın.",
+    reviewOffer: "Fiyatı 800 yeni aşmayan alkollü veya alkolsüz bir içecek seçebilirsiniz. Lütfen yayımladığınız yorumu görevliye gösterin.",
+    reviewQrText: "Google’da yorum yazmak için kodu tarayın",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Game ID kayıt rehberi",
+    gameIdIntro: "Game ID hesabınızı oluşturun, GGPL Shinjuku’yu bulun ve kulübe kaydolmak için gereken bilgileri paylaşın.",
+    gameIdShowMore: "Devamını göster",
+    gameIdStaffNote: "Uygulama ekranları cihazınıza veya uygulama sürümüne göre biraz farklı görünebilir. Yardıma ihtiyacınız olursa görevlilere danışın.",
+    translationNoticeKicker: "Çeviri notu",
+    translationNoticeTitle: "Çeviriler hakkında",
+    translationNoticeCopy: "Yurt dışından gelen misafirlerimiz için bu rehberi yapay zekâ yardımıyla çevirdik. Bazı ifadeler hatalı veya belirsiz olabilir. Resmî kurallarla ya da kulüpteki açıklamalarla çelişen bir bilgi görürseniz lütfen görevlilere danışın.",
+    footerNote: "Tüm saatler Japonya yerel saatine (JST) göre verilmiştir.",
+    jgClose: "Kapat",
+    jgTitle: "JG Free katılım hakları nasıl kullanılır?",
+    jgIntro: "JG Free ile JOPT Games uygulamasındaki ücretsiz turnuvalara katılabilirsiniz. Kulübün sizi kaç katılım hakkı için aday gösterebileceği, turnuvayı kaçıncı sırada bitirdiğinize bağlıdır.",
+    jgDownload: "JOPT Games’i indirin",
+    jgLine: "JG Club’ın resmî LINE hesabı",
+    jgRegister: "İlk kez kayıt",
+    jgApply: "Kulüpte başvurun",
+    jgApplyText: "Turnuva sona erdiğinde kulüpte sonuç bildirimi için ayrılan QR kodunu tarayın ve kendi sonucunuzu bizzat gönderin.",
+    jgCheck: "Biletlerinizi kontrol edin",
+    jgCheckText: "Kulüp sonucunuzu doğrular ve adaylığınızı iletir. JG Club onay verdikten sonra JG Free → Gelen Kutusu → Biletler bölümünü açın. Biletler düzenlendiği tarihten itibaren 30 gün geçerlidir.",
+    jgPlay: "Bilet numarasını eşleştirin",
+    jgPlayText: "Biletinizle aynı numarayı taşıyan freeroll turnuvasına katılın. Birden fazla bileti birleştiremezsiniz.",
+    jgExample: "Örneğin, 8 katılım hakkı karşılığında Freeroll 3 ve Freeroll 5 için birer bilet alabilirsiniz. Bu, sekiz bilet alacağınız anlamına gelmez.",
+    eventsUpdateError: "Program güncellenemedi.",
+    eventsUpdated: "Son güncelleme",
+    cashGamePeriodSelect: "Ring oyunu saatleri",
+    cashGamePeriodDay: "Gündüz",
+    cashGamePeriodNight: "Gece",
+    eventDateSelect: "Turnuva tarihini seçin",
+    eventPrevDay: "Önceki tarih",
+    eventNextDay: "Sonraki tarih",
+    cashGameUnlimitedChips: "Sınırsız fiş",
+    cashGameChipPurchaseTitle: "Fiş satın alma",
+    cashGameChipWithdrawalTitle: "Emanet fişleri geri alma",
+    cashGameAnte: "BB ante",
+    cashGameMaximum: "Maksimum giriş",
+    cashGameRatesTitle: "Kör bahisler ve giriş limitleri",
+    entryRights: "katılım hakkı",
+    eventPrize: "Katılım hakkı için adaylık",
+    prizeBreakdownTitle: "Sıralamaya göre önerilen katılım hakları",
+    eventStartLate: "Başlangıç / Kayıt kapanışı",
+    eventEntryReEntry: "Giriş / Tekrar giriş ücreti",
+    eventStack: "Başlangıç fişi",
+    eventAddon: "Yeniden alım / Ek fiş",
+    oneDrinkNote: "Girişte bir içecek sipariş etmeniz gerekir.",
+    eventsSource: "Turnuva bilgileri PokerGuild’den günde dört kez otomatik olarak güncellenir. Güncel koşullar için PokerGuild’e bakın veya görevlilere danışın.",
+    eventEmpty: "Bu tarih için listelenen turnuva yok.",
+    languageLabel: "Dil",
+    seatDiscount: "{level}. seviyenin sonuna kadar masaya oturursanız {yen} yen indirim",
+    satelliteRights: "İlk {players} oyuncu için toplam {rights}"
   }
 };
 
@@ -2041,6 +2124,28 @@ const gameIdGuideSteps = {
     { title: "Pas het filter toe", body: "Typ GGPL in het veld voor de Engelse clubnaam en pas het filter toe." },
     { title: "Kies GGPL Shinjuku", body: "Tik op GGPL Shinjuku en daarna op het waarschuwingspictogram rechtsboven." },
     { title: "Deel je gegevens", body: "Controleer welke gegevens je deelt en tik onderaan op de knop om ze met de club te delen." }
+  ],
+  tr: [
+    { title: "Uygulamayı indirin", body: "Game ID uygulamasını App Store veya Google Play üzerinden indirin." },
+    { title: "Konum ayarlarını açın", body: "Yeşil CONTINUAR düğmesine dokunun." },
+    { title: "Konum izni verin", body: "İzin istendiğinde yalnızca uygulamayı kullanırken konumunuza erişilmesine izin verin." },
+    { title: "Giriş ekranını açın", body: "Ekranın üst kısmındaki Entrar / Logar seçeneğine dokunun." },
+    { title: "Kaydı başlatın", body: "Hesap oluşturmak için gri kayıt düğmesine dokunun." },
+    { title: "Profil fotoğrafı çekin", body: "Profiliniz için bir fotoğraf çekin. Fotoğraf eklemeden bir sonraki adıma geçemeyebilirsiniz." },
+    { title: "Gerçek adınızı ve soyadınızı yazın", body: "Üstteki alana soyadınızı, alttaki alana adınızı yazın.", note: "Kulüpteki turnuvalara katılmak için gerçek adınızla kaydolmanız gerekir." },
+    { title: "E-posta adresinizi girin", body: "Gelen iletileri okuyabileceğiniz bir e-posta adresi kullanın." },
+    { title: "Telefon numaranızı girin", body: "Japonya’ya ait bir numara girerken baştaki 0’ı yazmayın (örneğin 090 → 90).", note: "Japonya bayrağını seçtiğinizden emin olun. Japonya’ya ait bir telefon numaranız yoksa rastgele rakamlar girin.", flag: "🇯🇵" },
+    { title: "Takma ad seçin", body: "Takma adınızı girin ve bu adı varsayılan olarak kullanma seçeneğini işaretleyin.", note: "Bu ad zaten kullanılıyorsa rakam veya büyük harf ekleyin." },
+    { title: "Japonya bayrağını seçin", body: "Ülke listesinden Japonya bayrağının yanındaki Japonya seçeneğini seçin.", note: "Japonya’yı seçmezseniz katılım haklarınızı alamazsınız.", flag: "🇯🇵" },
+    { title: "Adresinizi girin", body: "Adresinizi kaydedin. Daha sonra hesap ayarlarından değiştirebilirsiniz." },
+    { title: "Şifrenizi belirleyin", body: "Hesabınız için bir şifre girin." },
+    { title: "Koşulları kabul edin", body: "Üç maddeyi de okuyun, kutucukları işaretleyin ve devam düğmesine dokunun." },
+    { title: "E-postanızı kontrol edin", body: "E-posta ile doğrulamayı seçin ve kayıtlı adresinize gelen etkinleştirme koduna bakın." },
+    { title: "Kodu girin", body: "E-postayla gelen kodu girin ve kaydı tamamlama düğmesine dokunun." },
+    { title: "Club bölümünü açın", body: "Uygulamada sol alt köşedeki Club simgesine dokunun." },
+    { title: "Filtreyi uygulayın", body: "Kulübün İngilizce adı için ayrılan alana GGPL yazın ve filtreyi uygulayın." },
+    { title: "GGPL Shinjuku’yu seçin", body: "Önce GGPL Shinjuku’ya, sonra sağ üst köşedeki uyarı simgesine dokunun." },
+    { title: "Bilgilerinizi paylaşın", body: "Paylaşılacak bilgileri kontrol edin. Bilgilerinizi kulüple paylaşmak için ekranın en altındaki düğmeye dokunun." }
   ]
 };
 
@@ -5239,7 +5344,8 @@ const locales = {
   ru: "ru-RU",
   hi: "hi-IN",
   ms: "ms-MY",
-  nl: "nl-NL"
+  nl: "nl-NL",
+  tr: "tr-TR"
 };
 
 let currentLang = "en";
@@ -5292,7 +5398,8 @@ function formatPrizeRank(rank) {
     ru: `${place}-е место`,
     hi: `स्थान ${place}`,
     ms: `Tempat ke-${place}`,
-    nl: `${place}e plaats`
+    nl: `${place}e plaats`,
+    tr: `${place}. sıra`
   };
   return labels[currentLang] || rankText;
 }
@@ -5498,7 +5605,8 @@ const ringGameGuideCopy = {
   ru: ["Мин. бай-ин", "Без минимума", "Рейк / лимит", "По пятницам, субботам и накануне праздников", "Без ограничений (свыше 300 фишек)", "в день", "Мы храним фишки до вашего следующего визита. Их количество не отображается в приложении. Уточните остаток у сотрудников клуба."],
   hi: ["न्यूनतम बाय-इन", "कोई न्यूनतम सीमा नहीं", "रेक / अधिकतम सीमा", "शुक्रवार, शनिवार और सार्वजनिक अवकाश से एक दिन पहले", "असीमित (300 से अधिक चिप्स)", "प्रति दिन", "आपके जमा किए गए चिप्स अगली बार आने तक रखे जाते हैं। उनकी संख्या ऐप में नहीं दिखती। जानने के लिए स्टाफ़ से पूछें।"],
   ms: ["Buy-in minimum", "Tiada minimum", "Rake / had maksimum", "Jumaat, Sabtu dan sehari sebelum cuti umum", "Tanpa had (lebih daripada 300 cip)", "sehari", "Kami menyimpan cip anda sehingga kunjungan seterusnya. Baki tidak dipaparkan dalam aplikasi. Sila tanya kakitangan kami untuk menyemak baki."],
-  nl: ["Minimale buy-in", "Geen minimum", "Rake / maximum", "Op vrijdag, zaterdag en de avond vóór een feestdag", "Onbeperkt (meer dan 300 chips)", "per dag", "We bewaren je chips tot je volgende bezoek. Je saldo staat niet in de app. Vraag een medewerker hoeveel chips je nog hebt."]
+  nl: ["Minimale buy-in", "Geen minimum", "Rake / maximum", "Op vrijdag, zaterdag en de avond vóór een feestdag", "Onbeperkt (meer dan 300 chips)", "per dag", "We bewaren je chips tot je volgende bezoek. Je saldo staat niet in de app. Vraag een medewerker hoeveel chips je nog hebt."],
+  tr: ["Minimum giriş", "Alt sınır yok", "Komisyon / Üst sınır", "Cuma, cumartesi ve resmî tatillerden önceki geceler", "Sınırsız (300 fişten fazla)", "günlük", "Bize emanet ettiğiniz fişleri bir sonraki ziyaretinize kadar saklarız. Bakiyeniz uygulamada görünmez. Kaç fişiniz olduğunu öğrenmek için görevlilere danışın."]
 };
 
 const ringGamePrices = {
@@ -5616,6 +5724,7 @@ function formatChipAmount(item) {
     if (currentLang === "ru") return `${chips} ${russianUnit(item.chips, "фишка", "фишки", "фишек")}`;
     if (currentLang === "hi") return `${chips} ${single ? "चिप" : "चिप्स"}`;
     if (currentLang === "ms") return `${chips} cip`;
+    if (currentLang === "tr") return `${chips} fiş`;
     if (currentLang === "tl") return `${chips} chip`;
     return `${chips} ${single ? "chip" : "chips"}`;
   })();
@@ -5638,6 +5747,7 @@ function formatChipAmount(item) {
   if (currentLang === "hi") return `${amount} तक`;
   if (currentLang === "ms") return `Sehingga ${amount}`;
   if (currentLang === "nl") return `Maximaal ${amount}`;
+  if (currentLang === "tr") return `En fazla ${amount}`;
   return `Up to ${amount}`;
 }
 

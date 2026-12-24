@@ -116,7 +116,7 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
   }];
   await tick(5 * minute);
   const langs = vm.runInContext("Object.keys(locales)", page);
-  assert.equal(langs.length, 19);
+  assert.equal(langs.length, 20);
   for (const lang of langs) {
     page.applyLanguage(lang);
     assert.equal(list.innerHTML.match(/aria-controls="jg-guide"/g).length, 2);
@@ -189,6 +189,10 @@ test("PokerGuild conditions retain seat deadlines, totals and placement counts",
   assert.equal(page.entryRightCount("21"), "21 право на участие");
   assert.equal(page.entryRightCount("3"), "3 права на участие");
   assert.equal(page.entryRightCount("11"), "11 прав на участие");
+  page.applyLanguage("tr");
+  assert.equal(page.entryRightCount("3"), "3 katılım hakkı");
+  assert.equal(page.formatChipAmount({ chips: "1,000", upTo: true }), "En fazla 1.000 fiş");
+  assert.equal(page.formatPrizeRank("2nd"), "2. sıra");
   page.applyLanguage("en");
   assert.equal(page.formatChipAmount({ chips: "1" }), "1 chip");
   assert.equal(page.entryRightCount("1"), "1 entry right");
