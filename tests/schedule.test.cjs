@@ -106,3 +106,28 @@ test("wake events coalesce, file previews use Pages, days off don't show future 
   next();
   assert.match(list.innerHTML, /Game 2026-12-27/);
 });
+
+test("JG Free nominations and the guide use the selected language, not JOPT tickets", async () => {
+  const { page, list, tick } = await guide("2026-12-24T18:00");
+  page.data = [{
+    ...tournaments[0],
+    prize: "JG Free",
+    prizeDetails: [{ rank: "1", items: { en: ["JG Free 20権利推薦"] } }]
+  }];
+  await tick(5 * minute);
+  const langs = vm.runInContext("Object.keys(locales)", page);
+  assert.equal(langs.length, 15);
+  for (const lang of langs) {
+    page.applyLanguage(lang);
+    assert.equal(list.innerHTML.match(/aria-controls="jg-guide"/g).length, 2);
+    assert.match(list.innerHTML, /JG Free · [^<]*20/);
+    assert.doesNotMatch(list.innerHTML, />[^<]*\bprize\b|プライズ/i);
+    if (lang !== "ja") assert.doesNotMatch(list.innerHTML, /権利/);
+    for (const key of ["jgTitle", "jgIntro", "jgApplyText", "jgCheckText", "jgPlayText", "jgExample", "jgClose"]) {
+      assert.ok(page.t(key) && page.t(key) !== key);
+      if (lang !== "en") assert.notEqual(page.t(key), vm.runInContext(`translations.en.${key}`, page));
+    }
+    assert.doesNotMatch(page.renderEntryRights("JOPT権利 3権利"), /jg-info/);
+    assert.equal(page.renderEntryRights("<test>"), "&lt;test&gt;");
+  }
+});

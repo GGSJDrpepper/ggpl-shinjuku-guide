@@ -105,11 +105,9 @@ const translations = {
     eventAddon: "Re-buy / add-on",
     eventGame: "Game",
     eventStack: "Starting stack",
-    eventPrize: "Prize",
     eventEnd: "Expected end",
     eventPrevDay: "Previous date",
     eventNextDay: "Next date",
-    eventApply: "Prize Details",
     eventEmpty: "No events match this filter today.",
     cashGameStatusTitle: "Open amusement cash games",
     cashGameStatusTime: "Current time",
@@ -239,11 +237,9 @@ const translations = {
     eventAddon: "リバイ / アドオン",
     eventGame: "種目",
     eventStack: "スタック",
-    eventPrize: "プライズ",
     eventEnd: "終了予定",
     eventPrevDay: "前の日",
     eventNextDay: "次の日",
-    eventApply: "プライズ詳細",
     eventEmpty: "本日はこの条件のイベントがありません。",
     cashGameStatusTitle: "現在開かれているリングゲーム",
     cashGameStatusTime: "現在時刻",
@@ -373,11 +369,9 @@ const translations = {
     eventAddon: "重买 / 加购",
     eventGame: "游戏",
     eventStack: "起始筹码",
-    eventPrize: "奖励",
     eventEnd: "预计结束",
     eventPrevDay: "前一天",
     eventNextDay: "后一天",
-    eventApply: "奖励详情",
     eventEmpty: "今天没有符合条件的活动。",
     cashGameStatusTitle: "当前开放的娱乐现金桌",
     cashGameStatusTime: "当前时间",
@@ -507,11 +501,9 @@ const translations = {
     eventAddon: "리바이 / 애드온",
     eventGame: "종목",
     eventStack: "시작 스택",
-    eventPrize: "프라이즈",
     eventEnd: "종료 예정",
     eventPrevDay: "이전 날짜",
     eventNextDay: "다음 날짜",
-    eventApply: "프라이즈 상세",
     eventEmpty: "오늘은 이 조건에 맞는 이벤트가 없습니다.",
     cashGameStatusTitle: "현재 운영 중인 어뮤즈먼트 캐시 게임",
     cashGameStatusTime: "현재 시간",
@@ -643,11 +635,9 @@ translations.zhTW = {
   eventAddon: "重買 / 加購",
   eventGame: "遊戲",
   eventStack: "起始籌碼",
-  eventPrize: "獎勵",
   eventEnd: "預計結束",
   eventPrevDay: "前一天",
   eventNextDay: "後一天",
-  eventApply: "獎勵詳情",
   eventEmpty: "今天沒有符合條件的活動。",
   cashGameStatusTitle: "目前開放的娛樂現金桌",
   cashGameStatusTime: "目前時間",
@@ -697,8 +687,6 @@ translations.zhHK = {
   faq1Answer: "不是。在日本，以現金下注的撲克賭博屬違法。娛樂撲克室是娛樂設施，不設現金下注或現金兌換。活動條款請確認官方頁面。",
   faq2Answer: "可以。日文網站介紹了新手講解，職員也可說明牌桌流程。",
   faq3Answer: "基本撲克術語全球通用，但如果需要規則或報名語言協助，請提前聯絡店舖。",
-  eventPrize: "獎賞",
-  eventApply: "獎賞詳情"
 };
 
 const sharedTranslationNotice = {
@@ -799,8 +787,6 @@ const supplementalTranslations = {
     eventStartLate: "เริ่ม / ลงทะเบียนล่าช้า",
     eventEntryReEntry: "ค่าสมัคร / Re-entry",
     eventStack: "ชิปเริ่มต้น",
-    eventPrize: "รางวัล",
-    eventApply: "รายละเอียดรางวัล",
     eventEmpty: "วันนี้ไม่มีอีเวนต์ตามตัวกรองนี้",
     cashGameStatusTitle: "เกมแคชเพื่อความบันเทิงที่เปิดอยู่",
     cashGameStatusTime: "เวลาปัจจุบัน",
@@ -879,8 +865,6 @@ const supplementalTranslations = {
     eventStartLate: "Bắt đầu / Đăng ký muộn",
     eventEntryReEntry: "Phí vào / Re-entry",
     eventStack: "Stack ban đầu",
-    eventPrize: "Giải thưởng",
-    eventApply: "Chi tiết giải thưởng",
     eventEmpty: "Hôm nay không có sự kiện phù hợp bộ lọc này.",
     cashGameStatusTitle: "Amusement cash game đang mở",
     cashGameStatusTime: "Giờ hiện tại",
@@ -951,8 +935,6 @@ const supplementalTranslations = {
     eventStartLate: "Mulai / Late reg",
     eventEntryReEntry: "Entry / Re-entry",
     eventStack: "Starting stack",
-    eventPrize: "Hadiah",
-    eventApply: "Detail hadiah",
     cashGameStatusTitle: "Amusement cash game yang buka",
     cashGameStatusTime: "Waktu saat ini",
     cashGameClosed: "0 meja",
@@ -1015,8 +997,6 @@ const supplementalTranslations = {
     addressLabel: "Address",
     nearestLabel: "Nearest station",
     nearestText: "1 minutong lakad mula sa Seibu-Shinjuku Station",
-    eventPrize: "Prize",
-    eventApply: "Prize Details",
     cashGameStatusTitle: "Open amusement cash games",
     cashGameStatusTime: "Current time",
     cashGameClosed: "0 tables",
@@ -1079,8 +1059,6 @@ const supplementalTranslations = {
     eventStartLate: "Inicio / Registro tardío",
     eventEntryReEntry: "Entrada / Re-entry",
     eventStack: "Stack inicial",
-    eventPrize: "Premio",
-    eventApply: "Detalles del premio",
     cashGameStatusTitle: "Amusement cash games abiertos",
     cashGameStatusTime: "Hora actual",
     cashGameClosed: "0 mesas",
@@ -1148,8 +1126,6 @@ const supplementalTranslations = {
     eventStartLate: "Début / Inscription tardive",
     eventEntryReEntry: "Entrée / Re-entry",
     eventStack: "Stack de départ",
-    eventPrize: "Prix",
-    eventApply: "Détails du prix",
     cashGameStatusTitle: "Amusement cash games ouverts",
     cashGameStatusTime: "Heure actuelle",
     cashGameClosed: "0 tables",
@@ -1206,8 +1182,6 @@ const supplementalTranslations = {
     eventStartLate: "Start / Late reg",
     eventEntryReEntry: "Entry / Re-entry",
     eventStack: "Startstack",
-    eventPrize: "Preis",
-    eventApply: "Preisdetails",
     cashGameStatusTitle: "Geöffnete Amusement Cash Games",
     cashGameStatusTime: "Aktuelle Zeit",
     cashGameClosed: "0 Tische",
@@ -1264,8 +1238,6 @@ const supplementalTranslations = {
     eventStartLate: "Inizio / Late reg",
     eventEntryReEntry: "Entry / Re-entry",
     eventStack: "Stack iniziale",
-    eventPrize: "Premio",
-    eventApply: "Dettagli premio",
     cashGameStatusTitle: "Amusement cash games aperti",
     cashGameStatusTime: "Ora attuale",
     cashGameClosed: "0 tavoli",
@@ -1322,8 +1294,6 @@ const supplementalTranslations = {
     eventStartLate: "Início / Late reg",
     eventEntryReEntry: "Entrada / Re-entry",
     eventStack: "Stack inicial",
-    eventPrize: "Prêmio",
-    eventApply: "Detalhes do prêmio",
     cashGameStatusTitle: "Amusement cash games abertos",
     cashGameStatusTime: "Hora atual",
     cashGameClosed: "0 mesas",
@@ -1448,70 +1418,235 @@ Object.entries(navLabelOverrides).forEach(([lang, values]) => {
   translations[lang] = { ...translations[lang], ...values };
 });
 
-const prizeDialogTranslations = {
+const entryTranslations = {
   en: {
-    prizeBreakdownTitle: "Ranked prize details",
-    prizeOfficialLink: "Open official PokerGuild page"
+    eventPrize: "Entry nominations",
+    prizeBreakdownTitle: "Nominations for entry rights by rank",
+    entryRights: "entry rights",
+    jgTitle: "How JG Free entry rights work",
+    jgIntro: "JG Free gives you access to free tournaments in the JOPT Games app. Your finish determines the number of entry rights the venue can nominate you for.",
+    jgApply: "Apply at the venue",
+    jgApplyText: "First time? Register via JG Club’s official LINE account. After the tournament, scan the venue’s QR code and submit your own result.",
+    jgCheck: "Check your tickets",
+    jgCheckText: "The venue verifies your result and submits a nomination. Once JG Club approves it, open JG Free → Inbox → Tickets. Tickets are valid for 30 days from issue.",
+    jgPlay: "Match the number",
+    jgPlayText: "Enter a freeroll with the same number as your ticket. You can’t combine tickets.",
+    jgExample: "8 entry rights could mean one Freeroll 3 ticket and one Freeroll 5 ticket, not eight tickets.",
+    jgClose: "Close"
   },
   ja: {
-    prizeBreakdownTitle: "順位別プライズ詳細",
-    prizeOfficialLink: "PokerGuild公式ページを開く"
+    eventPrize: "権利推薦",
+    prizeBreakdownTitle: "順位別の権利推薦",
+    entryRights: "権利",
+    jgTitle: "JG Freeの参加権利とは？",
+    jgIntro: "JOPT Gamesアプリ内の無料トーナメント「JG Free」に参加するための権利です。店舗での順位に応じて、推薦の対象となる権利数が決まります。",
+    jgApply: "店頭で申請",
+    jgApplyText: "初めての方はJG Club公式LINEで登録してください。大会終了後、店頭のQRコードを読み取り、ご本人が結果を申請します。",
+    jgCheck: "チケットを確認",
+    jgCheckText: "店舗が結果を確認して推薦し、JG Clubが承認するとチケットが届きます。JG Freeの「受信トレー」→「チケット」で確認できます。有効期限は付与日から30日間です。",
+    jgPlay: "同じ数字の大会に参加",
+    jgPlayText: "チケットと同じ数字のフリーロールに参加できます。複数のチケットを合算することはできません。",
+    jgExample: "例えば、8権利なら「フリーロール3」と「フリーロール5」が各1枚になる場合があります。8権利が8枚という意味ではありません。",
+    jgClose: "閉じる"
   },
   zh: {
-    prizeBreakdownTitle: "名次奖励详情",
-    prizeOfficialLink: "打开 PokerGuild 官方页面"
+    eventPrize: "参赛资格推荐",
+    prizeBreakdownTitle: "各名次的参赛资格推荐",
+    entryRights: "份参赛资格",
+    jgTitle: "什么是 JG Free 参赛资格？",
+    jgIntro: "JG Free 是 JOPT Games 应用内的免费锦标赛。门店根据您的比赛名次推荐相应数量的参赛资格。",
+    jgApply: "在店内申请",
+    jgApplyText: "首次参加请先通过 JG Club 官方 LINE 账号注册。比赛结束后，请本人扫描店内二维码，提交比赛成绩。",
+    jgCheck: "查看门票",
+    jgCheckText: "门店核实成绩并推荐，经 JG Club 批准后即可获得门票。请在 JG Free 的“收件箱”→“门票”中查看。门票自发放日起 30 天内有效。",
+    jgPlay: "参加对应的比赛",
+    jgPlayText: "请选择与门票数字相同的免费赛。多张门票不能合并使用。",
+    jgExample: "例如，8 份参赛资格可能对应一张免费赛 3 的门票和一张免费赛 5 的门票，并不代表 8 张门票。",
+    jgClose: "关闭"
   },
   zhTW: {
-    prizeBreakdownTitle: "名次獎勵詳情",
-    prizeOfficialLink: "開啟 PokerGuild 官方頁面"
+    eventPrize: "參賽資格推薦",
+    prizeBreakdownTitle: "各名次的參賽資格推薦",
+    entryRights: "份參賽資格",
+    jgTitle: "什麼是 JG Free 參賽資格？",
+    jgIntro: "JG Free 是 JOPT Games 應用程式內的免費錦標賽。店家會依照您的比賽名次，推薦相應數量的參賽資格。",
+    jgApply: "在店內申請",
+    jgApplyText: "首次參加請先透過 JG Club 官方 LINE 帳號註冊。比賽結束後，請本人掃描店內的 QR Code，提交比賽成績。",
+    jgCheck: "查看門票",
+    jgCheckText: "店家確認成績並推薦，經 JG Club 核准後就會發放門票。請到 JG Free 的「收件匣」→「門票」查看。門票自發放日起 30 天內有效。",
+    jgPlay: "參加對應的比賽",
+    jgPlayText: "請選擇與門票數字相同的免費賽。多張門票無法合併使用。",
+    jgExample: "例如，8 份參賽資格可能會分配為免費賽 3 和免費賽 5 的門票各一張，並不代表 8 張門票。",
+    jgClose: "關閉"
   },
   zhHK: {
-    prizeBreakdownTitle: "名次獎賞詳情",
-    prizeOfficialLink: "開啟 PokerGuild 官方頁面"
+    eventPrize: "參賽資格推薦",
+    prizeBreakdownTitle: "各名次的參賽資格推薦",
+    entryRights: "份參賽資格",
+    jgTitle: "甚麼是 JG Free 參賽資格？",
+    jgIntro: "JG Free 是 JOPT Games 應用程式內的免費錦標賽。店方會按你的比賽名次推薦相應數量的參賽資格。",
+    jgApply: "在店內申請",
+    jgApplyText: "首次參加請先透過 JG Club 官方 LINE 帳戶登記。比賽結束後，請親自掃描店內的二維碼，提交比賽成績。",
+    jgCheck: "查看入場券",
+    jgCheckText: "店方核實成績並推薦，經 JG Club 批准後便會發出入場券。請到 JG Free 的「收件箱」→「入場券」查看。入場券由發出日起 30 天內有效。",
+    jgPlay: "參加相應的比賽",
+    jgPlayText: "請選擇與入場券數字相同的免費賽。多張入場券不可合併使用。",
+    jgExample: "例如，8 份參賽資格可能會分配為免費賽 3 和免費賽 5 的入場券各一張，並不代表 8 張入場券。",
+    jgClose: "關閉"
   },
   ko: {
-    prizeBreakdownTitle: "순위별 프라이즈 상세",
-    prizeOfficialLink: "PokerGuild 공식 페이지 열기"
+    eventPrize: "참가권 추천",
+    prizeBreakdownTitle: "순위별 참가권 추천",
+    entryRights: "참가권",
+    jgTitle: "JG Free 참가권이란?",
+    jgIntro: "JG Free는 JOPT Games 앱에서 열리는 무료 토너먼트입니다. 매장 대회 순위에 따라 추천받을 수 있는 참가권 수가 정해집니다.",
+    jgApply: "매장에서 신청하기",
+    jgApplyText: "처음이라면 JG Club 공식 LINE 계정을 통해 등록해 주세요. 대회가 끝나면 매장 QR 코드를 스캔해 본인이 직접 결과를 제출하세요.",
+    jgCheck: "티켓 확인하기",
+    jgCheckText: "매장에서 결과를 확인하고 추천한 뒤 JG Club이 승인하면 티켓이 발급됩니다. JG Free의 ‘받은편지함’ → ‘티켓’에서 확인하세요. 유효 기간은 발급일로부터 30일입니다.",
+    jgPlay: "숫자가 같은 대회 참가하기",
+    jgPlayText: "티켓과 숫자가 같은 프리롤에 참가할 수 있습니다. 여러 티켓을 합쳐 쓸 수 없습니다.",
+    jgExample: "예를 들어 참가권 8개는 프리롤 3과 프리롤 5 티켓 한 장씩으로 지급될 수 있습니다. 티켓 8장을 뜻하지 않습니다.",
+    jgClose: "닫기"
   },
   th: {
-    prizeBreakdownTitle: "รายละเอียดรางวัลตามอันดับ",
-    prizeOfficialLink: "เปิดหน้า PokerGuild อย่างเป็นทางการ"
+    eventPrize: "การเสนอชื่อเพื่อรับสิทธิ์",
+    prizeBreakdownTitle: "การเสนอชื่อเพื่อรับสิทธิ์ตามอันดับ",
+    entryRights: "สิทธิ์",
+    jgTitle: "สิทธิ์เข้าแข่ง JG Free คืออะไร",
+    jgIntro: "JG Free เป็นทัวร์นาเมนต์ฟรีในแอป JOPT Games อันดับที่คุณทำได้ที่ร้านจะกำหนดจำนวนสิทธิ์ที่ร้านเสนอชื่อให้คุณได้",
+    jgApply: "ยื่นคำขอที่ร้าน",
+    jgApplyText: "หากเป็นครั้งแรก ให้ลงทะเบียนผ่าน LINE ทางการของ JG Club ก่อน หลังจบการแข่งขัน ให้สแกน QR โค้ดที่ร้านและส่งผลด้วยตนเอง",
+    jgCheck: "ตรวจสอบตั๋ว",
+    jgCheckText: "ร้านจะตรวจสอบผลและเสนอชื่อ เมื่อ JG Club อนุมัติแล้ว ให้ดูตั๋วใน JG Free ที่กล่องข้อความ → ตั๋ว ตั๋วมีอายุ 30 วันนับจากวันที่ออก",
+    jgPlay: "เลือกการแข่งขันที่มีเลขตรงกัน",
+    jgPlayText: "ใช้ตั๋วเข้าแข่งฟรีโรลที่มีเลขตรงกับตั๋วเท่านั้น ไม่สามารถรวมตั๋วหลายใบได้",
+    jgExample: "ตัวอย่างเช่น 8 สิทธิ์อาจได้ตั๋วฟรีโรล 3 และฟรีโรล 5 อย่างละใบ ไม่ได้หมายถึงตั๋ว 8 ใบ",
+    jgClose: "ปิด"
   },
   vi: {
-    prizeBreakdownTitle: "Chi tiết giải thưởng theo thứ hạng",
-    prizeOfficialLink: "Mở trang PokerGuild chính thức"
+    eventPrize: "Đề cử quyền tham dự",
+    prizeBreakdownTitle: "Đề cử quyền tham dự theo thứ hạng",
+    entryRights: "quyền tham dự",
+    jgTitle: "Quyền tham dự JG Free là gì?",
+    jgIntro: "JG Free là giải đấu miễn phí trên ứng dụng JOPT Games. Số quyền bạn được câu lạc bộ đề cử phụ thuộc vào thứ hạng của bạn tại giải ở cửa hàng.",
+    jgApply: "Đăng ký tại địa điểm thi đấu",
+    jgApplyText: "Nếu là lần đầu, hãy đăng ký qua tài khoản LINE chính thức của JG Club. Sau giải đấu, hãy tự quét mã QR tại chỗ và gửi kết quả của bạn.",
+    jgCheck: "Kiểm tra vé",
+    jgCheckText: "Sau khi cửa hàng xác nhận kết quả và đề cử, JG Club sẽ xét duyệt. Khi được duyệt, bạn sẽ thấy vé trong JG Free → Hộp thư → Vé. Vé có hiệu lực 30 ngày kể từ ngày cấp.",
+    jgPlay: "Chọn giải có số trùng với vé",
+    jgPlayText: "Chỉ dùng vé cho giải freeroll có cùng số. Không thể gộp nhiều vé.",
+    jgExample: "Ví dụ: 8 quyền có thể được cấp thành một vé Freeroll 3 và một vé Freeroll 5, không phải 8 vé.",
+    jgClose: "Đóng"
   },
   id: {
-    prizeBreakdownTitle: "Detail hadiah berdasarkan peringkat",
-    prizeOfficialLink: "Buka halaman resmi PokerGuild"
+    eventPrize: "Rekomendasi hak ikut",
+    prizeBreakdownTitle: "Rekomendasi hak ikut berdasarkan peringkat",
+    entryRights: "hak ikut",
+    jgTitle: "Apa itu hak ikut JG Free?",
+    jgIntro: "JG Free adalah turnamen gratis di aplikasi JOPT Games. Peringkat Anda dalam turnamen di tempat kami menentukan jumlah hak ikut yang dapat kami rekomendasikan.",
+    jgApply: "Ajukan di lokasi",
+    jgApplyText: "Jika baru pertama kali, daftar melalui akun LINE resmi JG Club. Setelah turnamen, pindai kode QR di lokasi dan kirim sendiri hasil Anda.",
+    jgCheck: "Periksa tiket",
+    jgCheckText: "Kami akan memverifikasi hasil dan mengajukan rekomendasi. Setelah JG Club menyetujui, lihat JG Free → Kotak Masuk → Tiket. Tiket berlaku 30 hari sejak diterbitkan.",
+    jgPlay: "Pilih nomor yang sesuai",
+    jgPlayText: "Ikuti freeroll dengan nomor yang sama dengan tiket Anda. Beberapa tiket tidak dapat digabungkan.",
+    jgExample: "Misalnya, 8 hak ikut bisa berupa satu tiket Freeroll 3 dan satu tiket Freeroll 5, bukan delapan tiket.",
+    jgClose: "Tutup"
   },
   tl: {
-    prizeBreakdownTitle: "Prize details ayon sa rank",
-    prizeOfficialLink: "Buksan ang official PokerGuild page"
+    eventPrize: "Rekomendasyon sa pagsali",
+    prizeBreakdownTitle: "Mga rekomendasyon para sa karapatang sumali ayon sa ranggo",
+    entryRights: "karapatang sumali",
+    jgTitle: "Ano ang karapatang sumali sa JG Free?",
+    jgIntro: "Ang JG Free ay libreng paligsahan sa JOPT Games app. Ang ranggo mo sa paligsahan dito ang batayan ng bilang ng karapatang sumali na mairerekomenda namin.",
+    jgApply: "Mag-apply sa lugar ng paligsahan",
+    jgApplyText: "Kung unang beses mo, magparehistro sa opisyal na LINE account ng JG Club. Pagkatapos ng paligsahan, i-scan ang QR code dito at ikaw mismo ang magsumite ng resulta mo.",
+    jgCheck: "Tingnan ang mga tiket",
+    jgCheckText: "Susuriin namin ang resulta mo at isusumite ang rekomendasyon. Kapag aprubado na ng JG Club, tingnan ang JG Free → Inbox → Tickets. May bisa ang mga tiket sa loob ng 30 araw mula sa petsa ng pag-isyu.",
+    jgPlay: "Itugma ang numero",
+    jgPlayText: "Sumali sa freeroll na kapareho ng numero ng tiket mo. Hindi maaaring pagsamahin ang mga tiket.",
+    jgExample: "Halimbawa, ang 8 karapatang sumali ay maaaring katumbas ng tig-isang tiket para sa Freeroll 3 at Freeroll 5, hindi walong tiket.",
+    jgClose: "Isara"
   },
   es: {
-    prizeBreakdownTitle: "Detalles del premio por puesto",
-    prizeOfficialLink: "Abrir la página oficial de PokerGuild"
+    eventPrize: "Recomendación de acceso",
+    prizeBreakdownTitle: "Recomendaciones de acceso por posición",
+    entryRights: "derechos de participación",
+    jgTitle: "¿Cómo funciona el acceso a JG Free?",
+    jgIntro: "JG Free ofrece torneos gratuitos en la aplicación JOPT Games. Tu posición en el torneo del local determina para cuántos derechos de participación podemos recomendarte.",
+    jgApply: "Solicítalos en el local",
+    jgApplyText: "La primera vez, regístrate en la cuenta oficial de JG Club en LINE. Al finalizar el torneo, escanea el código QR del local y envía personalmente tu resultado.",
+    jgCheck: "Consulta tus entradas",
+    jgCheckText: "Verificaremos el resultado y enviaremos la recomendación. Tras la aprobación de JG Club, consulta JG Free → Bandeja de entrada → Entradas. Son válidas durante 30 días desde su emisión.",
+    jgPlay: "Elige el número correspondiente",
+    jgPlayText: "Participa en el freeroll con el mismo número que tu entrada. No se pueden combinar varias entradas.",
+    jgExample: "Por ejemplo, 8 derechos pueden corresponder a una entrada para el Freeroll 3 y otra para el Freeroll 5, no a ocho entradas.",
+    jgClose: "Cerrar"
   },
   fr: {
-    prizeBreakdownTitle: "Détails du prix par rang",
-    prizeOfficialLink: "Ouvrir la page officielle PokerGuild"
+    eventPrize: "Recommandation d’accès",
+    prizeBreakdownTitle: "Recommandations d’accès selon le classement",
+    entryRights: "droits de participation",
+    jgTitle: "Comment accéder à JG Free ?",
+    jgIntro: "JG Free propose des tournois gratuits dans l’application JOPT Games. Votre classement sur place détermine le nombre de droits de participation que le club peut recommander pour vous.",
+    jgApply: "Faites la demande sur place",
+    jgApplyText: "Pour une première participation, inscrivez-vous via le compte LINE officiel de JG Club. Après le tournoi, scannez le code QR sur place et envoyez vous-même votre résultat.",
+    jgCheck: "Consultez vos tickets",
+    jgCheckText: "Le club vérifie votre résultat et transmet sa recommandation. Après validation par JG Club, ouvrez JG Free → Boîte de réception → Tickets. Ils sont valables 30 jours à compter de leur émission.",
+    jgPlay: "Vérifiez le numéro",
+    jgPlayText: "Choisissez le freeroll portant le même numéro que votre ticket. Les tickets ne sont pas cumulables.",
+    jgExample: "Par exemple, 8 droits peuvent donner un ticket pour le Freeroll 3 et un autre pour le Freeroll 5, et non huit tickets.",
+    jgClose: "Fermer"
   },
   de: {
-    prizeBreakdownTitle: "Preisdetails nach Platzierung",
-    prizeOfficialLink: "Offizielle PokerGuild-Seite öffnen"
+    eventPrize: "Teilnahmeempfehlung",
+    prizeBreakdownTitle: "Empfehlungen für Teilnahmerechte nach Platzierung",
+    entryRights: "Teilnahmerechte",
+    jgTitle: "Wie funktioniert die Teilnahme an JG Free?",
+    jgIntro: "JG Free bietet kostenlose Turniere in der JOPT Games App an. Deine Platzierung vor Ort bestimmt, für wie viele Teilnahmerechte dich der Club empfehlen kann.",
+    jgApply: "Vor Ort beantragen",
+    jgApplyText: "Registriere dich beim ersten Mal über den offiziellen LINE-Account von JG Club. Scanne nach dem Turnier den QR-Code vor Ort und reiche dein Ergebnis selbst ein.",
+    jgCheck: "Tickets prüfen",
+    jgCheckText: "Wir prüfen das Ergebnis und geben eine Empfehlung ab. Nach der Bestätigung durch JG Club findest du deine Tickets unter JG Free → Posteingang → Tickets. Sie sind ab Ausstellung 30 Tage gültig.",
+    jgPlay: "Passende Nummer wählen",
+    jgPlayText: "Wähle das Freeroll mit der Nummer auf deinem Ticket. Tickets lassen sich nicht kombinieren.",
+    jgExample: "Beispiel: 8 Teilnahmerechte können je einem Ticket für Freeroll 3 und Freeroll 5 entsprechen, nicht acht Tickets.",
+    jgClose: "Schließen"
   },
   it: {
-    prizeBreakdownTitle: "Dettagli premio per posizione",
-    prizeOfficialLink: "Apri la pagina ufficiale PokerGuild"
+    eventPrize: "Segnalazione per l’accesso",
+    prizeBreakdownTitle: "Segnalazioni per l’accesso in base alla posizione",
+    entryRights: "diritti di partecipazione",
+    jgTitle: "Come si accede a JG Free?",
+    jgIntro: "JG Free offre tornei gratuiti nell’app JOPT Games. La posizione nel torneo in sede determina il numero di diritti di partecipazione per i quali il club può segnalarti.",
+    jgApply: "Fai richiesta in sede",
+    jgApplyText: "La prima volta, registrati tramite l’account LINE ufficiale di JG Club. Al termine del torneo, scansiona il codice QR in sede e invia personalmente il tuo risultato.",
+    jgCheck: "Verifica i biglietti",
+    jgCheckText: "Il club verifica il risultato e inoltra la segnalazione. Dopo l’approvazione di JG Club, apri JG Free → Posta in arrivo → Biglietti. I biglietti sono validi per 30 giorni dall’emissione.",
+    jgPlay: "Scegli il numero corrispondente",
+    jgPlayText: "Partecipa al freeroll con lo stesso numero del biglietto. Non puoi sommare più biglietti.",
+    jgExample: "Ad esempio, 8 diritti possono corrispondere a un biglietto per il Freeroll 3 e uno per il Freeroll 5, non a otto biglietti.",
+    jgClose: "Chiudi"
   },
   ptBR: {
-    prizeBreakdownTitle: "Detalhes do prêmio por colocação",
-    prizeOfficialLink: "Abrir a página oficial do PokerGuild"
+    eventPrize: "Indicação para participação",
+    prizeBreakdownTitle: "Indicações para participação por colocação",
+    entryRights: "direitos de participação",
+    jgTitle: "Como funciona o acesso ao JG Free?",
+    jgIntro: "O JG Free oferece torneios gratuitos no aplicativo JOPT Games. Sua colocação no torneio presencial determina quantos direitos de participação o clube pode indicar para você.",
+    jgApply: "Faça a solicitação no local",
+    jgApplyText: "Na primeira vez, cadastre-se pela conta oficial do JG Club no LINE. Após o torneio, escaneie o código QR no local e envie seu próprio resultado.",
+    jgCheck: "Confira os ingressos",
+    jgCheckText: "O clube verifica o resultado e envia a indicação. Após a aprovação do JG Club, acesse JG Free → Caixa de entrada → Ingressos. Eles valem por 30 dias a partir da emissão.",
+    jgPlay: "Escolha o número correspondente",
+    jgPlayText: "Participe do freeroll com o mesmo número do seu ingresso. Não é possível combinar ingressos.",
+    jgExample: "Por exemplo, 8 direitos podem corresponder a um ingresso para o Freeroll 3 e outro para o Freeroll 5, não a oito ingressos.",
+    jgClose: "Fechar"
   }
 };
 
-Object.entries(prizeDialogTranslations).forEach(([lang, values]) => {
+Object.entries(entryTranslations).forEach(([lang, values]) => {
   translations[lang] = { ...translations[lang], ...values };
 });
 
@@ -5069,6 +5204,9 @@ function escapeHtml(value) {
 }
 
 const noBreakTerms = [
+  "JG Free",
+  "JG Club",
+  "JOPT Games",
   "Global Point LLC",
   "PokerGuild",
   "Game ID",
@@ -5444,6 +5582,34 @@ function renderCashGameRates(rates, copy, isNight) {
   `;
 }
 
+function renderEntryRights(value) {
+  // PokerGuild also sends Japanese counts in the translated fields.
+  const line = String(value || "—").trim();
+  const count = line.match(/^(JG\s*Free|JOPT|J)\s*(?:権利)?\s*([\d,]+)\s*権利(?:推薦)?$/i);
+  let label = line;
+  if (count) {
+    const program = /^JOPT$/i.test(count[1]) ? "JOPT" : "JG Free";
+    const number = count[2];
+    const unit = currentLang === "en" && number === "1" ? "entry right" : t("entryRights");
+    const space = /^(ja|zh)/.test(currentLang) ? "" : " ";
+    const amount = currentLang === "ko" ? `${unit} ${number}개` : `${number}${space}${unit}`;
+    label = `${program} · ${amount}`;
+  }
+  if (!/\bJG\s*Free\b|^J権利/i.test(label)) return escapeHtml(label);
+  const title = escapeHtml(t("jgTitle"));
+  return `<span class="jg-entry">
+    <span>${escapeHtml(label)}</span>
+    <button type="button" class="jg-info" aria-label="${title}" title="${title}"
+      aria-haspopup="dialog" aria-controls="jg-guide">
+      <svg class="jg-icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+    </button>
+  </span>`;
+}
+
+function renderEntryMeta(value) {
+  return `<div class="event-meta-item"><dt>${t("eventPrize")}</dt><dd>${renderEntryRights(value)}</dd></div>`;
+}
+
 function renderPrizeBreakdown(details) {
   if (!Array.isArray(details) || !details.length) return "";
 
@@ -5454,7 +5620,7 @@ function renderPrizeBreakdown(details) {
       <article class="prize-rank-card">
         <strong>${escapeHtml(formatPrizeRank(detail.rank))}</strong>
         <ul>
-          ${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+          ${items.map((item) => `<li>${renderEntryRights(item)}</li>`).join("")}
         </ul>
       </article>
     `;
@@ -5507,7 +5673,7 @@ function renderEvents() {
           ${requiredEventMeta(t("eventStartLate"), pairedValue(event.start, event.late))}
           ${requiredEventMeta(t("eventEntryReEntry"), pairedValue(event.entry, event.reEntry))}
           ${requiredEventMeta(t("eventStack"), event.stack)}
-          ${requiredEventMeta(t("eventPrize"), textFor(event.prize))}
+          ${renderEntryMeta(textFor(event.prize))}
         `
         : isCashGame
           ? ""
@@ -5622,6 +5788,12 @@ document.querySelectorAll("[data-filter]").forEach((button) => {
 });
 
 document.addEventListener("click", (event) => {
+  if (event.target.closest(".jg-info")) {
+    const guide = document.querySelector("#jg-guide");
+    guide.showModal();
+    guide.scrollTop = 0;
+    return;
+  }
 
   const gameIdMoreButton = event.target.closest("[data-gameid-more]");
   if (gameIdMoreButton) {
