@@ -2926,6 +2926,160 @@ function toTraditionalChinese(value) {
   );
 }
 
+// Each caption follows the numbered screenshot in assets/jg-free/<flow>-N.png.
+const jgScreenCaptions = {
+  ja: {
+    gameid: ["Game IDを開く", "「JG Club」を検索", "検索結果から「JG Club」を選ぶ", "右上の三角をタップ", "内容を確認してデータを共有"],
+    ticket: ["LINEの通知を確認", "JG Freeを開く", "「受信トレー」を開く", "「チケット」を開く", "届いたチケットを選ぶ", "「参加登録」をタップ", "「確認」をタップ"],
+    contract: ["LINEで「選手契約」を選ぶ", "「選手契約を申請する」をタップ", "3,000以上を入力（例：5,000）", "申請内容を確認してチェック", "契約を読み、同意する場合はチェックして送信", "「申請処理中」で受付完了"]
+  },
+  en: {
+    gameid: ["Open Game ID", "Search for JG Club", "Open JG Club in the results", "Tap the top-right triangle", "Review and tap Share my data"],
+    ticket: ["Check the LINE notification", "Open JG Free", "Tap Inbox", "Open Tickets", "Select your ticket", "Tap Register", "Tap Confirm"],
+    contract: ["Select Player Contract on LINE", "Tap Apply for a contract", "Enter at least 3,000 (example: 5,000)", "Review and tick the box", "Read the contract, then tick and submit if you agree", "Processing means received"]
+  },
+  zh: {
+    gameid: ["打开 Game ID", "搜索 JG Club", "在结果中打开 JG Club", "点击右上角的三角形", "核对后点击“共享我的数据”"],
+    ticket: ["在 LINE 查看发放通知", "打开 JG Free", "点击“收件箱”", "打开“门票”", "选择已发放的门票", "点击“报名参赛”", "点击“确认”"],
+    contract: ["在 LINE 选择“选手合约”", "点击“申请签约”", "输入至少 3,000（示例：5,000）", "核对申请并勾选", "阅读合约，同意后勾选并提交", "显示“申请处理中”即已受理"]
+  },
+  zhTW: {
+    gameid: ["開啟 Game ID", "搜尋 JG Club", "點選搜尋結果中的 JG Club", "點選右上角的三角形", "確認後點選「分享我的資料」"],
+    ticket: ["在 LINE 查看發放通知", "開啟 JG Free", "點選「收件匣」", "開啟「票券」", "選取獲得的票券", "點選「報名參賽」", "點選「確認」"],
+    contract: ["在 LINE 選擇「選手合約」", "點選「申請簽約」", "輸入至少 3,000（範例：5,000）", "確認申請內容並勾選", "閱讀合約，同意後勾選並送出", "顯示「申請處理中」即已受理"]
+  },
+  zhHK: {
+    gameid: ["開啟 Game ID", "搜尋 JG Club", "在搜尋結果開啟 JG Club", "按右上角的三角形", "核對後按「分享我的資料」"],
+    ticket: ["在 LINE 查看發放通知", "開啟 JG Free", "按「收件箱」", "開啟「門票」", "選擇已獲發的門票", "按「報名參賽」", "按「確認」"],
+    contract: ["在 LINE 選擇「選手合約」", "按「申請簽約」", "輸入最少 3,000（例：5,000）", "核對申請內容並剔選", "閱讀合約，如同意便剔選並提交", "顯示「申請處理中」即已收件"]
+  },
+  ko: {
+    gameid: ["Game ID 열기", "JG Club 검색", "검색 결과에서 JG Club 열기", "오른쪽 위 삼각형 누르기", "내용 확인 후 내 데이터 공유 누르기"],
+    ticket: ["LINE에서 지급 알림 확인", "JG Free 열기", "받은편지함 누르기", "티켓 탭 열기", "지급된 티켓 선택", "참가 등록 누르기", "확인 누르기"],
+    contract: ["LINE에서 선수 계약 선택", "선수 계약 신청 누르기", "3,000 이상 입력 (예: 5,000)", "신청 내용 확인 후 체크", "계약을 읽고 동의하면 체크 후 제출", "신청 처리 중이면 접수 완료"]
+  },
+  th: {
+    gameid: ["เปิด Game ID", "ค้นหา JG Club", "เปิด JG Club จากผลการค้นหา", "แตะสามเหลี่ยมมุมขวาบน", "ตรวจสอบแล้วแตะ “แชร์ข้อมูลของฉัน”"],
+    ticket: ["ดูการแจ้งเตือนใน LINE", "เปิด JG Free", "แตะ “กล่องข้อความ”", "เปิด “ตั๋ว”", "เลือกตั๋วที่ได้รับ", "แตะ “ลงทะเบียน”", "แตะ “ยืนยัน”"],
+    contract: ["เลือก “สัญญาผู้เล่น” ใน LINE", "แตะ “ยื่นคำขอ”", "กรอกอย่างน้อย 3,000 (เช่น 5,000)", "ตรวจสอบแล้วทำเครื่องหมาย", "อ่านสัญญา หากยอมรับให้ทำเครื่องหมายแล้วส่ง", "“กำลังดำเนินการ” คือได้รับคำขอแล้ว"]
+  },
+  vi: {
+    gameid: ["Mở Game ID", "Tìm JG Club", "Mở JG Club trong kết quả", "Nhấn tam giác ở góc trên bên phải", "Kiểm tra rồi chọn “Chia sẻ dữ liệu của tôi”"],
+    ticket: ["Xem thông báo trên LINE", "Mở JG Free", "Nhấn “Hộp thư đến”", "Mở “Vé”", "Chọn vé đã nhận", "Nhấn “Đăng ký”", "Nhấn “Xác nhận”"],
+    contract: ["Chọn “Hợp đồng người chơi” trên LINE", "Nhấn “Nộp đơn”", "Nhập ít nhất 3.000 (ví dụ: 5.000)", "Kiểm tra và đánh dấu vào ô", "Đọc hợp đồng, đánh dấu và gửi nếu đồng ý", "“Đang xử lý” là đã nhận đơn"]
+  },
+  id: {
+    gameid: ["Buka Game ID", "Cari JG Club", "Buka JG Club dari hasil pencarian", "Ketuk segitiga di kanan atas", "Periksa lalu pilih “Bagikan data saya”"],
+    ticket: ["Cek notifikasi LINE", "Buka JG Free", "Ketuk “Kotak masuk”", "Buka “Tiket”", "Pilih tiket Anda", "Ketuk “Daftar”", "Ketuk “Konfirmasi”"],
+    contract: ["Pilih “Kontrak pemain” di LINE", "Ketuk “Ajukan”", "Masukkan minimal 3.000 (contoh: 5.000)", "Periksa lalu centang kotak", "Baca kontrak, centang dan kirim jika setuju", "“Diproses” berarti sudah diterima"]
+  },
+  tl: {
+    gameid: ["Buksan ang Game ID", "Hanapin ang JG Club", "Buksan ang JG Club sa mga resulta", "Pindutin ang tatsulok sa kanang itaas", "Suriin at piliin ang “Ibahagi ang aking datos”"],
+    ticket: ["Tingnan ang abiso sa LINE", "Buksan ang JG Free", "Pindutin ang Inbox", "Buksan ang Tickets", "Piliin ang tiket mo", "Pindutin ang Register", "Pindutin ang Confirm"],
+    contract: ["Piliin ang Player Contract sa LINE", "Pindutin ang Apply", "Maglagay ng 3,000 o higit pa (hal. 5,000)", "Suriin at lagyan ng tsek", "Basahin, lagyan ng tsek at isumite kung sang-ayon ka", "“Processing” kapag natanggap na"]
+  },
+  es: {
+    gameid: ["Abre Game ID", "Busca JG Club", "Abre JG Club en los resultados", "Toca el triángulo superior derecho", "Revisa y toca «Compartir mis datos»"],
+    ticket: ["Lee el aviso en LINE", "Abre JG Free", "Toca «Bandeja de entrada»", "Abre «Entradas»", "Elige tu entrada", "Toca «Inscribirme»", "Toca «Confirmar»"],
+    contract: ["Elige «Contrato de jugador» en LINE", "Toca «Solicitar»", "Indica al menos 3.000 (ej.: 5.000)", "Revisa y marca la casilla", "Lee el contrato, marca y envía si estás de acuerdo", "«En trámite» indica que se ha recibido"]
+  },
+  fr: {
+    gameid: ["Ouvrez Game ID", "Cherchez JG Club", "Ouvrez JG Club dans les résultats", "Touchez le triangle en haut à droite", "Vérifiez et touchez « Partager mes données »"],
+    ticket: ["Lisez la notification LINE", "Ouvrez JG Free", "Touchez « Boîte de réception »", "Ouvrez « Billets »", "Choisissez votre billet", "Touchez « S’inscrire »", "Touchez « Confirmer »"],
+    contract: ["Choisissez « Contrat de joueur » sur LINE", "Touchez « Faire une demande »", "Saisissez au moins 3 000 (ex. : 5 000)", "Vérifiez et cochez la case", "Lisez le contrat, cochez et envoyez si vous êtes d’accord", "« En cours de traitement » confirme la réception"]
+  },
+  de: {
+    gameid: ["Öffne Game ID", "Suche nach JG Club", "Öffne JG Club in den Ergebnissen", "Tippe oben rechts auf das Dreieck", "Prüfe und wähle „Meine Daten teilen“"],
+    ticket: ["Lies die Nachricht in LINE", "Öffne JG Free", "Tippe auf „Posteingang“", "Öffne „Tickets“", "Wähle dein Ticket", "Tippe auf „Anmelden“", "Tippe auf „Bestätigen“"],
+    contract: ["Wähle „Spielervertrag“ in LINE", "Tippe auf „Beantragen“", "Gib mindestens 3.000 ein (z. B. 5.000)", "Prüfe die Angaben und setze das Häkchen", "Lies den Vertrag und sende ihn bei Zustimmung mit Häkchen ab", "„In Bearbeitung“ bestätigt den Eingang"]
+  },
+  it: {
+    gameid: ["Apri Game ID", "Cerca JG Club", "Apri JG Club nei risultati", "Tocca il triangolo in alto a destra", "Verifica e tocca «Condividi i miei dati»"],
+    ticket: ["Leggi la notifica su LINE", "Apri JG Free", "Tocca «Posta in arrivo»", "Apri «Biglietti»", "Scegli il tuo biglietto", "Tocca «Iscriviti»", "Tocca «Conferma»"],
+    contract: ["Scegli «Contratto del giocatore» su LINE", "Tocca «Fai domanda»", "Inserisci almeno 3.000 (es. 5.000)", "Controlla e spunta la casella", "Leggi il contratto, spunta e invia se accetti", "«In elaborazione» conferma la ricezione"]
+  },
+  ptBR: {
+    gameid: ["Abra o Game ID", "Busque JG Club", "Abra o JG Club nos resultados", "Toque no triângulo no canto superior direito", "Confira e toque em “Compartilhar meus dados”"],
+    ticket: ["Confira a notificação no LINE", "Abra o JG Free", "Toque em “Caixa de entrada”", "Abra “Ingressos”", "Selecione seu ingresso", "Toque em “Inscrever-se”", "Toque em “Confirmar”"],
+    contract: ["Selecione “Contrato de jogador” no LINE", "Toque em “Solicitar”", "Informe no mínimo 3.000 (ex.: 5.000)", "Confira e marque a caixa", "Leia o contrato, marque e envie se concordar", "“Em processamento” confirma o recebimento"]
+  },
+  ru: {
+    gameid: ["Откройте Game ID", "Найдите JG Club", "Откройте JG Club в результатах", "Нажмите на треугольник вверху справа", "Проверьте и выберите «Поделиться моими данными»"],
+    ticket: ["Прочтите уведомление в LINE", "Откройте JG Free", "Нажмите «Входящие»", "Откройте «Билеты»", "Выберите свой билет", "Нажмите «Зарегистрироваться»", "Нажмите «Подтвердить»"],
+    contract: ["Выберите «Контракт игрока» в LINE", "Нажмите «Подать заявку»", "Укажите не менее 3 000 (пример: 5 000)", "Проверьте и поставьте галочку", "Прочтите контракт. Если согласны, поставьте галочку и отправьте", "«В обработке» означает, что заявка получена"]
+  },
+  hi: {
+    gameid: ["Game ID खोलें", "JG Club खोजें", "नतीजों में JG Club खोलें", "ऊपर दाईं ओर त्रिकोण पर टैप करें", "जाँचकर “मेरा डेटा साझा करें” चुनें"],
+    ticket: ["LINE की सूचना देखें", "JG Free खोलें", "“इनबॉक्स” पर टैप करें", "“टिकट” खोलें", "अपना टिकट चुनें", "“पंजीकरण करें” पर टैप करें", "“पुष्टि करें” पर टैप करें"],
+    contract: ["LINE पर “खिलाड़ी अनुबंध” चुनें", "“आवेदन करें” पर टैप करें", "कम से कम 3,000 दर्ज करें (उदाहरण: 5,000)", "विवरण जाँचकर टिक करें", "अनुबंध पढ़ें, सहमत हों तो टिक करके भेजें", "“प्रक्रिया जारी है” यानी आवेदन मिल गया"]
+  },
+  ms: {
+    gameid: ["Buka Game ID", "Cari JG Club", "Buka JG Club dalam hasil carian", "Ketik segi tiga di kanan atas", "Semak dan pilih “Kongsi data saya”"],
+    ticket: ["Semak pemberitahuan LINE", "Buka JG Free", "Ketik “Peti masuk”", "Buka “Tiket”", "Pilih tiket anda", "Ketik “Daftar”", "Ketik “Sahkan”"],
+    contract: ["Pilih “Kontrak pemain” di LINE", "Ketik “Mohon”", "Masukkan sekurang-kurangnya 3,000 (contoh: 5,000)", "Semak dan tandakan kotak", "Baca kontrak, tandakan dan hantar jika bersetuju", "“Sedang diproses” bermakna permohonan diterima"]
+  },
+  nl: {
+    gameid: ["Open Game ID", "Zoek JG Club", "Open JG Club in de resultaten", "Tik rechtsboven op de driehoek", "Controleer en kies ‘Mijn gegevens delen’"],
+    ticket: ["Lees de melding op LINE", "Open JG Free", "Tik op ‘Inbox’", "Open ‘Tickets’", "Kies je ticket", "Tik op ‘Inschrijven’", "Tik op ‘Bevestigen’"],
+    contract: ["Kies ‘Spelerscontract’ op LINE", "Tik op ‘Aanvragen’", "Vul minimaal 3.000 in (bijv. 5.000)", "Controleer en vink het vakje aan", "Lees het contract. Ga je akkoord, vink dan aan en verstuur", "‘In behandeling’ bevestigt de ontvangst"]
+  },
+  tr: {
+    gameid: ["Game ID’yi açın", "JG Club’ı arayın", "Sonuçlardan JG Club’ı açın", "Sağ üstteki üçgene dokunun", "Kontrol edip “Verilerimi paylaş”ı seçin"],
+    ticket: ["LINE bildirimini kontrol edin", "JG Free’yi açın", "“Gelen kutusu”na dokunun", "“Biletler”i açın", "Biletinizi seçin", "“Kaydol”a dokunun", "“Onayla”ya dokunun"],
+    contract: ["LINE’da “Oyuncu sözleşmesi”ni seçin", "“Başvur”a dokunun", "En az 3.000 girin (ör. 5.000)", "Kontrol edip kutuyu işaretleyin", "Sözleşmeyi okuyun, kabul ediyorsanız işaretleyip gönderin", "“İşleniyor” başvurunun alındığını gösterir"]
+  },
+  ar: {
+    gameid: ["افتح Game ID", "ابحث عن JG Club", "افتح JG Club من النتائج", "اضغط على المثلث أعلى اليمين", "راجع البيانات واختر «مشاركة بياناتي»"],
+    ticket: ["راجع إشعار LINE", "افتح JG Free", "اضغط على «الوارد»", "افتح «التذاكر»", "اختر تذكرتك", "اضغط على «التسجيل»", "اضغط على «تأكيد»"],
+    contract: ["اختر «عقد اللاعب» في LINE", "اضغط على «تقديم طلب»", "أدخل 3,000 على الأقل (مثال: 5,000)", "راجع البيانات وحدد المربع", "اقرأ العقد وحدد المربع وأرسل إن وافقت", "«قيد المعالجة» يعني استلام الطلب"]
+  },
+  mn: {
+    gameid: ["Game ID-г нээнэ", "JG Club-ийг хайна", "Үр дүнгээс JG Club-ийг нээнэ", "Баруун дээд талын гурвалжинг дарна", "Шалгаад “Миний мэдээллийг хуваалцах” гэснийг сонгоно"],
+    ticket: ["LINE мэдэгдлийг шалгана", "JG Free-г нээнэ", "“Ирсэн зурвас” дээр дарна", "“Тасалбар” хэсгийг нээнэ", "Тасалбараа сонгоно", "“Бүртгүүлэх” дээр дарна", "“Баталгаажуулах” дээр дарна"],
+    contract: ["LINE-д “Тоглогчийн гэрээ” сонгоно", "“Хүсэлт гаргах” дээр дарна", "Доод тал нь 3,000 оруулна (жишээ: 5,000)", "Шалгаад нүдийг чагтална", "Гэрээг уншиж зөвшөөрвөл чагтлаад илгээнэ", "“Боловсруулж байна” гэвэл хүсэлт хүлээн авсан"]
+  },
+  ne: {
+    gameid: ["Game ID खोल्नुहोस्", "JG Club खोज्नुहोस्", "नतिजाबाट JG Club खोल्नुहोस्", "माथि दायाँतिरको त्रिकोण थिच्नुहोस्", "जाँचेर “मेरो डेटा साझा गर्नुहोस्” छान्नुहोस्"],
+    ticket: ["LINE को सूचना हेर्नुहोस्", "JG Free खोल्नुहोस्", "“इनबक्स” थिच्नुहोस्", "“टिकट” खोल्नुहोस्", "आफ्नो टिकट छान्नुहोस्", "“दर्ता गर्नुहोस्” थिच्नुहोस्", "“पुष्टि गर्नुहोस्” थिच्नुहोस्"],
+    contract: ["LINE मा “खेलाडी सम्झौता” छान्नुहोस्", "“आवेदन दिनुहोस्” थिच्नुहोस्", "कम्तीमा 3,000 लेख्नुहोस् (जस्तै 5,000)", "जाँचेर बाकसमा चिनो लगाउनुहोस्", "सम्झौता पढ्नुहोस् र सहमत भए चिनो लगाएर पठाउनुहोस्", "“प्रक्रियामा छ” भनेको आवेदन प्राप्त भयो"]
+  },
+  pl: {
+    gameid: ["Otwórz Game ID", "Wyszukaj JG Club", "Otwórz JG Club w wynikach", "Dotknij trójkąta w prawym górnym rogu", "Sprawdź i wybierz „Udostępnij moje dane”"],
+    ticket: ["Sprawdź powiadomienie w LINE", "Otwórz JG Free", "Dotknij „Skrzynka odbiorcza”", "Otwórz „Bilety”", "Wybierz swój bilet", "Dotknij „Zapisz się”", "Dotknij „Potwierdź”"],
+    contract: ["Wybierz „Umowa zawodnika” w LINE", "Dotknij „Złóż wniosek”", "Wpisz co najmniej 3 000 (np. 5 000)", "Sprawdź dane i zaznacz pole", "Przeczytaj umowę. Jeśli się zgadzasz, zaznacz pole i wyślij", "„W trakcie rozpatrywania” potwierdza odbiór"]
+  },
+  he: {
+    gameid: ["פתחו את Game ID", "חפשו את JG Club", "פתחו את JG Club בתוצאות", "הקישו על המשולש בפינה הימנית העליונה", "בדקו ובחרו „שיתוף הנתונים שלי”"],
+    ticket: ["בדקו את ההודעה ב־LINE", "פתחו את JG Free", "הקישו על „דואר נכנס”", "פתחו את „כרטיסים”", "בחרו את הכרטיס שלכם", "הקישו על „הרשמה”", "הקישו על „אישור”"],
+    contract: ["בחרו „חוזה שחקן” ב־LINE", "הקישו על „הגשת בקשה”", "הזינו לפחות 3,000 (לדוגמה: 5,000)", "בדקו וסמנו את התיבה", "קראו את החוזה, סמנו ושלחו אם אתם מסכימים", "„בטיפול” פירושו שהבקשה התקבלה"]
+  },
+  bn: {
+    gameid: ["Game ID খুলুন", "JG Club খুঁজুন", "ফলাফল থেকে JG Club খুলুন", "ওপরে ডান দিকে ত্রিভুজে ট্যাপ করুন", "যাচাই করে “আমার তথ্য শেয়ার করুন” বেছে নিন"],
+    ticket: ["LINE-এর বিজ্ঞপ্তি দেখুন", "JG Free খুলুন", "“ইনবক্স” ট্যাপ করুন", "“টিকিট” খুলুন", "আপনার টিকিট বেছে নিন", "“নিবন্ধন করুন” ট্যাপ করুন", "“নিশ্চিত করুন” ট্যাপ করুন"],
+    contract: ["LINE-এ “খেলোয়াড় চুক্তি” বেছে নিন", "“আবেদন করুন” ট্যাপ করুন", "অন্তত 3,000 লিখুন (যেমন 5,000)", "যাচাই করে বাক্সে টিক দিন", "চুক্তি পড়ে সম্মত হলে টিক দিয়ে জমা দিন", "“প্রক্রিয়াধীন” মানে আবেদন পাওয়া গেছে"]
+  },
+  ur: {
+    gameid: ["Game ID کھولیں", "JG Club تلاش کریں", "نتائج میں JG Club کھولیں", "اوپر دائیں جانب مثلث پر ٹیپ کریں", "جانچ کر ”میرا ڈیٹا شیئر کریں“ منتخب کریں"],
+    ticket: ["LINE پر اطلاع دیکھیں", "JG Free کھولیں", "”ان باکس“ پر ٹیپ کریں", "”ٹکٹ“ کھولیں", "اپنا ٹکٹ منتخب کریں", "”رجسٹر کریں“ پر ٹیپ کریں", "”تصدیق کریں“ پر ٹیپ کریں"],
+    contract: ["LINE پر ”کھلاڑی کا معاہدہ“ منتخب کریں", "”درخواست دیں“ پر ٹیپ کریں", "کم از کم 3,000 درج کریں (مثلاً 5,000)", "جانچ کر خانے پر نشان لگائیں", "معاہدہ پڑھیں، متفق ہوں تو نشان لگا کر بھیجیں", "”زیر کارروائی“ یعنی درخواست موصول ہو گئی"]
+  },
+  fa: {
+    gameid: ["Game ID را باز کنید", "JG Club را جست‌وجو کنید", "JG Club را از نتایج باز کنید", "روی مثلث بالا سمت راست بزنید", "بررسی کنید و «اشتراک‌گذاری داده‌های من» را بزنید"],
+    ticket: ["اعلان LINE را ببینید", "JG Free را باز کنید", "«صندوق ورودی» را بزنید", "«بلیت‌ها» را باز کنید", "بلیت خود را انتخاب کنید", "روی «ثبت‌نام» بزنید", "«تأیید» را بزنید"],
+    contract: ["«قرارداد بازیکن» را در LINE انتخاب کنید", "«درخواست» را بزنید", "حداقل 3,000 وارد کنید (مثلاً 5,000)", "بررسی کنید و کادر را علامت بزنید", "قرارداد را بخوانید و در صورت موافقت علامت بزنید و بفرستید", "«در حال بررسی» یعنی درخواست دریافت شده است"]
+  },
+  sv: {
+    gameid: ["Öppna Game ID", "Sök efter JG Club", "Öppna JG Club i sökresultatet", "Tryck på triangeln uppe till höger", "Kontrollera och välj ”Dela mina uppgifter”"],
+    ticket: ["Läs aviseringen på LINE", "Öppna JG Free", "Tryck på ”Inkorg”", "Öppna ”Biljetter”", "Välj din biljett", "Tryck på ”Anmäl dig”", "Tryck på ”Bekräfta”"],
+    contract: ["Välj ”Spelaravtal” på LINE", "Tryck på ”Ansök”", "Ange minst 3 000 (t.ex. 5 000)", "Kontrollera och kryssa i rutan", "Läs avtalet, kryssa i och skicka om du godkänner det", "”Behandlas” betyder att ansökan tagits emot"]
+  },
+  uk: {
+    gameid: ["Відкрийте Game ID", "Знайдіть JG Club", "Відкрийте JG Club у результатах", "Натисніть трикутник угорі праворуч", "Перевірте й виберіть «Поділитися моїми даними»"],
+    ticket: ["Перегляньте сповіщення в LINE", "Відкрийте JG Free", "Натисніть «Вхідні»", "Відкрийте «Квитки»", "Виберіть свій квиток", "Натисніть «Зареєструватися»", "Натисніть «Підтвердити»"],
+    contract: ["Виберіть «Контракт гравця» в LINE", "Натисніть «Подати заявку»", "Укажіть щонайменше 3 000 (наприклад, 5 000)", "Перевірте дані й поставте позначку", "Прочитайте контракт. Якщо згодні, поставте позначку й надішліть", "«В обробці» означає, що заявку отримано"]
+  }
+};
+
 const gameIdGuideSteps = {
   en: [
     { title: "Download the app", body: "Download Game ID from the App Store or Google Play." },
@@ -7142,6 +7296,19 @@ function renderGameIdGuide() {
   `).join("");
 }
 
+function renderJgScreens() {
+  const captions = jgScreenCaptions[currentLang] || jgScreenCaptions.en;
+  document.querySelectorAll(".jg-screens").forEach(list => {
+    const flow = list.dataset.flow;
+    list.innerHTML = captions[flow].map((caption, i) => `
+      <li>
+        <img src="assets/jg-free/${flow}-${i + 1}.png" alt="" loading="lazy">
+        <div class="jg-caption"><span>${escapeHtml(caption)}</span></div>
+      </li>
+    `).join("");
+  });
+}
+
 function applyLanguage(lang) {
   currentLang = translations[lang] ? lang : "en";
   document.documentElement.lang = locales[currentLang] || currentLang;
@@ -7153,6 +7320,7 @@ function applyLanguage(lang) {
 
   renderLanguages();
   renderGameIdGuide();
+  renderJgScreens();
   renderEvents();
 }
 

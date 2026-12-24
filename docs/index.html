@@ -10,7 +10,7 @@
       content="International visitor guide for GoodGame Poker Live Shinjuku, an amusement poker room in Shinjuku, Tokyo."
     >
     <link rel="icon" href="assets/logo-shinjuku.png">
-    <link rel="stylesheet" href="styles.css?v=jg-registration">
+    <link rel="stylesheet" href="styles.css?v=jg-screens">
   </head>
   <body>
     <header class="site-header">
@@ -161,7 +161,10 @@
           <ol class="jg-steps" id="jg-setup">
             <li>
               <div>
-                <h3 data-i18n="jgDownload">Download JOPT Games</h3>
+                <h3 class="jg-app-title">
+                  <img src="assets/jg-free/app.png" alt="" width="88" height="85" loading="lazy">
+                  <span data-i18n="jgDownload">Download JOPT Games</span>
+                </h3>
                 <p data-i18n="jgCreate"></p>
               </div>
               <div class="jg-codes" data-links-from=".jg-stores"></div>
@@ -170,8 +173,14 @@
               <div>
                 <p data-i18n="jgJoin"></p>
                 <div class="jg-clubs">
-                  <bdi dir="ltr">JG Free <span>ID: 100000</span></bdi>
-                  <bdi dir="ltr">JG Pro <span>ID: 200000</span></bdi>
+                  <bdi dir="ltr">
+                    <img src="assets/jg-free/club-free.png" alt="" width="157" height="152" loading="lazy">
+                    JG Free <span>ID: 100000</span>
+                  </bdi>
+                  <bdi dir="ltr">
+                    <img src="assets/jg-free/club-pro.png" alt="" width="158" height="153" loading="lazy">
+                    JG Pro <span>ID: 200000</span>
+                  </bdi>
                 </div>
               </div>
             </li>
@@ -182,8 +191,14 @@
               </div>
               <div class="jg-codes" data-links-from=".jg-line"></div>
             </li>
-            <li><p data-i18n="jgLink"></p></li>
-            <li><p data-i18n="jgShare"></p></li>
+            <li>
+              <p data-i18n="jgLink"></p>
+              <img class="jg-link-screen" src="assets/jg-free/link.png" alt="" width="240" height="208" loading="lazy">
+            </li>
+            <li>
+              <p data-i18n="jgShare"></p>
+              <ol class="jg-screens" data-flow="gameid"></ol>
+            </li>
           </ol>
           <ol class="jg-steps" id="jg-claim" hidden>
             <li><p data-i18n="jgQualify"></p></li>
@@ -193,10 +208,14 @@
                 <h3 data-i18n="jgCheck"></h3>
                 <p data-i18n="jgCheckText"></p>
                 <p data-i18n="jgEnter"></p>
-                <p class="jg-credit" data-i18n="jgCredit"></p>
               </div>
+              <ol class="jg-screens" data-flow="ticket"></ol>
+              <p class="jg-credit" data-i18n="jgCredit"></p>
             </li>
-            <li><p data-i18n="jgSponsor"></p></li>
+            <li>
+              <p data-i18n="jgSponsor"></p>
+              <ol class="jg-screens" data-flow="contract"></ol>
+            </li>
           </ol>
         </div>
       </section>
@@ -315,6 +334,6 @@
       </div>
     </dialog>
 
-    <script src="app.js?v=jg-registration"></script>
+    <script src="app.js?v=jg-screens"></script>
   </body>
 </html>

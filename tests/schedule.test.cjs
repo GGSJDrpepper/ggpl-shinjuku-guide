@@ -174,6 +174,30 @@ test("all language options have complete page, ring game and registration copy",
   }
 });
 
+test("JG Free screenshots have matching local assets and captions in each language", async () => {
+  const { page, document } = await guide("2026-12-24T18:00");
+  const flows = { gameid: 5, ticket: 7, contract: 6 };
+  const lists = Object.keys(flows).map(flow => ({ dataset: { flow } }));
+  document.querySelectorAll = selector => selector === ".jg-screens" ? lists : [];
+  const { locales, jgScreenCaptions } = vm.runInContext("({ locales, jgScreenCaptions })", page);
+  for (const lang of Object.keys(locales)) {
+    page.applyLanguage(lang);
+    for (const { dataset: { flow }, innerHTML } of lists) {
+      const captions = jgScreenCaptions[lang][flow];
+      assert.equal(captions.length, flows[flow]);
+      assert.ok(captions.every(text => text.trim()));
+      assert.ok(innerHTML.includes(page.escapeHtml(captions[0])));
+      const images = [...innerHTML.matchAll(/<img src="([^"]+)"/g)].map(match => match[1]);
+      assert.equal(images.length, captions.length);
+      for (const [i, path] of images.entries()) {
+        assert.equal(path, `assets/jg-free/${flow}-${i + 1}.png`);
+        if (lang === "en") assert.ok(require.resolve("../docs/" + path));
+      }
+    }
+    assert.match(jgScreenCaptions[lang].contract[2], /3[.,\s]000.*5[.,\s]000/);
+  }
+});
+
 test("PokerGuild conditions retain seat deadlines, totals and placement counts", async () => {
   const { page } = await guide("2026-12-24T18:00");
   const offer = { ja: "Friday Classic 4K 【Lv.2終了時までのご着席で1,000円引き】" };
