@@ -220,7 +220,7 @@ a {
 }
 
 .language-switcher select {
-  width: clamp(148px, 18vw, 196px);
+  width: 212px;
   min-height: 40px;
   padding: 0 34px 0 12px;
   border: 1px solid var(--line);
@@ -1354,9 +1354,7 @@ a {
 }
 
 .cash-game-chip-row span {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
+  overflow-wrap: anywhere;
   color: var(--muted);
   font-size: 14px;
   font-weight: 800;
@@ -1518,6 +1516,7 @@ a {
 
 .prize-rank-card ul {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 4px;
   margin: 0;
   padding: 4px 0;
@@ -1549,7 +1548,12 @@ a {
   vertical-align: middle;
   max-width: 100%;
   min-height: 22px;
-  overflow-wrap: break-word;
+}
+
+.jg-entry > span {
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
 }
 
 .jg-info,
@@ -1939,8 +1943,19 @@ html:has(#jg-guide[open]) {
 }
 
 @media (max-width: 980px) {
+  .cash-game-chip-row strong {
+    flex-direction: column;
+    align-items: end;
+  }
+
   .site-header {
     grid-template-columns: 1fr auto;
+    row-gap: 10px;
+  }
+
+  .language-switcher {
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .nav-links {
@@ -2025,7 +2040,8 @@ html:has(#jg-guide[open]) {
   }
 
   .language-switcher select {
-    width: clamp(148px, 45vw, 184px);
+    width: clamp(148px, calc(100vw - 156px), 198px);
+    padding-inline: 6px 20px;
     min-height: 38px;
     font-size: 12.5px;
   }
@@ -2111,8 +2127,8 @@ html:has(#jg-guide[open]) {
   }
 
   .hours-row {
-    grid-template-columns: minmax(96px, 1fr) minmax(112px, auto);
-    gap: 16px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 12px;
   }
 
   .hours-row dt,
@@ -2250,6 +2266,15 @@ html:has(#jg-guide[open]) {
 }
 
 @media (max-width: 360px) {
+  .prize-rank-card {
+    gap: 6px;
+  }
+
+  .prize-rank-card strong {
+    min-width: 44px;
+    padding-inline: 6px;
+  }
+
   .cash-game-chips {
     grid-template-columns: 1fr;
   }

@@ -10,21 +10,21 @@
       content="International visitor guide for GoodGame Poker Live Shinjuku, an amusement poker room in Shinjuku, Tokyo."
     >
     <link rel="icon" href="assets/logo-shinjuku.png">
-    <link rel="stylesheet" href="styles.css?v=20261224-jg-download">
+    <link rel="stylesheet" href="styles.css?v=20261224-languages">
   </head>
   <body>
-    <header class="site-header" aria-label="Primary">
+    <header class="site-header">
       <a class="brand" href="#top" aria-label="GoodGame Poker Live Shinjuku">
         <img class="brand-logo" src="assets/logo-shinjuku.png" alt="GoodGame Poker Live Shinjuku">
       </a>
-      <nav class="nav-links" aria-label="Page sections">
+      <nav class="nav-links">
         <a href="#events" data-i18n="navEvents">Game</a>
         <a href="#apply" data-i18n="navApply">Review</a>
-        <a href="#gameid" data-i18n="navGameId">Game ID set up</a>
+        <a href="#gameid" data-i18n="navGameId">Game ID setup</a>
       </nav>
       <div class="language-switcher">
-        <label class="sr-only" for="language-select">Language</label>
-        <select id="language-select" aria-label="Language">
+        <label class="sr-only" for="language-select" data-i18n="languageLabel">Language</label>
+        <select id="language-select">
           <option value="en">🇺🇸 English</option>
           <option value="ko">🇰🇷 한국어</option>
           <option value="zh">🇨🇳 简体中文</option>
@@ -39,7 +39,11 @@
           <option value="fr">🇫🇷 Français</option>
           <option value="de">🇩🇪 Deutsch</option>
           <option value="it">🇮🇹 Italiano</option>
-          <option value="ptBR">🇧🇷 Português</option>
+          <option value="ptBR">🇧🇷 Português (Brasil)</option>
+          <option value="ru">🇷🇺 Русский</option>
+          <option value="hi">🇮🇳 हिन्दी</option>
+          <option value="ms">🇲🇾 Bahasa Melayu</option>
+          <option value="nl">🇳🇱 Nederlands</option>
         </select>
       </div>
     </header>
@@ -52,26 +56,26 @@
           <p class="eyebrow" data-i18n="eyebrow">Amusement poker room in Tokyo</p>
           <h1 data-i18n="heroTitle">GoodGame Poker Live Shinjuku</h1>
           <p class="hero-copy" data-i18n="heroCopy">
-            Welcome to GoodGame Poker Live Shinjuku. We are part of one of Japan's largest poker groups, and visitors from around the world can enjoy ring games and tournaments in the heart of Tokyo.
+            Welcome to GoodGame Poker Live Shinjuku, part of one of Japan’s largest poker groups. Join players from around the world for ring games and tournaments in the heart of Tokyo.
           </p>
           <p class="compliance-note" data-i18n="compliance">
-            Real-money poker gambling is illegal in Japan; amusement poker is played without cash betting or cash-out.
+            Playing poker for real money is illegal in Japan. We play without cash bets, and chips cannot be exchanged for cash.
           </p>
         </div>
       </section>
 
-      <nav class="hero-actions" aria-label="Primary actions">
-        <a class="button button-primary" href="#events" data-i18n="ctaEvents">View Events</a>
-      </nav>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#events" data-i18n="ctaEvents">View schedule</a>
+      </div>
 
       <section id="events" class="section section-light">
         <div class="section-inner">
           <div class="section-heading event-heading">
             <div>
-              <p class="section-kicker" data-i18n="eventsKicker">Updated schedule</p>
-              <h2 data-i18n="eventsTitle">Upcoming events</h2>
+              <p class="section-kicker" data-i18n="eventsKicker">PokerGuild schedule</p>
+              <h2 id="events-title" data-i18n="eventsTitle">Upcoming games</h2>
             </div>
-            <div class="filter-tabs" aria-label="Event filter">
+            <div class="filter-tabs" role="group" aria-labelledby="events-title">
               <button type="button" data-filter="tournament" aria-pressed="true" data-i18n="filterTournament">Tournament</button>
               <button type="button" data-filter="ring" aria-pressed="false" data-i18n="filterRing">Amusement Cash Game</button>
             </div>
@@ -87,35 +91,35 @@
           <dl class="hours-table">
             <div class="hours-row">
               <dt data-i18n="hoursMondayLabel">Monday</dt>
-              <dd data-i18n="hoursWeekdayTime">1 PM-11:30 PM</dd>
+              <dd data-i18n="hoursWeekdayTime">1 PM–11:30 PM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursTuesdayLabel">Tuesday</dt>
-              <dd data-i18n="hoursWeekdayTime">1 PM-11:30 PM</dd>
+              <dd data-i18n="hoursWeekdayTime">1 PM–11:30 PM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursWednesdayLabel">Wednesday</dt>
-              <dd data-i18n="hoursWeekdayTime">1 PM-11:30 PM</dd>
+              <dd data-i18n="hoursWeekdayTime">1 PM–11:30 PM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursThursdayLabel">Thursday</dt>
-              <dd data-i18n="hoursWeekdayTime">1 PM-11:30 PM</dd>
+              <dd data-i18n="hoursWeekdayTime">1 PM–11:30 PM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursFridayLabel">Friday</dt>
-              <dd data-i18n="hoursFridayTime">1 PM-5 AM</dd>
+              <dd data-i18n="hoursFridayTime">1 PM–5 AM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursSaturdayLabel">Saturday</dt>
-              <dd data-i18n="hoursSaturdayTime">11 AM-5 AM</dd>
+              <dd data-i18n="hoursSaturdayTime">11 AM–5 AM</dd>
             </div>
             <div class="hours-row">
               <dt data-i18n="hoursSundayLabel">Sunday</dt>
-              <dd data-i18n="hoursSundayTime">11 AM-11:30 PM</dd>
+              <dd data-i18n="hoursSundayTime">11 AM–11:30 PM</dd>
             </div>
             <div class="hours-row hours-note">
-              <dt data-i18n="hoursHolidayEveLabel">Day before public holidays</dt>
-              <dd data-i18n="hoursHolidayEveTime">Open until 5 AM</dd>
+              <dt data-i18n="hoursHolidayEveLabel">Before a public holiday</dt>
+              <dd data-i18n="hoursHolidayEveTime">Open until 5 AM the next day</dd>
             </div>
           </dl>
         </div>
@@ -127,10 +131,10 @@
             <p class="section-kicker" data-i18n="applyKicker">Google Review Benefit</p>
             <h2 data-i18n="applyTitle">Post a Google review and get one free drink.</h2>
             <p data-i18n="reviewCopy">
-              After your visit, please share a detailed Google review in the language you are most comfortable with.
+              After your visit, write a detailed Google review in the language you prefer.
             </p>
             <p class="review-offer" data-i18n="reviewOffer">
-              Soft drinks and alcoholic drinks are included, up to 800 yen. Please show your posted review to staff.
+              Choose a soft drink or an alcoholic drink worth up to 800 yen. Show your published review to a staff member.
             </p>
           </div>
           <a
@@ -139,8 +143,8 @@
             target="_blank"
             rel="noopener"
           >
-            <img src="assets/google-review-qr.svg?v=google-review-20260619-b" alt="Google Review QR code">
-            <span data-i18n="reviewQrText">Scan to open Google Review</span>
+            <img src="assets/google-review-qr.svg?v=google-review-20260619-b" alt="">
+            <span data-i18n="reviewQrText">Scan to write a Google review</span>
           </a>
         </div>
       </section>
@@ -151,7 +155,7 @@
             <p class="section-kicker" data-i18n="gameIdKicker">Game ID</p>
             <h2 data-i18n="gameIdTitle">Game ID setup guide</h2>
             <p data-i18n="gameIdIntro">
-              Use this guide to create your Game ID account, find GGPL Shinjuku, and share the data needed for store services.
+              Create a Game ID account, find GGPL Shinjuku and share the information the club needs to register you.
             </p>
           </div>
           <div id="gameid-guide" class="gameid-guide" aria-live="polite"></div>
@@ -165,7 +169,7 @@
       <section class="translation-note-section" aria-labelledby="translation-note-title">
         <div class="translation-note-inner">
           <p class="section-kicker" data-i18n="translationNoticeKicker">Translation notice</p>
-          <h2 id="translation-note-title" data-i18n="translationNoticeTitle">About multilingual text</h2>
+          <h2 id="translation-note-title" data-i18n="translationNoticeTitle">About the translations</h2>
           <p data-i18n="translationNoticeCopy">
             This guide uses AI translation to make the information easier for overseas visitors to understand. Some wording may be incorrect or unclear. If anything seems different from the official rules or in-store guidance, please ask staff.
           </p>
@@ -176,7 +180,7 @@
 
     <footer class="site-footer">
       <p data-i18n="footerNote">
-        Draft international guide based on public Japanese site information. Confirm event terms before publishing.
+        All times are shown in Japan Standard Time (JST).
       </p>
     </footer>
 
@@ -249,6 +253,6 @@
       </div>
     </dialog>
 
-    <script src="app.js?v=20261224-jg-download"></script>
+    <script src="app.js?v=20261224-languages"></script>
   </body>
 </html>

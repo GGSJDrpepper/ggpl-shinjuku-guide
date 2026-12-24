@@ -116,7 +116,7 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
   }];
   await tick(5 * minute);
   const langs = vm.runInContext("Object.keys(locales)", page);
-  assert.equal(langs.length, 15);
+  assert.equal(langs.length, 19);
   for (const lang of langs) {
     page.applyLanguage(lang);
     assert.equal(list.innerHTML.match(/aria-controls="jg-guide"/g).length, 2);
@@ -130,4 +130,66 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
     assert.doesNotMatch(page.renderEntryRights("JOPT権利 3権利"), /jg-info/);
     assert.equal(page.renderEntryRights("<test>"), "&lt;test&gt;");
   }
+});
+
+test("all language options have complete page, ring game and registration copy", async () => {
+  const { page, document } = await guide("2026-12-24T18:00");
+  const html = readFileSync(require.resolve("../docs/index.html"), "utf8");
+  const options = [...html.matchAll(/<option value="(\w+)"/g)].map(m => m[1]).sort();
+  const keys = new Set([...html.matchAll(/data-i18n="(\w+)"/g), ...app.matchAll(/\bt\("(\w+)"\)/g)].map(m => m[1]));
+  const { locales, translations, gameIdGuideSteps, ringGameGuideCopy } = vm.runInContext(
+    "({ locales, translations, gameIdGuideSteps, ringGameGuideCopy })", page);
+  assert.deepEqual(options, Object.keys(locales).sort());
+  for (const lang of options) {
+    page.applyLanguage(lang);
+    assert.equal(document.documentElement.lang, locales[lang]);
+    for (const key of keys) assert.ok(translations[lang][key]?.trim(), lang + ": " + key);
+    assert.equal(ringGameGuideCopy[lang].filter(Boolean).length, 7);
+    const steps = gameIdGuideSteps[lang];
+    assert.equal(steps.length, 20);
+    assert.ok(steps[3].body.includes("Entrar / Logar"), lang);
+    assert.ok(steps[8].body.includes("090 → 90"), lang);
+    for (const [i, step] of steps.entries()) {
+      assert.ok(step.title && step.body);
+      if (lang !== "en") assert.notEqual(step.body, gameIdGuideSteps.en[i].body, lang + ": " + i);
+      if (gameIdGuideSteps.en[i].note) assert.ok(step.note);
+      assert.equal(step.flag, gameIdGuideSteps.en[i].flag);
+    }
+    if (lang !== "en") {
+      for (const key of ["eventPrevDay", "eventNextDay", "cashGamePeriodDay", "cashGamePeriodNight", "eventsSource", "eventStartLate"]) {
+        assert.notEqual(page.t(key), translations.en[key], lang + ": " + key);
+      }
+    }
+    assert.match(page.t("reviewOffer"), /800/);
+    assert.match(page.t("jgCheckText"), /30/);
+    assert.match(page.t("jgExample"), /8.*3.*5/);
+    assert.doesNotMatch(page.renderCashGameGuide({}), /undefined|NaN/);
+  }
+});
+
+test("PokerGuild conditions retain seat deadlines, totals and placement counts", async () => {
+  const { page } = await guide("2026-12-24T18:00");
+  const offer = { ja: "Friday Classic 4K 【Lv.2終了時までのご着席で1,000円引き】" };
+  const satellite = { ja: "【上位7名合計21権利】JOPTバズーカサテライト" };
+  for (const lang of vm.runInContext("Object.keys(locales)", page)) {
+    page.applyLanguage(lang);
+    const discount = page.tournamentTitle(offer);
+    const title = page.tournamentTitle(satellite);
+    const thousand = (1000).toLocaleString(page.document.documentElement.lang);
+    assert.ok(discount.includes("Friday Classic 4K") && discount.includes("2") && discount.includes(thousand));
+    assert.equal(page.displayEntryFee("1,000 JPY"), thousand + " JPY");
+    assert.equal(page.displayEntryFee("Free"), "Free");
+    assert.ok(page.formatChipAmount({ chips: "1,000" }).includes(thousand));
+    assert.ok(title.includes("JOPT") && title.includes("7") && title.includes("21"));
+    assert.doesNotMatch(discount + title, /[{}]|undefined/);
+    if (lang !== "ja") assert.doesNotMatch(discount + title, /終了時|上位|権利/);
+    assert.equal(page.tournamentTitle("Special Event"), "Special Event");
+  }
+  page.applyLanguage("ru");
+  assert.equal(page.entryRightCount("21"), "21 право на участие");
+  assert.equal(page.entryRightCount("3"), "3 права на участие");
+  assert.equal(page.entryRightCount("11"), "11 прав на участие");
+  page.applyLanguage("en");
+  assert.equal(page.formatChipAmount({ chips: "1" }), "1 chip");
+  assert.equal(page.entryRightCount("1"), "1 entry right");
 });
