@@ -10,7 +10,7 @@
       content="International visitor guide for GoodGame Poker Live Shinjuku, an amusement poker room in Shinjuku, Tokyo."
     >
     <link rel="icon" href="assets/logo-shinjuku.png">
-    <link rel="stylesheet" href="styles.css?v=20261224-languages">
+    <link rel="stylesheet" href="styles.css?v=languages30">
   </head>
   <body>
     <header class="site-header">
@@ -22,31 +22,12 @@
         <a href="#apply" data-i18n="navApply">Review</a>
         <a href="#gameid" data-i18n="navGameId">Game ID setup</a>
       </nav>
-      <div class="language-switcher">
-        <label class="sr-only" for="language-select" data-i18n="languageLabel">Language</label>
-        <select id="language-select">
-          <option value="en">🇺🇸 English</option>
-          <option value="ko">🇰🇷 한국어</option>
-          <option value="zh">🇨🇳 简体中文</option>
-          <option value="zhTW">🇹🇼 繁體中文（台灣）</option>
-          <option value="zhHK">🇭🇰 繁體中文（香港）</option>
-          <option value="ja">🇯🇵 日本語</option>
-          <option value="th">🇹🇭 ไทย</option>
-          <option value="vi">🇻🇳 Tiếng Việt</option>
-          <option value="id">🇮🇩 Bahasa Indonesia</option>
-          <option value="tl">🇵🇭 Filipino</option>
-          <option value="es">🇪🇸 Español</option>
-          <option value="fr">🇫🇷 Français</option>
-          <option value="de">🇩🇪 Deutsch</option>
-          <option value="it">🇮🇹 Italiano</option>
-          <option value="ptBR">🇧🇷 Português (Brasil)</option>
-          <option value="ru">🇷🇺 Русский</option>
-          <option value="hi">🇮🇳 हिन्दी</option>
-          <option value="ms">🇲🇾 Bahasa Melayu</option>
-          <option value="nl">🇳🇱 Nederlands</option>
-          <option value="tr">🇹🇷 Türkçe</option>
-        </select>
-      </div>
+      <button type="button" class="language-switcher" id="language-select" aria-haspopup="dialog" aria-controls="languages">
+        <svg class="jg-icon" aria-hidden="true"><use href="#icon-globe"></use></svg>
+        <span class="sr-only" data-i18n="languageLabel">Language</span>
+        <bdi id="language-name">English</bdi>
+        <svg class="jg-icon" aria-hidden="true"><use href="#icon-down"></use></svg>
+      </button>
     </header>
 
     <main id="top">
@@ -187,6 +168,15 @@
 
     <!-- Lucide icons, v0.468.0. See assets/lucide-LICENSE.txt. -->
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+      <symbol id="icon-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M2 12h20M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+      </symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
       <symbol id="icon-info" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="10" />
         <path d="M12 16v-4" />
@@ -203,6 +193,24 @@
         <path d="m6 6 12 12" />
       </symbol>
     </svg>
+
+    <dialog id="languages" aria-labelledby="languages-title">
+      <header class="languages-top">
+        <h2 id="languages-title"></h2>
+        <form method="dialog">
+          <button type="submit" class="jg-close" autofocus>
+            <svg aria-hidden="true" class="jg-icon"><use href="#icon-x"></use></svg>
+            <span class="sr-only" data-i18n="jgClose">Close</span>
+          </button>
+        </form>
+        <label class="language-search">
+          <svg aria-hidden="true" class="jg-icon"><use href="#icon-search"></use></svg>
+          <input type="search" id="language-search" autocomplete="off" dir="auto">
+        </label>
+      </header>
+      <div id="language-groups"></div>
+      <p id="no-languages" role="status" hidden></p>
+    </dialog>
 
     <dialog id="jg-guide" aria-labelledby="jg-title">
       <header class="jg-bar">
@@ -254,6 +262,6 @@
       </div>
     </dialog>
 
-    <script src="app.js?v=20261224-tr"></script>
+    <script src="app.js?v=languages30"></script>
   </body>
 </html>

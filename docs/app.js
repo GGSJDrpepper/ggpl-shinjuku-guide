@@ -1658,6 +1658,836 @@ const translations = {
     languageLabel: "Dil",
     seatDiscount: "{level}. seviyenin sonuna kadar masaya oturursanız {yen} yen indirim",
     satelliteRights: "İlk {players} oyuncu için toplam {rights}"
+  },
+  ar: {
+    navEvents: "الألعاب",
+    navApply: "التقييمات",
+    navGameId: "التسجيل في Game ID",
+    eyebrow: "نادي بوكر ترفيهي في طوكيو",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "أهلًا بكم في GoodGame Poker Live Shinjuku، أحد أندية كبرى مجموعات البوكر في اليابان. شاركوا في ألعاب الطاولات والبطولات مع لاعبين من مختلف أنحاء العالم في قلب طوكيو.",
+    compliance: "يحظر القانون الياباني لعب البوكر مقابل المال. لا نسمح بالمراهنة بالمال أو استبدال رقائق اللعب بالنقود.",
+    ctaEvents: "عرض الجدول",
+    eventsKicker: "جدول PokerGuild",
+    eventsTitle: "الألعاب القادمة",
+    filterTournament: "البطولات",
+    filterRing: "ألعاب الطاولات",
+    hoursKicker: "مواعيد النادي",
+    hoursTitle: "ساعات العمل",
+    hoursMondayLabel: "الاثنين",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "الثلاثاء",
+    hoursWednesdayLabel: "الأربعاء",
+    hoursThursdayLabel: "الخميس",
+    hoursFridayLabel: "الجمعة",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "السبت",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "الأحد",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "عشية العطلات الرسمية",
+    hoursHolidayEveTime: "حتى الخامسة من صباح اليوم التالي",
+    applyKicker: "تقييمات Google",
+    applyTitle: "اكتب تقييمًا على Google واحصل على مشروب مجاني",
+    reviewCopy: "بعد زيارتك، شارك تجربتك بالتفصيل على Google باللغة التي تفضلها.",
+    reviewOffer: "اختر مشروبًا غازيًا أو كحوليًا لا يتجاوز سعره 800 ين، وأرِ أحد الموظفين التقييم الذي نشرته.",
+    reviewQrText: "امسح الرمز لكتابة تقييم على Google",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "دليل التسجيل في Game ID",
+    gameIdIntro: "أنشئ حسابًا في Game ID، وابحث عن GGPL Shinjuku، ثم شارك المعلومات اللازمة للتسجيل في النادي.",
+    gameIdShowMore: "عرض المزيد",
+    gameIdStaffNote: "قد تختلف الشاشات قليلًا حسب الجهاز وإصدار التطبيق. اطلب مساعدة الموظفين عند الحاجة.",
+    translationNoticeKicker: "ملاحظة حول الترجمة",
+    translationNoticeTitle: "عن ترجمات الدليل",
+    translationNoticeCopy: "ترجمنا هذا الدليل بمساعدة الذكاء الاصطناعي لتسهيل قراءته على الزوار من الخارج. قد تكون بعض العبارات غير دقيقة أو غير واضحة. إذا لاحظت اختلافًا عن القواعد الرسمية أو إرشادات النادي، فاستفسر من الموظفين.",
+    footerNote: "جميع الأوقات بتوقيت اليابان (JST).",
+    jgClose: "إغلاق",
+    jgTitle: "كيف تستخدم حقوق المشاركة في JG Free؟",
+    jgIntro: "يتيح لك JG Free المشاركة في بطولات مجانية عبر تطبيق JOPT Games. يحدد ترتيبك في بطولة النادي عدد حقوق المشاركة التي يمكن للنادي ترشيحك للحصول عليها.",
+    jgDownload: "تنزيل JOPT Games",
+    jgLine: "حساب JG Club الرسمي على LINE",
+    jgRegister: "التسجيل لأول مرة",
+    jgApply: "قدّم طلبك في النادي",
+    jgApplyText: "بعد البطولة، امسح رمز QR المخصص للإبلاغ عن النتائج في النادي وقدّم نتيجتك بنفسك.",
+    jgCheck: "تحقق من تذاكرك",
+    jgCheckText: "يتحقق النادي من نتيجتك ويرسل الترشيح. بعد موافقة JG Club، افتح JG Free ← صندوق الوارد ← التذاكر. التذاكر صالحة لمدة 30 يومًا من تاريخ الإصدار.",
+    jgPlay: "طابق رقم التذكرة",
+    jgPlayText: "اختر البطولة المجانية التي تحمل نفس رقم تذكرتك. لا يمكن دمج التذاكر.",
+    jgExample: "مثلًا، قد تحصل مقابل 8 حقوق مشاركة على تذكرة لبطولة Freeroll 3 وأخرى لبطولة Freeroll 5، وليس ثماني تذاكر.",
+    eventsUpdateError: "تعذّر تحديث الجدول.",
+    eventsUpdated: "آخر تحديث",
+    cashGamePeriodSelect: "أوقات ألعاب الطاولات",
+    cashGamePeriodDay: "نهارًا",
+    cashGamePeriodNight: "آخر الليل",
+    eventDateSelect: "اختر تاريخ البطولة",
+    eventPrevDay: "التاريخ السابق",
+    eventNextDay: "التاريخ التالي",
+    cashGameUnlimitedChips: "رقائق غير محدودة",
+    cashGameChipPurchaseTitle: "شراء الرقائق",
+    cashGameChipWithdrawalTitle: "استلام الرقائق المحفوظة",
+    cashGameAnte: "الرهان المسبق للمقعد الكبير",
+    cashGameMaximum: "الحد الأقصى للدخول",
+    cashGameRatesTitle: "الرهانات الإجبارية وحدود الدخول",
+    entryRights: "حقوق مشاركة",
+    eventPrize: "الترشيح للمشاركة",
+    prizeBreakdownTitle: "الترشيحات لحقوق المشاركة حسب الترتيب",
+    eventStartLate: "البداية / إغلاق التسجيل",
+    eventEntryReEntry: "رسوم الدخول / إعادة الدخول",
+    eventStack: "رصيد البداية",
+    eventAddon: "إعادة الشراء / إضافة رقائق",
+    oneDrinkNote: "يرجى طلب مشروب واحد عند الدخول.",
+    eventsSource: "تُحدّث بيانات البطولات تلقائيًا من PokerGuild أربع مرات يوميًا. تأكد من الشروط النهائية لدى الموظفين أو عبر PokerGuild.",
+    eventEmpty: "لا توجد بطولات مدرجة لهذا التاريخ.",
+    languageLabel: "اللغة",
+    seatDiscount: "خصم {yen} ين إذا جلست إلى الطاولة قبل نهاية المستوى {level}",
+    satelliteRights: "المراكز الـ{players} الأولى: {rights} إجمالًا"
+  },
+  mn: {
+    navEvents: "Тоглоом",
+    navApply: "Сэтгэгдэл",
+    navGameId: "Game ID бүртгэл",
+    eyebrow: "Токио дахь сонирхогчдын покерын клуб",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "GoodGame Poker Live Shinjuku клубт тавтай морилно уу! Манай клуб Японы хамгийн том покерын сүлжээнүүдийн нэгэнд багтдаг. Токиогийн төвд дэлхийн өнцөг булан бүрээс ирсэн тоглогчидтой ринг тоглоом тоглож, тэмцээнд оролцоорой.",
+    compliance: "Японд мөнгөөр мөрий тавьж покер тоглохыг хуулиар хориглодог. Манай клубт мөнгөөр мөрий тавихгүй, чипийг мөнгөөр солихгүй.",
+    ctaEvents: "Хуваарь харах",
+    eventsKicker: "PokerGuild хуваарь",
+    eventsTitle: "Тоглолтын хуваарь",
+    filterTournament: "Тэмцээн",
+    filterRing: "Ринг тоглоом",
+    hoursKicker: "Цагийн хуваарь",
+    hoursTitle: "Ажиллах цаг",
+    hoursMondayLabel: "Даваа",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "Мягмар",
+    hoursWednesdayLabel: "Лхагва",
+    hoursThursdayLabel: "Пүрэв",
+    hoursFridayLabel: "Баасан",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "Бямба",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "Ням",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "Нийтээр амрах баярын өмнөх өдөр",
+    hoursHolidayEveTime: "Маргааш өглөөний 05:00 хүртэл",
+    applyKicker: "Google сэтгэгдэл",
+    applyTitle: "Google дээр сэтгэгдэл бичээд нэг уух зүйл үнэгүй аваарай",
+    reviewCopy: "Манай клубээр үйлчлүүлсний дараа сэтгэгдлээ өөрийн хүссэн хэлээр Google дээр дэлгэрэнгүй бичээрэй.",
+    reviewOffer: "800 иен хүртэлх үнэтэй согтууруулах ундаа эсвэл энгийн ундаанаас сонгож болно. Нийтэлсэн сэтгэгдлээ ажилтанд үзүүлээрэй.",
+    reviewQrText: "Google дээр сэтгэгдэл бичихийн тулд кодыг уншуулна уу",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Game ID-д бүртгүүлэх заавар",
+    gameIdIntro: "Game ID-д бүртгэл үүсгэж, GGPL Shinjuku-г хайж олоод клубт бүртгүүлэхэд шаардлагатай мэдээллээ хуваалцаарай.",
+    gameIdShowMore: "Үргэлжлүүлж үзэх",
+    gameIdStaffNote: "Төхөөрөмж болон аппын хувилбараас шалтгаалан дэлгэц бага зэрэг ялгаатай байж болно. Тусламж хэрэгтэй бол ажилтнаас асуугаарай.",
+    translationNoticeKicker: "Орчуулгын тайлбар",
+    translationNoticeTitle: "Олон хэл дээрх хувилбарууд",
+    translationNoticeCopy: "Гадаадын зочдод зориулан энэ зааврыг хиймэл оюуны тусламжтайгаар орчуулсан. Зарим үг хэллэг буруу эсвэл ойлгомжгүй байж болно. Албан ёсны дүрэм, клубийн заавраас зөрсөн зүйл байвал ажилтнаас тодруулаарай.",
+    footerNote: "Бүх цагийг Японы цагаар (JST) харуулав.",
+    jgClose: "Хаах",
+    jgTitle: "JG Free-д оролцох эрхээ хэрхэн ашиглах вэ?",
+    jgIntro: "JOPT Games аппын JG Free хэсгээс үнэгүй тэмцээнүүдэд оролцох боломжтой. Клубийн тэмцээнд эзэлсэн байрнаас тань шалтгаалан клуб танд хэдэн эрх олгох санал гаргахаа шийднэ.",
+    jgDownload: "JOPT Games татах",
+    jgLine: "JG Club-ийн албан ёсны LINE хаяг",
+    jgRegister: "Анхны бүртгэл",
+    jgApply: "Клубт хүсэлт гаргах",
+    jgApplyText: "Тэмцээний дараа клубт байгаа дүн мэдүүлэх тусгай QR кодыг уншуулж, дүнгээ өөрөө илгээнэ үү.",
+    jgCheck: "Тасалбараа шалгах",
+    jgCheckText: "Клуб дүнг шалгаад санал илгээнэ. JG Club баталсны дараа JG Free → Ирсэн мессеж → Тасалбар хэсгийг нээнэ үү. Тасалбар олгосон өдрөөс хойш 30 хоног хүчинтэй.",
+    jgPlay: "Дугаараа тааруулах",
+    jgPlayText: "Тасалбартайгаа ижил дугаартай фриролл тэмцээнд оролцоорой. Олон тасалбарыг нэгтгэх боломжгүй.",
+    jgExample: "Жишээлбэл, 8 эрхээр Фриролл 3 болон Фриролл 5 тэмцээний тасалбараас тус бүр нэгийг авч болно. Энэ нь найман тасалбар гэсэн үг биш.",
+    eventsUpdateError: "Хуваарийг шинэчилж чадсангүй.",
+    eventsUpdated: "Сүүлд шинэчилсэн",
+    cashGamePeriodSelect: "Ринг тоглоомын цаг",
+    cashGamePeriodDay: "Өдрийн цагаар",
+    cashGamePeriodNight: "Шөнийн цагаар",
+    eventDateSelect: "Тэмцээний өдөр сонгох",
+    eventPrevDay: "Өмнөх өдөр",
+    eventNextDay: "Дараагийн өдөр",
+    cashGameUnlimitedChips: "Хязгааргүй чип",
+    cashGameChipPurchaseTitle: "Чип авах",
+    cashGameChipWithdrawalTitle: "Хадгалуулсан чипээ авах",
+    cashGameAnte: "BB анте",
+    cashGameMaximum: "Дээд хэмжээ",
+    cashGameRatesTitle: "Блайнд ба хязгаар",
+    entryRights: "оролцох эрх",
+    eventPrize: "Эрх олгох санал",
+    prizeBreakdownTitle: "Эзэлсэн байраар эрх олгох санал",
+    eventStartLate: "Эхлэх / Бүртгэл хаах",
+    eventEntryReEntry: "Оролцох / Дахин орох хураамж",
+    eventStack: "Эхлэх чип",
+    eventAddon: "Дахин авах / Нэмэх",
+    oneDrinkNote: "Орохдоо нэг уух зүйл захиална уу.",
+    eventsSource: "Тэмцээний мэдээллийг PokerGuild-ээс өдөрт дөрвөн удаа автоматаар шинэчилдэг. Эцсийн нөхцөлийг ажилтнаас эсвэл PokerGuild-ээс тодруулна уу.",
+    eventEmpty: "Энэ өдөр тэмцээн бүртгэгдээгүй байна.",
+    languageLabel: "Хэл",
+    seatDiscount: "{level}-р түвшин дуусахаас өмнө суудлаа эзэлбэл {yen} иений хөнгөлөлттэй",
+    satelliteRights: "Эхний {players} тоглогчид нийт {rights}"
+  },
+  ne: {
+    navEvents: "खेलहरू",
+    navApply: "समीक्षा",
+    navGameId: "Game ID दर्ता",
+    eyebrow: "टोकियोमा मनोरञ्जनका लागि पोकर क्लब",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "GoodGame Poker Live Shinjuku मा स्वागत छ। हाम्रो क्लब जापानका सबैभन्दा ठूला पोकर समूहहरूमध्ये एकको सदस्य हो। टोकियोको मध्यभागमा विश्वभरका खेलाडीसँग रिङ गेम र प्रतियोगितामा भाग लिनुहोस्।",
+    compliance: "जापानमा पैसा बाजी राखेर पोकर खेल्नु गैरकानुनी हो। यहाँ पैसा बाजी राखिँदैन र चिप्सलाई नगदमा साट्न मिल्दैन।",
+    ctaEvents: "तालिका हेर्नुहोस्",
+    eventsKicker: "PokerGuild को तालिका",
+    eventsTitle: "आगामी खेलहरू",
+    filterTournament: "प्रतियोगिता",
+    filterRing: "रिङ गेम",
+    hoursKicker: "समय",
+    hoursTitle: "क्लब खुल्ने समय",
+    hoursMondayLabel: "सोमबार",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "मङ्गलबार",
+    hoursWednesdayLabel: "बुधबार",
+    hoursThursdayLabel: "बिहीबार",
+    hoursFridayLabel: "शुक्रबार",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "शनिबार",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "आइतबार",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "सार्वजनिक बिदाको अघिल्लो दिन",
+    hoursHolidayEveTime: "भोलिपल्ट बिहान ५ बजेसम्म",
+    applyKicker: "Google समीक्षा",
+    applyTitle: "Google मा समीक्षा लेखेर एउटा निःशुल्क पेय पाउनुहोस्",
+    reviewCopy: "क्लबमा आएपछि आफूलाई सहज लाग्ने भाषामा Google मा आफ्नो अनुभव विस्तृत रूपमा लेख्नुहोस्।",
+    reviewOffer: "800 येनसम्मको चिसो पेय वा मदिराजन्य पेय रोज्न सक्नुहुन्छ। प्रकाशित समीक्षा कर्मचारीलाई देखाउनुहोस्।",
+    reviewQrText: "Google मा समीक्षा लेख्न कोड स्क्यान गर्नुहोस्",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Game ID दर्ता गर्ने तरिका",
+    gameIdIntro: "Game ID मा खाता बनाउनुहोस्, GGPL Shinjuku खोज्नुहोस् र क्लबमा दर्ता गर्न आवश्यक जानकारी साझा गर्नुहोस्।",
+    gameIdShowMore: "थप हेर्नुहोस्",
+    gameIdStaffNote: "उपकरण वा एपको संस्करणअनुसार स्क्रिन अलि फरक देखिन सक्छ। सहयोग चाहिए कर्मचारीलाई सोध्नुहोस्।",
+    translationNoticeKicker: "अनुवादसम्बन्धी सूचना",
+    translationNoticeTitle: "विभिन्न भाषामा यो मार्गदर्शिका",
+    translationNoticeCopy: "विदेशी पाहुनाको सुविधाका लागि यो मार्गदर्शिका एआईको सहायताले अनुवाद गरिएको हो। केही कुरा गलत वा अस्पष्ट हुन सक्छन्। आधिकारिक नियम वा क्लबका निर्देशनसँग फरक देखिएमा कर्मचारीसँग पुष्टि गर्नुहोस्।",
+    footerNote: "सबै समय जापानको स्थानीय समय (JST) अनुसार छन्।",
+    jgClose: "बन्द गर्नुहोस्",
+    jgTitle: "JG Free मा कसरी भाग लिने?",
+    jgIntro: "JG Free मार्फत JOPT Games एपमा निःशुल्क प्रतियोगिता खेल्न सकिन्छ। क्लबमा भएको प्रतियोगितामा तपाईंले प्राप्त गरेको स्थानका आधारमा क्लबले कति सहभागिता अधिकारका लागि तपाईंको सिफारिस गर्न सक्छ भन्ने तय हुन्छ।",
+    jgDownload: "JOPT Games डाउनलोड गर्नुहोस्",
+    jgLine: "LINE मा JG Club को आधिकारिक खाता",
+    jgRegister: "पहिलो पटक दर्ता",
+    jgApply: "क्लबमा आवेदन दिनुहोस्",
+    jgApplyText: "प्रतियोगिता सकिएपछि क्लबमा नतिजा बुझाउन राखिएको छुट्टै QR कोड स्क्यान गरी आफ्नो नतिजा आफैँ पठाउनुहोस्।",
+    jgCheck: "टिकट हेर्नुहोस्",
+    jgCheckText: "क्लबले नतिजा जाँचेर सिफारिस पठाउँछ। JG Club ले स्वीकृत गरेपछि JG Free → इनबक्स → टिकट खोल्नुहोस्। टिकट जारी भएको मितिदेखि 30 दिनसम्म मान्य हुन्छ।",
+    jgPlay: "नम्बर मिलाउनुहोस्",
+    jgPlayText: "टिकटसँग नम्बर मिल्ने फ्रिरोलमा भाग लिनुहोस्। धेरै टिकट जोड्न मिल्दैन।",
+    jgExample: "उदाहरणका लागि, 8 सहभागिता अधिकारबापत Freeroll 3 र Freeroll 5 को एक–एक टिकट पाउन सक्नुहुन्छ। यसको अर्थ आठवटा टिकट होइन।",
+    eventsUpdateError: "तालिका अद्यावधिक गर्न सकिएन।",
+    eventsUpdated: "पछिल्लो अद्यावधिक",
+    cashGamePeriodSelect: "रिङ गेमको समय",
+    cashGamePeriodDay: "दिउँसो",
+    cashGamePeriodNight: "अबेर राति",
+    eventDateSelect: "प्रतियोगिताको मिति छान्नुहोस्",
+    eventPrevDay: "अघिल्लो मिति",
+    eventNextDay: "अर्को मिति",
+    cashGameUnlimitedChips: "असीमित चिप्स",
+    cashGameChipPurchaseTitle: "चिप्स खरिद",
+    cashGameChipWithdrawalTitle: "जम्मा गरेका चिप्स फिर्ता लिने",
+    cashGameAnte: "बिग ब्लाइन्ड एन्टी",
+    cashGameMaximum: "अधिकतम बाइ-इन",
+    cashGameRatesTitle: "ब्लाइन्ड र सीमा",
+    entryRights: "सहभागिता अधिकार",
+    eventPrize: "सहभागिताका लागि सिफारिस",
+    prizeBreakdownTitle: "स्थानअनुसार सहभागिता अधिकारको सिफारिस",
+    eventStartLate: "सुरु / दर्ता बन्द",
+    eventEntryReEntry: "प्रवेश शुल्क / पुनः प्रवेश",
+    eventStack: "सुरुका चिप्स",
+    eventAddon: "रिबाइ / एड-अन",
+    oneDrinkNote: "प्रवेश गर्दा एउटा पेय अर्डर गर्नुपर्छ।",
+    eventsSource: "प्रतियोगिताको विवरण PokerGuild बाट दिनमा चारपटक स्वतः अद्यावधिक हुन्छ। अन्तिम सर्तहरू कर्मचारीसँग वा PokerGuild मा पुष्टि गर्नुहोस्।",
+    eventEmpty: "यस मितिका लागि कुनै प्रतियोगिता सूचीमा छैन।",
+    languageLabel: "भाषा",
+    seatDiscount: "लेभल {level} सकिनुअघि सिटमा बस्दा {yen} येन छुट",
+    satelliteRights: "शीर्ष {players} खेलाडीका लागि जम्मा {rights}"
+  },
+  pl: {
+    navEvents: "Gry",
+    navApply: "Opinie",
+    navGameId: "Rejestracja w Game ID",
+    eyebrow: "Klub pokera rekreacyjnego w Tokio",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "Witamy w GoodGame Poker Live Shinjuku! Należymy do jednej z największych grup pokerowych w Japonii. W sercu Tokio możesz grać przy otwartych stołach i brać udział w turniejach z graczami z całego świata.",
+    compliance: "W Japonii gra w pokera na pieniądze jest nielegalna. U nas nie stawia się pieniędzy, a żetonów nie można wymienić na gotówkę.",
+    ctaEvents: "Zobacz harmonogram",
+    eventsKicker: "Kalendarz PokerGuild",
+    eventsTitle: "Najbliższe gry",
+    filterTournament: "Turnieje",
+    filterRing: "Gry stolikowe",
+    hoursKicker: "Godziny pracy",
+    hoursTitle: "Godziny otwarcia",
+    hoursMondayLabel: "Poniedziałek",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "Wtorek",
+    hoursWednesdayLabel: "Środa",
+    hoursThursdayLabel: "Czwartek",
+    hoursFridayLabel: "Piątek",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "Sobota",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "Niedziela",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "Dzień przed świętem",
+    hoursHolidayEveTime: "Do 5:00 następnego dnia",
+    applyKicker: "Opinie w Google",
+    applyTitle: "Napisz opinię w Google i odbierz darmowy napój",
+    reviewCopy: "Po wizycie opisz szczegółowo swoje wrażenia w Google w wybranym przez siebie języku.",
+    reviewOffer: "Wybierz napój bezalkoholowy lub alkoholowy w cenie do 800 jenów. Pokaż opublikowaną opinię obsłudze.",
+    reviewQrText: "Zeskanuj kod, aby dodać opinię w Google",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Jak założyć konto w Game ID",
+    gameIdIntro: "Utwórz konto w Game ID, wyszukaj GGPL Shinjuku i udostępnij dane potrzebne do rejestracji w klubie.",
+    gameIdShowMore: "Pokaż więcej",
+    gameIdStaffNote: "Wygląd ekranów może się nieco różnić w zależności od urządzenia i wersji aplikacji. W razie potrzeby poproś obsługę o pomoc.",
+    translationNoticeKicker: "Informacja o tłumaczeniu",
+    translationNoticeTitle: "Wersje językowe",
+    translationNoticeCopy: "Z myślą o gościach z zagranicy przetłumaczyliśmy ten przewodnik za pomocą AI. Niektóre sformułowania mogą być niejasne lub błędne. Jeśli zauważysz różnice w stosunku do oficjalnego regulaminu lub wskazówek w klubie, zapytaj obsługę.",
+    footerNote: "Wszystkie godziny podano według czasu japońskiego (JST).",
+    jgClose: "Zamknij",
+    jgTitle: "Jak działają uprawnienia do udziału w JG Free?",
+    jgIntro: "JG Free umożliwia grę w darmowych turniejach w aplikacji JOPT Games. Od miejsca zajętego w turnieju klubowym zależy, ile uprawnień do udziału klub może dla Ciebie zarekomendować.",
+    jgDownload: "Pobierz JOPT Games",
+    jgLine: "Oficjalne konto JG Club w LINE",
+    jgRegister: "Pierwsza rejestracja",
+    jgApply: "Zgłoś wynik w klubie",
+    jgApplyText: "Po turnieju zeskanuj w klubie osobny kod QR do zgłaszania wyników i samodzielnie prześlij swój wynik.",
+    jgCheck: "Sprawdź bilety",
+    jgCheckText: "Klub sprawdzi wynik i prześle rekomendację. Po zatwierdzeniu przez JG Club przejdź do JG Free → Skrzynka odbiorcza → Bilety. Bilety są ważne przez 30 dni od wystawienia.",
+    jgPlay: "Sprawdź numer",
+    jgPlayText: "Wybierz freeroll o tym samym numerze co bilet. Biletów nie można łączyć.",
+    jgExample: "Przykładowo 8 uprawnień może oznaczać po jednym bilecie na Freeroll 3 i Freeroll 5, a nie osiem biletów.",
+    eventsUpdateError: "Nie udało się odświeżyć harmonogramu.",
+    eventsUpdated: "Ostatnia aktualizacja",
+    cashGamePeriodSelect: "Godziny gier stolikowych",
+    cashGamePeriodDay: "W dzień",
+    cashGamePeriodNight: "W nocy",
+    eventDateSelect: "Wybierz datę turnieju",
+    eventPrevDay: "Poprzednia data",
+    eventNextDay: "Następna data",
+    cashGameUnlimitedChips: "Żetony bez limitu",
+    cashGameChipPurchaseTitle: "Zakup żetonów",
+    cashGameChipWithdrawalTitle: "Odbiór zdeponowanych żetonów",
+    cashGameAnte: "Ante dużej ciemnej",
+    cashGameMaximum: "Maksymalne wpisowe",
+    cashGameRatesTitle: "Ciemne i limity",
+    entryRights: "uprawnień do udziału",
+    eventPrize: "Rekomendacja do udziału",
+    prizeBreakdownTitle: "Rekomendacje według zajętego miejsca",
+    eventStartLate: "Start / Koniec rejestracji",
+    eventEntryReEntry: "Wpisowe / Ponowne wejście",
+    eventStack: "Stack początkowy",
+    eventAddon: "Rebuy / Add-on",
+    oneDrinkNote: "Przy wejściu należy zamówić jeden napój.",
+    eventsSource: "Dane turniejów pobieramy automatycznie z PokerGuild cztery razy dziennie. Sprawdź ostateczne warunki w PokerGuild lub zapytaj obsługę.",
+    eventEmpty: "Na ten dzień nie ma wpisanych turniejów.",
+    languageLabel: "Język",
+    seatDiscount: "Zajmij miejsce do końca poziomu {level}, aby otrzymać {yen} jenów zniżki",
+    satelliteRights: "Łącznie {rights} dla najlepszych {players} graczy"
+  },
+  he: {
+    navEvents: "משחקים",
+    navApply: "ביקורות",
+    navGameId: "הרשמה ל־Game ID",
+    eyebrow: "מועדון פוקר לבילוי בטוקיו",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "ברוכים הבאים ל־GoodGame Poker Live Shinjuku, חלק מאחת מקבוצות הפוקר הגדולות ביפן. בלב טוקיו תוכלו להשתתף במשחקי רינג ובטורנירים עם שחקנים מכל העולם.",
+    compliance: "הימורים בכסף אמיתי בפוקר אסורים ביפן. אצלנו משחקים ללא הימורים בכסף ולא ניתן להמיר צ׳יפים לכסף.",
+    ctaEvents: "ללוח המשחקים",
+    eventsKicker: "לוח המשחקים של PokerGuild",
+    eventsTitle: "המשחקים הקרובים",
+    filterTournament: "טורנירים",
+    filterRing: "משחקי רינג",
+    hoursKicker: "שעות פתיחה",
+    hoursTitle: "שעות הפעילות",
+    hoursMondayLabel: "יום שני",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "יום שלישי",
+    hoursWednesdayLabel: "יום רביעי",
+    hoursThursdayLabel: "יום חמישי",
+    hoursFridayLabel: "יום שישי",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "שבת",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "יום ראשון",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "ערבי חג",
+    hoursHolidayEveTime: "עד 05:00 בבוקר שלמחרת",
+    applyKicker: "ביקורות ב־Google",
+    applyTitle: "כתבו ביקורת ב־Google וקבלו משקה אחד בחינם",
+    reviewCopy: "אחרי הביקור, שתפו את החוויה שלכם בפירוט ב־Google בשפה שנוחה לכם.",
+    reviewOffer: "אפשר לבחור משקה קל או אלכוהולי במחיר של עד 800 ין. הציגו לצוות את הביקורת שפרסמתם.",
+    reviewQrText: "סרקו כדי לכתוב ביקורת ב־Google",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "מדריך הרשמה ל־Game ID",
+    gameIdIntro: "צרו חשבון ב־Game ID, חפשו את GGPL Shinjuku ושתפו את המידע הדרוש להרשמה למועדון.",
+    gameIdShowMore: "הצגת המשך המדריך",
+    gameIdStaffNote: "ייתכנו הבדלים קלים במסכים בהתאם למכשיר ולגרסת האפליקציה. אם תצטרכו עזרה, פנו לצוות.",
+    translationNoticeKicker: "הערת תרגום",
+    translationNoticeTitle: "על תרגום המדריך",
+    translationNoticeCopy: "המדריך תורגם בעזרת בינה מלאכותית כדי להקל על אורחים מחו״ל. חלק מהניסוחים עשויים להיות לא מדויקים או לא ברורים. אם יש הבדל בין הכתוב כאן לבין הכללים הרשמיים או ההנחיות במועדון, בררו זאת עם הצוות.",
+    footerNote: "כל השעות לפי שעון יפן (JST).",
+    jgClose: "סגירה",
+    jgTitle: "איך משתמשים בזכויות ההשתתפות ב־JG Free?",
+    jgIntro: "דרך JG Free תוכלו להשתתף בטורנירים בחינם באפליקציית JOPT Games. המקום שבו סיימתם בטורניר במועדון קובע על כמה זכויות השתתפות המועדון יכול להמליץ עבורכם.",
+    jgDownload: "הורדת JOPT Games",
+    jgLine: "חשבון LINE הרשמי של JG Club",
+    jgRegister: "הרשמה ראשונה",
+    jgApply: "הגישו בקשה במועדון",
+    jgApplyText: "בסיום הטורניר סרקו במועדון את קוד ה־QR הנפרד לדיווח תוצאות ושלחו בעצמכם את התוצאה שלכם.",
+    jgCheck: "בדקו את הכרטיסים",
+    jgCheckText: "המועדון יאמת את התוצאה וישלח המלצה. לאחר אישור של JG Club עברו אל JG Free ← דואר נכנס ← כרטיסים. הכרטיסים תקפים ל־30 יום ממועד ההנפקה.",
+    jgPlay: "התאימו את המספר",
+    jgPlayText: "בחרו בטורניר הפרירול שמספרו זהה למספר שעל הכרטיס. אי אפשר לשלב כרטיסים.",
+    jgExample: "לדוגמה, 8 זכויות השתתפות יכולות להקנות כרטיס אחד ל־Freeroll 3 וכרטיס אחד ל־Freeroll 5, ולא שמונה כרטיסים.",
+    eventsUpdateError: "לא ניתן לעדכן את לוח המשחקים.",
+    eventsUpdated: "עדכון אחרון",
+    cashGamePeriodSelect: "שעות משחקי הרינג",
+    cashGamePeriodDay: "בשעות היום",
+    cashGamePeriodNight: "בשעות הלילה המאוחרות",
+    eventDateSelect: "בחירת תאריך לטורניר",
+    eventPrevDay: "התאריך הקודם",
+    eventNextDay: "התאריך הבא",
+    cashGameUnlimitedChips: "צ׳יפים ללא הגבלה",
+    cashGameChipPurchaseTitle: "רכישת צ׳יפים",
+    cashGameChipWithdrawalTitle: "איסוף צ׳יפים שהופקדו",
+    cashGameAnte: "אנטה של הביג בליינד",
+    cashGameMaximum: "כניסה מרבית",
+    cashGameRatesTitle: "בליינדים ומגבלות כניסה",
+    entryRights: "זכויות השתתפות",
+    eventPrize: "המלצה לזכויות השתתפות",
+    prizeBreakdownTitle: "המלצות לזכויות השתתפות לפי דירוג",
+    eventStartLate: "התחלה / סגירת ההרשמה",
+    eventEntryReEntry: "דמי כניסה / כניסה חוזרת",
+    eventStack: "ערימת פתיחה",
+    eventAddon: "רכישה חוזרת / תוספת צ׳יפים",
+    oneDrinkNote: "בכניסה יש להזמין משקה אחד.",
+    eventsSource: "נתוני הטורנירים מתעדכנים אוטומטית מ־PokerGuild ארבע פעמים ביום. לבירור התנאים הסופיים פנו לצוות או בדקו ב־PokerGuild.",
+    eventEmpty: "לא מופיעים טורנירים בתאריך הזה.",
+    languageLabel: "שפה",
+    seatDiscount: "הנחה של {yen} ין למי שיתיישבו עד סוף שלב {level}",
+    satelliteRights: "בסך הכול {rights} ל־{players} הראשונים"
+  },
+  bn: {
+    navEvents: "খেলা",
+    navApply: "রিভিউ",
+    navGameId: "Game ID নিবন্ধন",
+    eyebrow: "টোকিওতে বিনোদনের জন্য পোকার ক্লাব",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "GoodGame Poker Live Shinjuku-তে স্বাগতম। আমাদের ক্লাব জাপানের অন্যতম বৃহৎ পোকার গোষ্ঠীর অংশ। টোকিওর প্রাণকেন্দ্রে বিশ্বের বিভিন্ন দেশের খেলোয়াড়দের সঙ্গে রিং গেম ও টুর্নামেন্টে অংশ নিন।",
+    compliance: "জাপানে আসল টাকা বাজি রেখে পোকার খেলা বেআইনি। এখানে টাকা বাজি রাখা হয় না এবং চিপসের বদলে নগদ টাকা নেওয়া যায় না।",
+    ctaEvents: "সময়সূচি দেখুন",
+    eventsKicker: "PokerGuild-এর সময়সূচি",
+    eventsTitle: "আসন্ন খেলা",
+    filterTournament: "টুর্নামেন্ট",
+    filterRing: "রিং গেম",
+    hoursKicker: "খোলার সময়",
+    hoursTitle: "ক্লাবের সময়সূচি",
+    hoursMondayLabel: "সোমবার",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "মঙ্গলবার",
+    hoursWednesdayLabel: "বুধবার",
+    hoursThursdayLabel: "বৃহস্পতিবার",
+    hoursFridayLabel: "শুক্রবার",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "শনিবার",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "রবিবার",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "সরকারি ছুটির আগের দিন",
+    hoursHolidayEveTime: "পরদিন ভোর ৫টা পর্যন্ত",
+    applyKicker: "Google রিভিউ",
+    applyTitle: "Google-এ রিভিউ লিখে বিনামূল্যে একটি পানীয় নিন",
+    reviewCopy: "ক্লাবে আসার পর নিজের পছন্দের ভাষায় Google-এ আপনার অভিজ্ঞতা বিস্তারিত লিখুন।",
+    reviewOffer: "800 ইয়েন পর্যন্ত দামের কোমল পানীয় বা অ্যালকোহলযুক্ত পানীয় বেছে নিতে পারেন। প্রকাশিত রিভিউটি কর্মীদের দেখান।",
+    reviewQrText: "Google-এ রিভিউ লিখতে কোড স্ক্যান করুন",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Game ID নিবন্ধনের নিয়ম",
+    gameIdIntro: "Game ID অ্যাকাউন্ট খুলুন, GGPL Shinjuku খুঁজুন এবং ক্লাবে নিবন্ধনের জন্য প্রয়োজনীয় তথ্য শেয়ার করুন।",
+    gameIdShowMore: "আরও দেখুন",
+    gameIdStaffNote: "ডিভাইস বা অ্যাপের সংস্করণ অনুযায়ী স্ক্রিন কিছুটা আলাদা হতে পারে। সাহায্যের জন্য কর্মীদের জিজ্ঞাসা করুন।",
+    translationNoticeKicker: "অনুবাদ সংক্রান্ত তথ্য",
+    translationNoticeTitle: "বিভিন্ন ভাষায় এই নির্দেশিকা",
+    translationNoticeCopy: "বিদেশি অতিথিদের সুবিধার জন্য এই নির্দেশিকা কৃত্রিম বুদ্ধিমত্তার সাহায্যে অনুবাদ করা হয়েছে। কিছু কথা ভুল বা অস্পষ্ট হতে পারে। অফিসিয়াল নিয়ম বা ক্লাবের নির্দেশনার সঙ্গে অমিল দেখলে কর্মীদের জিজ্ঞাসা করুন।",
+    footerNote: "সমস্ত সময় জাপানের স্থানীয় সময় (JST) অনুযায়ী।",
+    jgClose: "বন্ধ করুন",
+    jgTitle: "JG Free-তে কীভাবে অংশ নেবেন?",
+    jgIntro: "JG Free-এর মাধ্যমে JOPT Games অ্যাপে বিনামূল্যে টুর্নামেন্ট খেলতে পারবেন। ক্লাবের টুর্নামেন্টে আপনার অবস্থানের ভিত্তিতে ক্লাব কতটি অংশগ্রহণের অধিকারের জন্য আপনাকে মনোনীত করতে পারে তা নির্ধারিত হয়।",
+    jgDownload: "JOPT Games ডাউনলোড করুন",
+    jgLine: "LINE-এ JG Club-এর অফিসিয়াল অ্যাকাউন্ট",
+    jgRegister: "প্রথমবার নিবন্ধন",
+    jgApply: "ক্লাবে আবেদন করুন",
+    jgApplyText: "টুর্নামেন্টের পরে ক্লাবে ফলাফল জমা দেওয়ার জন্য নির্দিষ্ট আলাদা QR কোড স্ক্যান করুন এবং নিজের ফলাফল নিজেই জমা দিন।",
+    jgCheck: "টিকিট দেখুন",
+    jgCheckText: "ক্লাব ফলাফল যাচাই করে মনোনয়ন পাঠাবে। JG Club অনুমোদন করলে JG Free → ইনবক্স → টিকিট খুলুন। টিকিট ইস্যুর তারিখ থেকে 30 দিন বৈধ।",
+    jgPlay: "নম্বর মিলিয়ে নিন",
+    jgPlayText: "টিকিটের নম্বরের সঙ্গে মেলে এমন ফ্রিরোলে অংশ নিন। একাধিক টিকিট একসঙ্গে যোগ করা যায় না।",
+    jgExample: "যেমন, 8টি অংশগ্রহণের অধিকারের বদলে আপনি Freeroll 3 এবং Freeroll 5-এর একটি করে টিকিট পেতে পারেন, আটটি টিকিট নয়।",
+    eventsUpdateError: "সময়সূচি আপডেট করা যায়নি।",
+    eventsUpdated: "সর্বশেষ আপডেট",
+    cashGamePeriodSelect: "রিং গেমের সময়",
+    cashGamePeriodDay: "দিনে",
+    cashGamePeriodNight: "গভীর রাতে",
+    eventDateSelect: "টুর্নামেন্টের তারিখ বাছুন",
+    eventPrevDay: "আগের তারিখ",
+    eventNextDay: "পরের তারিখ",
+    cashGameUnlimitedChips: "সীমাহীন চিপস",
+    cashGameChipPurchaseTitle: "চিপস কেনা",
+    cashGameChipWithdrawalTitle: "জমা রাখা চিপস ফেরত নেওয়া",
+    cashGameAnte: "বিগ ব্লাইন্ড অ্যান্টি",
+    cashGameMaximum: "সর্বোচ্চ বাই-ইন",
+    cashGameRatesTitle: "ব্লাইন্ড ও সীমা",
+    entryRights: "অংশগ্রহণের অধিকার",
+    eventPrize: "অংশগ্রহণের জন্য মনোনয়ন",
+    prizeBreakdownTitle: "অবস্থান অনুযায়ী অংশগ্রহণের অধিকারের জন্য মনোনয়ন",
+    eventStartLate: "শুরু / নিবন্ধন শেষ",
+    eventEntryReEntry: "প্রবেশ ফি / পুনঃপ্রবেশ",
+    eventStack: "শুরুর চিপস",
+    eventAddon: "রিবাই / অ্যাড-অন",
+    oneDrinkNote: "প্রবেশের সময় একটি পানীয় অর্ডার করা বাধ্যতামূলক।",
+    eventsSource: "টুর্নামেন্টের তথ্য PokerGuild থেকে দিনে চারবার স্বয়ংক্রিয়ভাবে আপডেট হয়। চূড়ান্ত শর্ত জানতে কর্মীদের জিজ্ঞাসা করুন অথবা PokerGuild দেখুন।",
+    eventEmpty: "এই তারিখে কোনো টুর্নামেন্ট তালিকাভুক্ত নেই।",
+    languageLabel: "ভাষা",
+    seatDiscount: "লেভেল {level} শেষ হওয়ার মধ্যে আসন নিলে {yen} ইয়েন ছাড়",
+    satelliteRights: "প্রথম {players} জনের জন্য মোট {rights}"
+  },
+  ur: {
+    navEvents: "کھیل",
+    navApply: "جائزے",
+    navGameId: "Game ID پر رجسٹریشن",
+    eyebrow: "ٹوکیو میں تفریحی پوکر کلب",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "GoodGame Poker Live Shinjuku میں خوش آمدید۔ ہمارا کلب جاپان کے سب سے بڑے پوکر گروپوں میں سے ایک کا حصہ ہے۔ ٹوکیو کے وسط میں دنیا بھر کے کھلاڑیوں کے ساتھ رنگ گیمز اور ٹورنامنٹس میں حصہ لیں۔",
+    compliance: "جاپان میں پوکر پر حقیقی رقم کی شرط لگانا غیر قانونی ہے۔ یہاں رقم کی شرط نہیں لگائی جاتی اور چپس کے بدلے نقد رقم نہیں ملتی۔",
+    ctaEvents: "شیڈول دیکھیں",
+    eventsKicker: "PokerGuild کا شیڈول",
+    eventsTitle: "آنے والے کھیل",
+    filterTournament: "ٹورنامنٹس",
+    filterRing: "رنگ گیمز",
+    hoursKicker: "اوقات",
+    hoursTitle: "کلب کے اوقات",
+    hoursMondayLabel: "پیر",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "منگل",
+    hoursWednesdayLabel: "بدھ",
+    hoursThursdayLabel: "جمعرات",
+    hoursFridayLabel: "جمعہ",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "ہفتہ",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "اتوار",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "سرکاری چھٹی سے ایک دن پہلے",
+    hoursHolidayEveTime: "اگلی صبح 5 بجے تک",
+    applyKicker: "Google پر جائزے",
+    applyTitle: "Google پر جائزہ لکھیں اور ایک مفت مشروب حاصل کریں",
+    reviewCopy: "کلب آنے کے بعد اپنی پسند کی زبان میں Google پر اپنا تجربہ تفصیل سے لکھیں۔",
+    reviewOffer: "آپ 800 ین تک کا کوئی سافٹ ڈرنک یا الکحل والا مشروب منتخب کر سکتے ہیں۔ اپنا شائع شدہ جائزہ عملے کو دکھائیں۔",
+    reviewQrText: "Google پر جائزہ لکھنے کے لیے کوڈ اسکین کریں",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Game ID پر رجسٹریشن کا طریقہ",
+    gameIdIntro: "Game ID پر اکاؤنٹ بنائیں، GGPL Shinjuku تلاش کریں اور رجسٹریشن کے لیے ضروری معلومات کلب کے ساتھ شیئر کریں۔",
+    gameIdShowMore: "مزید دکھائیں",
+    gameIdStaffNote: "ڈیوائس یا ایپ کے ورژن کے لحاظ سے اسکرین قدرے مختلف ہو سکتی ہے۔ مدد کے لیے عملے سے پوچھیں۔",
+    translationNoticeKicker: "ترجمے سے متعلق نوٹ",
+    translationNoticeTitle: "مختلف زبانوں میں رہنمائی",
+    translationNoticeCopy: "بیرون ملک سے آنے والے مہمانوں کے لیے اس رہنما کا ترجمہ مصنوعی ذہانت کی مدد سے کیا گیا ہے۔ بعض باتیں غلط یا غیر واضح ہو سکتی ہیں۔ اگر کوئی بات سرکاری قواعد یا کلب کی ہدایات سے مختلف لگے تو عملے سے تصدیق کریں۔",
+    footerNote: "تمام اوقات جاپان کے مقامی وقت (JST) کے مطابق ہیں۔",
+    jgClose: "بند کریں",
+    jgTitle: "JG Free میں شرکت کیسے کریں؟",
+    jgIntro: "JG Free کے ذریعے آپ JOPT Games ایپ میں مفت ٹورنامنٹس کھیل سکتے ہیں۔ کلب کے ٹورنامنٹ میں آپ کی پوزیشن طے کرتی ہے کہ کلب آپ کو شرکت کے کتنے حقوق دینے کی سفارش کر سکتا ہے۔",
+    jgDownload: "JOPT Games ڈاؤن لوڈ کریں",
+    jgLine: "LINE پر JG Club کا آفیشل اکاؤنٹ",
+    jgRegister: "پہلی بار رجسٹریشن",
+    jgApply: "کلب میں درخواست دیں",
+    jgApplyText: "ٹورنامنٹ کے بعد کلب میں نتائج کے لیے مختص الگ QR کوڈ اسکین کریں اور اپنا نتیجہ خود جمع کرائیں۔",
+    jgCheck: "اپنے ٹکٹ دیکھیں",
+    jgCheckText: "کلب نتیجے کی تصدیق کر کے سفارش بھیجے گا۔ JG Club کی منظوری کے بعد JG Free ← ان باکس ← ٹکٹ کھولیں۔ ٹکٹ اجرا کی تاریخ سے 30 دن تک کارآمد ہیں۔",
+    jgPlay: "نمبر ملائیں",
+    jgPlayText: "اسی فری رول میں حصہ لیں جس کا نمبر آپ کے ٹکٹ پر ہے۔ مختلف ٹکٹوں کو یکجا نہیں کیا جا سکتا۔",
+    jgExample: "مثلاً شرکت کے 8 حقوق کے بدلے آپ کو Freeroll 3 اور Freeroll 5 کا ایک ایک ٹکٹ مل سکتا ہے، آٹھ ٹکٹ نہیں۔",
+    eventsUpdateError: "شیڈول اپ ڈیٹ نہیں ہو سکا۔",
+    eventsUpdated: "آخری اپ ڈیٹ",
+    cashGamePeriodSelect: "رنگ گیمز کے اوقات",
+    cashGamePeriodDay: "دن میں",
+    cashGamePeriodNight: "رات گئے",
+    eventDateSelect: "ٹورنامنٹ کی تاریخ منتخب کریں",
+    eventPrevDay: "پچھلی تاریخ",
+    eventNextDay: "اگلی تاریخ",
+    cashGameUnlimitedChips: "لامحدود چپس",
+    cashGameChipPurchaseTitle: "چپس کی خریداری",
+    cashGameChipWithdrawalTitle: "جمع کرائی گئی چپس واپس لیں",
+    cashGameAnte: "بگ بلائنڈ اینٹی",
+    cashGameMaximum: "زیادہ سے زیادہ بائی اِن",
+    cashGameRatesTitle: "بلائنڈز اور بائی اِن کی حدیں",
+    entryRights: "حقوقِ شرکت",
+    eventPrize: "شرکت کے لیے سفارش",
+    prizeBreakdownTitle: "پوزیشن کے لحاظ سے حقوقِ شرکت کی سفارش",
+    eventStartLate: "آغاز / رجسٹریشن بند",
+    eventEntryReEntry: "داخلہ فیس / دوبارہ داخلہ",
+    eventStack: "ابتدائی چپس",
+    eventAddon: "دوبارہ خریداری / اضافی چپس",
+    oneDrinkNote: "داخلے پر ایک مشروب منگوانا ضروری ہے۔",
+    eventsSource: "ٹورنامنٹ کی معلومات دن میں چار بار PokerGuild سے خود بخود اپ ڈیٹ ہوتی ہیں۔ حتمی شرائط کی تصدیق عملے سے یا PokerGuild پر کریں۔",
+    eventEmpty: "اس تاریخ کے لیے کوئی ٹورنامنٹ درج نہیں ہے۔",
+    languageLabel: "زبان",
+    seatDiscount: "لیول {level} کے اختتام تک نشست سنبھالنے پر {yen} ین کی رعایت",
+    satelliteRights: "پہلے {players} کھلاڑیوں کے لیے مجموعی طور پر {rights}"
+  },
+  fa: {
+    navEvents: "بازی‌ها",
+    navApply: "نظرات",
+    navGameId: "ثبت‌نام در Game ID",
+    eyebrow: "باشگاه پوکر تفریحی در توکیو",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "به GoodGame Poker Live Shinjuku خوش آمدید. باشگاه ما عضو یکی از بزرگ‌ترین گروه‌های پوکر ژاپن است. در قلب توکیو همراه بازیکنانی از سراسر جهان در بازی‌های رینگ و مسابقات شرکت کنید.",
+    compliance: "در ژاپن شرط‌بندی با پول واقعی در پوکر غیرقانونی است. اینجا شرط‌بندی پولی انجام نمی‌شود و ژتون‌ها قابل تبدیل به پول نیستند.",
+    ctaEvents: "مشاهده برنامه",
+    eventsKicker: "برنامه PokerGuild",
+    eventsTitle: "برنامه بازی‌ها",
+    filterTournament: "مسابقات",
+    filterRing: "بازی‌های رینگ",
+    hoursKicker: "ساعات کاری",
+    hoursTitle: "ساعات فعالیت باشگاه",
+    hoursMondayLabel: "دوشنبه",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "سه‌شنبه",
+    hoursWednesdayLabel: "چهارشنبه",
+    hoursThursdayLabel: "پنجشنبه",
+    hoursFridayLabel: "جمعه",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "شنبه",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "یکشنبه",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "روز قبل از تعطیلات رسمی",
+    hoursHolidayEveTime: "تا ساعت ۵ صبح روز بعد",
+    applyKicker: "نظرات Google",
+    applyTitle: "در Google نظر بنویسید و یک نوشیدنی رایگان بگیرید",
+    reviewCopy: "پس از مراجعه، تجربه‌تان را به زبان دلخواه با جزئیات در Google بنویسید.",
+    reviewOffer: "می‌توانید یک نوشیدنی الکلی یا غیرالکلی به قیمت حداکثر 800 ین انتخاب کنید. نظر منتشرشده را به کارکنان نشان دهید.",
+    reviewQrText: "برای ثبت نظر در Google کد را اسکن کنید",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "راهنمای ثبت‌نام در Game ID",
+    gameIdIntro: "در Game ID حساب بسازید، GGPL Shinjuku را جست‌وجو کنید و اطلاعات لازم برای ثبت‌نام را در اختیار باشگاه بگذارید.",
+    gameIdShowMore: "نمایش ادامه",
+    gameIdStaffNote: "ظاهر صفحه‌ها ممکن است بسته به دستگاه و نسخه برنامه کمی متفاوت باشد. اگر به کمک نیاز دارید از کارکنان بپرسید.",
+    translationNoticeKicker: "یادداشت ترجمه",
+    translationNoticeTitle: "درباره ترجمه‌ها",
+    translationNoticeCopy: "این راهنما برای مهمانان خارجی با کمک هوش مصنوعی ترجمه شده است. ممکن است بعضی عبارت‌ها نادرست یا مبهم باشند. اگر تفاوتی با قوانین رسمی یا راهنمایی‌های باشگاه دیدید، از کارکنان بپرسید.",
+    footerNote: "تمام ساعت‌ها به وقت ژاپن (JST) است.",
+    jgClose: "بستن",
+    jgTitle: "چطور از سهمیه‌های JG Free استفاده کنیم؟",
+    jgIntro: "با JG Free می‌توانید در مسابقات رایگان برنامه JOPT Games شرکت کنید. رتبه شما در مسابقه باشگاه تعیین می‌کند که باشگاه می‌تواند شما را برای دریافت چند سهمیه معرفی کند.",
+    jgDownload: "دانلود JOPT Games",
+    jgLine: "حساب رسمی JG Club در LINE",
+    jgRegister: "ثبت‌نام اولیه",
+    jgApply: "در باشگاه درخواست بدهید",
+    jgApplyText: "پس از مسابقه، کد QR مخصوص ثبت نتیجه را در باشگاه اسکن کنید و شخصاً نتیجه خود را بفرستید.",
+    jgCheck: "بلیط‌هایتان را بررسی کنید",
+    jgCheckText: "باشگاه نتیجه را بررسی کرده و شما را معرفی می‌کند. پس از تأیید JG Club به بخش JG Free ← صندوق ورودی ← بلیط‌ها بروید. بلیط‌ها از تاریخ صدور 30 روز اعتبار دارند.",
+    jgPlay: "شماره را تطبیق دهید",
+    jgPlayText: "در مسابقه فری‌رول هم‌شماره با بلیط خود شرکت کنید. نمی‌توانید چند بلیط را با هم ترکیب کنید.",
+    jgExample: "مثلاً با 8 سهمیه ممکن است یک بلیط برای Freeroll 3 و یک بلیط برای Freeroll 5 بگیرید، نه هشت بلیط.",
+    eventsUpdateError: "به‌روزرسانی برنامه انجام نشد.",
+    eventsUpdated: "آخرین به‌روزرسانی",
+    cashGamePeriodSelect: "ساعات بازی‌های رینگ",
+    cashGamePeriodDay: "روز",
+    cashGamePeriodNight: "آخر شب",
+    eventDateSelect: "انتخاب تاریخ مسابقه",
+    eventPrevDay: "تاریخ قبلی",
+    eventNextDay: "تاریخ بعدی",
+    cashGameUnlimitedChips: "ژتون نامحدود",
+    cashGameChipPurchaseTitle: "خرید ژتون",
+    cashGameChipWithdrawalTitle: "دریافت ژتون‌های امانتی",
+    cashGameAnte: "آنته بیگ بلایند",
+    cashGameMaximum: "حداکثر ورودی",
+    cashGameRatesTitle: "بلایندها و سقف ورودی",
+    entryRights: "سهمیه",
+    eventPrize: "معرفی برای دریافت سهمیه",
+    prizeBreakdownTitle: "سهمیه‌های پیشنهادی بر اساس رتبه",
+    eventStartLate: "شروع / پایان ثبت‌نام",
+    eventEntryReEntry: "ورودی / ورود مجدد",
+    eventStack: "ژتون اولیه",
+    eventAddon: "خرید مجدد / ژتون اضافه",
+    oneDrinkNote: "هنگام ورود باید یک نوشیدنی سفارش دهید.",
+    eventsSource: "اطلاعات مسابقات روزی چهار بار به‌طور خودکار از PokerGuild به‌روز می‌شود. شرایط نهایی را از کارکنان بپرسید یا در PokerGuild بررسی کنید.",
+    eventEmpty: "مسابقه‌ای برای این تاریخ ثبت نشده است.",
+    languageLabel: "زبان",
+    seatDiscount: "اگر تا پایان سطح {level} سر میز بنشینید، {yen} ین تخفیف می‌گیرید",
+    satelliteRights: "در مجموع {rights} برای {players} نفر اول"
+  },
+  sv: {
+    navEvents: "Spel",
+    navApply: "Omdömen",
+    navGameId: "Skapa Game ID",
+    eyebrow: "Poker för nöjes skull i Tokyo",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "Välkommen till GoodGame Poker Live Shinjuku! Vi ingår i en av Japans största pokergrupper. Här i hjärtat av Tokyo kan du spela vid öppna bord och delta i turneringar med spelare från hela världen.",
+    compliance: "I Japan är det olagligt att spela poker om pengar. Här spelar vi utan pengar som insats och markerna kan inte lösas in mot pengar.",
+    ctaEvents: "Visa spelschemat",
+    eventsKicker: "Spelschema från PokerGuild",
+    eventsTitle: "Kommande spel",
+    filterTournament: "Turneringar",
+    filterRing: "Öppna bord",
+    hoursKicker: "Öppettider",
+    hoursTitle: "När har vi öppet?",
+    hoursMondayLabel: "Måndag",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "Tisdag",
+    hoursWednesdayLabel: "Onsdag",
+    hoursThursdayLabel: "Torsdag",
+    hoursFridayLabel: "Fredag",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "Lördag",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "Söndag",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "Dag före helgdag",
+    hoursHolidayEveTime: "Till kl. 05.00 nästa morgon",
+    applyKicker: "Google-recensioner",
+    applyTitle: "Skriv en recension på Google så bjuder vi på en dryck",
+    reviewCopy: "Berätta utförligt om ditt besök på Google på det språk du föredrar.",
+    reviewOffer: "Välj en alkoholfri dryck eller en dryck med alkohol för högst 800 yen. Visa din publicerade recension för personalen.",
+    reviewQrText: "Skanna koden för att skriva en recension på Google",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Så skapar du ett Game ID",
+    gameIdIntro: "Skapa ett konto i Game ID, sök efter GGPL Shinjuku och dela de uppgifter som klubben behöver för att registrera dig.",
+    gameIdShowMore: "Visa mer",
+    gameIdStaffNote: "Skärmarna kan se lite olika ut beroende på enhet och appversion. Be personalen om hjälp om du kör fast.",
+    translationNoticeKicker: "Översättning",
+    translationNoticeTitle: "Om språkversionerna",
+    translationNoticeCopy: "Vi har översatt guiden med hjälp av AI för våra internationella gäster. Vissa formuleringar kan vara felaktiga eller otydliga. Fråga personalen om något skiljer sig från de officiella reglerna eller anvisningarna på plats.",
+    footerNote: "Alla tider anges i japansk tid (JST).",
+    jgClose: "Stäng",
+    jgTitle: "Hur fungerar deltagarrätterna i JG Free?",
+    jgIntro: "Med JG Free kan du spela gratisturneringar i appen JOPT Games. Din placering i klubbens turnering avgör hur många deltagarrätter klubben kan nominera dig till.",
+    jgDownload: "Ladda ner JOPT Games",
+    jgLine: "JG Clubs officiella LINE-konto",
+    jgRegister: "Registrera dig för första gången",
+    jgApply: "Ansök på plats",
+    jgApplyText: "Skanna den särskilda QR-koden för resultatrapportering på klubben efter turneringen och skicka själv in ditt resultat.",
+    jgCheck: "Kontrollera dina biljetter",
+    jgCheckText: "Klubben kontrollerar resultatet och skickar in nomineringen. När JG Club har godkänt den går du till JG Free → Inkorg → Biljetter. Biljetterna gäller i 30 dagar från utfärdandet.",
+    jgPlay: "Matcha numret",
+    jgPlayText: "Välj den freeroll som har samma nummer som din biljett. Du kan inte kombinera flera biljetter.",
+    jgExample: "Exempelvis kan 8 deltagarrätter ge en biljett till Freeroll 3 och en till Freeroll 5, inte åtta biljetter.",
+    eventsUpdateError: "Det gick inte att uppdatera schemat.",
+    eventsUpdated: "Senast uppdaterat",
+    cashGamePeriodSelect: "Speltider för öppna bord",
+    cashGamePeriodDay: "Dagtid",
+    cashGamePeriodNight: "Nattetid",
+    eventDateSelect: "Välj turneringsdatum",
+    eventPrevDay: "Föregående datum",
+    eventNextDay: "Nästa datum",
+    cashGameUnlimitedChips: "Obegränsat antal marker",
+    cashGameChipPurchaseTitle: "Köp av marker",
+    cashGameChipWithdrawalTitle: "Hämta förvarade marker",
+    cashGameAnte: "BB-ante",
+    cashGameMaximum: "Högsta inköp",
+    cashGameRatesTitle: "Mörkar och inköpsgränser",
+    entryRights: "deltagarrätter",
+    eventPrize: "Nominering till deltagande",
+    prizeBreakdownTitle: "Nomineringar efter placering",
+    eventStartLate: "Start / Anmälan stänger",
+    eventEntryReEntry: "Inköp / Återinträde",
+    eventStack: "Startstack",
+    eventAddon: "Återköp / Tilläggsköp",
+    oneDrinkNote: "Du behöver beställa en dryck när du kommer.",
+    eventsSource: "Turneringsinformationen hämtas automatiskt från PokerGuild fyra gånger om dagen. Kontrollera villkoren med personalen eller på PokerGuild.",
+    eventEmpty: "Det finns inga turneringar angivna för det här datumet.",
+    languageLabel: "Språk",
+    seatDiscount: "{yen} yen i rabatt om du tar plats senast vid slutet av nivå {level}",
+    satelliteRights: "Totalt {rights} för de {players} främsta"
+  },
+  uk: {
+    navEvents: "Ігри",
+    navApply: "Відгуки",
+    navGameId: "Реєстрація в Game ID",
+    eyebrow: "Покерний клуб у Токіо",
+    heroTitle: "GoodGame Poker Live Shinjuku",
+    heroCopy: "Вітаємо в GoodGame Poker Live Shinjuku! Наш клуб входить до однієї з найбільших покерних мереж Японії. У самому центрі Токіо на вас чекають кеш-ігри й турніри з гравцями з усього світу.",
+    compliance: "У Японії заборонено грати в покер на гроші. У нашому клубі немає грошових ставок і фішки не можна обміняти на гроші.",
+    ctaEvents: "Переглянути розклад",
+    eventsKicker: "Розклад PokerGuild",
+    eventsTitle: "Найближчі ігри",
+    filterTournament: "Турніри",
+    filterRing: "Кеш-ігри без грошових ставок",
+    hoursKicker: "Графік роботи",
+    hoursTitle: "Години роботи",
+    hoursMondayLabel: "Понеділок",
+    hoursWeekdayTime: "13:00–23:30",
+    hoursTuesdayLabel: "Вівторок",
+    hoursWednesdayLabel: "Середа",
+    hoursThursdayLabel: "Четвер",
+    hoursFridayLabel: "П’ятниця",
+    hoursFridayTime: "13:00–05:00",
+    hoursSaturdayLabel: "Субота",
+    hoursSaturdayTime: "11:00–05:00",
+    hoursSundayLabel: "Неділя",
+    hoursSundayTime: "11:00–23:30",
+    hoursHolidayEveLabel: "Напередодні свят",
+    hoursHolidayEveTime: "До 05:00 наступного ранку",
+    applyKicker: "Відгуки в Google",
+    applyTitle: "Залиште відгук у Google й отримайте напій у подарунок",
+    reviewCopy: "Після відвідування клубу докладно опишіть свої враження в Google зручною для вас мовою.",
+    reviewOffer: "Виберіть безалкогольний або алкогольний напій вартістю до 800 єн. Покажіть опублікований відгук працівнику клубу.",
+    reviewQrText: "Скануйте код, щоб залишити відгук у Google",
+    gameIdKicker: "Game ID",
+    gameIdTitle: "Як зареєструватися в Game ID",
+    gameIdIntro: "Створіть обліковий запис у Game ID, знайдіть GGPL Shinjuku й надайте клубу дані, потрібні для реєстрації.",
+    gameIdShowMore: "Показати більше",
+    gameIdStaffNote: "Вигляд екранів може дещо відрізнятися залежно від пристрою та версії застосунку. Якщо потрібна допомога, зверніться до працівників клубу.",
+    translationNoticeKicker: "Про переклад",
+    translationNoticeTitle: "Мовні версії",
+    translationNoticeCopy: "Для гостей з інших країн ми переклали цей путівник за допомогою ШІ. Деякі формулювання можуть бути неточними або незрозумілими. Якщо помітите розбіжності з офіційними правилами чи вказівками в клубі, зверніться до персоналу.",
+    footerNote: "Час указано за японським стандартним часом (JST).",
+    jgClose: "Закрити",
+    jgTitle: "Як отримати право на участь у JG Free?",
+    jgIntro: "Через JG Free ви можете грати в безкоштовних турнірах у застосунку JOPT Games. Від вашого місця в турнірі клубу залежить, скільки прав на участь клуб рекомендуватиме вам надати.",
+    jgDownload: "Завантажити JOPT Games",
+    jgLine: "Офіційний акаунт JG Club у LINE",
+    jgRegister: "Перша реєстрація",
+    jgApply: "Подайте заявку в клубі",
+    jgApplyText: "Після турніру відскануйте в клубі окремий QR-код для подання результатів і особисто надішліть свій результат.",
+    jgCheck: "Перевірте квитки",
+    jgCheckText: "Клуб перевірить результат і надішле рекомендацію. Після схвалення від JG Club відкрийте JG Free → Вхідні → Квитки. Квитки дійсні протягом 30 днів із дня видачі.",
+    jgPlay: "Звірте номер",
+    jgPlayText: "Виберіть фрирол із таким самим номером, як на квитку. Об’єднувати квитки не можна.",
+    jgExample: "Наприклад, за 8 прав на участь ви можете отримати по одному квитку на фрироли 3 і 5, а не вісім квитків.",
+    eventsUpdateError: "Не вдалося оновити розклад.",
+    eventsUpdated: "Останнє оновлення",
+    cashGamePeriodSelect: "Час проведення кеш-ігор",
+    cashGamePeriodDay: "Удень",
+    cashGamePeriodNight: "Уночі",
+    eventDateSelect: "Виберіть дату турніру",
+    eventPrevDay: "Попередня дата",
+    eventNextDay: "Наступна дата",
+    cashGameUnlimitedChips: "Без обмежень",
+    cashGameChipPurchaseTitle: "Купівля фішок",
+    cashGameChipWithdrawalTitle: "Отримання фішок зі зберігання",
+    cashGameAnte: "Анте великого блайнда",
+    cashGameMaximum: "Макс. бай-ін",
+    cashGameRatesTitle: "Блайнди й ліміти",
+    entryRights: "прав на участь",
+    eventPrize: "Рекомендація щодо участі",
+    prizeBreakdownTitle: "Рекомендації щодо участі за місцями",
+    eventStartLate: "Початок / Завершення реєстрації",
+    eventEntryReEntry: "Вхід / Повторний вхід",
+    eventStack: "Стартовий стек",
+    eventAddon: "Ребай / Аддон",
+    oneDrinkNote: "На вході потрібно замовити один напій.",
+    eventsSource: "Дані турнірів автоматично оновлюються з PokerGuild чотири рази на день. Остаточні умови уточнюйте в працівників клубу або на PokerGuild.",
+    eventEmpty: "На цю дату турнірів не зазначено.",
+    languageLabel: "Мова",
+    seatDiscount: "Знижка {yen} єн, якщо сядете за стіл до кінця рівня {level}",
+    satelliteRights: "Топ-{players}: загалом {rights}"
   }
 };
 
@@ -2146,6 +2976,226 @@ const gameIdGuideSteps = {
     { title: "Filtreyi uygulayın", body: "Kulübün İngilizce adı için ayrılan alana GGPL yazın ve filtreyi uygulayın." },
     { title: "GGPL Shinjuku’yu seçin", body: "Önce GGPL Shinjuku’ya, sonra sağ üst köşedeki uyarı simgesine dokunun." },
     { title: "Bilgilerinizi paylaşın", body: "Paylaşılacak bilgileri kontrol edin. Bilgilerinizi kulüple paylaşmak için ekranın en altındaki düğmeye dokunun." }
+  ],
+  ar: [
+    { title: "نزّل التطبيق", body: "نزّل Game ID من App Store أو Google Play." },
+    { title: "افتح إعدادات الموقع", body: "اضغط على زر CONTINUAR الأخضر." },
+    { title: "اسمح بتحديد الموقع", body: "عندما يُطلب منك الإذن، اسمح بالوصول إلى موقعك أثناء استخدام التطبيق." },
+    { title: "افتح شاشة تسجيل الدخول", body: "اضغط على Entrar / Logar أعلى الشاشة." },
+    { title: "ابدأ التسجيل", body: "اضغط على زر التسجيل الرمادي لإنشاء حساب." },
+    { title: "التقط صورة شخصية", body: "التقط صورة لملفك الشخصي. قد لا تتمكن من المتابعة من دونها." },
+    { title: "اكتب اسمك الحقيقي", body: "أدخل اسم العائلة في الخانة العليا واسمك الأول في الخانة السفلى.", note: "يجب التسجيل بالاسم الحقيقي للمشاركة في البطولات الحضورية." },
+    { title: "أدخل بريدك الإلكتروني", body: "استخدم عنوان بريد إلكتروني يمكنك استقبال الرسائل عليه." },
+    { title: "أدخل رقم هاتفك", body: "للأرقام اليابانية، احذف الصفر الأول (090 → 90).", note: "تأكد من اختيار علم اليابان. إذا لم يكن لديك رقم ياباني فأدخل أرقامًا عشوائية.", flag: "🇯🇵" },
+    { title: "اختر اسمًا مستعارًا", body: "أدخل اسمًا مستعارًا وحدد خيار استخدامه تلقائيًا.", note: "إذا كان الاسم مستخدمًا فأضف أرقامًا أو أحرفًا لاتينية كبيرة." },
+    { title: "اختر علم اليابان", body: "اختر اليابان بجوار علمها من قائمة البلدان.", note: "لن تتمكن من الحصول على حقوق المشاركة إذا لم تختر اليابان.", flag: "🇯🇵" },
+    { title: "أدخل عنوانك", body: "سجّل عنوانك. يمكنك تغييره لاحقًا في إعدادات الحساب." },
+    { title: "عيّن كلمة المرور", body: "أدخل كلمة مرور لحسابك." },
+    { title: "وافق على الشروط", body: "اقرأ البنود الثلاثة وحدد المربعات ثم اضغط على زر المتابعة." },
+    { title: "تحقق من بريدك", body: "اختر التفعيل بالبريد الإلكتروني وابحث عن رسالة رمز التفعيل." },
+    { title: "أدخل الرمز", body: "أدخل الرمز الذي وصلك ثم اضغط على زر إكمال التسجيل." },
+    { title: "افتح قسم Club", body: "اضغط على أيقونة Club أسفل يسار الشاشة." },
+    { title: "طبّق عامل التصفية", body: "اكتب GGPL في خانة اسم النادي بالإنجليزية وطبّق عامل التصفية." },
+    { title: "اختر GGPL Shinjuku", body: "اضغط على GGPL Shinjuku ثم على علامة التحذير أعلى اليمين." },
+    { title: "شارك بياناتك", body: "راجع البيانات ثم اضغط على الزر أسفل الشاشة لمشاركتها مع النادي." }
+  ],
+  mn: [
+    { title: "Апп татах", body: "App Store эсвэл Google Play-ээс Game ID аппыг татна уу." },
+    { title: "Байршлын тохиргоог нээх", body: "Ногоон CONTINUAR товчийг дарна уу." },
+    { title: "Байршлын зөвшөөрөл өгөх", body: "Зөвшөөрөл асуухад аппыг ашиглаж байх үед байршилд хандахыг зөвшөөрнө үү." },
+    { title: "Нэвтрэх дэлгэцийг нээх", body: "Дэлгэцийн дээд хэсэгт Entrar / Logar дээр дарна уу." },
+    { title: "Бүртгэл эхлүүлэх", body: "Бүртгэл үүсгэхийн тулд саарал товчийг дарна уу." },
+    { title: "Профайл зураг авах", body: "Профайлдаа зориулж зураг авна уу. Зураггүй бол цааш үргэлжлүүлэх боломжгүй байж болно." },
+    { title: "Жинхэнэ нэрээ оруулах", body: "Дээд талбарт овог, доод талбарт нэрээ оруулна уу.", note: "Клубт болох тэмцээнд оролцохын тулд жинхэнэ нэрээрээ бүртгүүлэх шаардлагатай." },
+    { title: "Цахим шуудангаа оруулах", body: "Захидал хүлээн авах боломжтой хаягаа бичнэ үү." },
+    { title: "Утасны дугаараа оруулах", body: "Япон дугаарын эхний 0-ийг хасаж бичнэ үү (090 → 90).", note: "Японы далбааг заавал сонгоорой. Япон утасны дугааргүй бол дурын тоонууд оруулна уу.", flag: "🇯🇵" },
+    { title: "Хоч сонгох", body: "Тоглогчийн нэрээ оруулаад үндсэн нэрээр ашиглах сонголтыг тэмдэглэнэ үү.", note: "Нэрийг өөр хүн ашиглаж байвал тоо эсвэл том үсэг нэмээрэй." },
+    { title: "Японы далбааг сонгох", body: "Улсын жагсаалтаас Японы далбаатай Япон улсыг сонгоно уу.", note: "Японыг сонгоогүй бол тэмцээнд оролцох эрх авах боломжгүй.", flag: "🇯🇵" },
+    { title: "Хаягаа оруулах", body: "Хаягаа бүртгүүлнэ үү. Дараа нь бүртгэлийн тохиргооноос өөрчилж болно." },
+    { title: "Нууц үг үүсгэх", body: "Нэвтрэх нууц үгээ оруулна уу." },
+    { title: "Нөхцөлийг зөвшөөрөх", body: "Гурван заалтыг уншаад нүд бүрийг чагталж, үргэлжлүүлэх товчийг дарна уу." },
+    { title: "Цахим шуудангаа шалгах", body: "Цахим шуудангаар баталгаажуулахыг сонгоод ирсэн идэвхжүүлэх кодыг шалгана уу." },
+    { title: "Код оруулах", body: "Ирсэн кодыг оруулж бүртгэл дуусгах товчийг дарна уу." },
+    { title: "Club хэсгийг нээх", body: "Аппын зүүн доод булан дахь Club дүрсийг дарна уу." },
+    { title: "Шүүлтүүр ашиглах", body: "Клубийн англи нэрийн талбарт GGPL гэж бичээд шүүлтүүрийг хэрэглэнэ үү." },
+    { title: "GGPL Shinjuku-г сонгох", body: "GGPL Shinjuku дээр дараад баруун дээд булангийн анхааруулах тэмдгийг дарна уу." },
+    { title: "Мэдээллээ хуваалцах", body: "Мэдээллээ шалгаад клубтэй хуваалцахын тулд дэлгэцийн доод товчийг дарна уу." }
+  ],
+  ne: [
+    { title: "एप डाउनलोड गर्नुहोस्", body: "App Store वा Google Play बाट Game ID डाउनलोड गर्नुहोस्।" },
+    { title: "स्थानको सेटिङ खोल्नुहोस्", body: "हरियो CONTINUAR बटन थिच्नुहोस्।" },
+    { title: "स्थानको अनुमति दिनुहोस्", body: "अनुमति मागेमा एप प्रयोग गर्दा मात्र स्थान हेर्न अनुमति दिनुहोस्।" },
+    { title: "लगइन स्क्रिन खोल्नुहोस्", body: "स्क्रिनको माथि Entrar / Logar मा थिच्नुहोस्।" },
+    { title: "दर्ता सुरु गर्नुहोस्", body: "खाता बनाउन खरानी रङको दर्ता बटन थिच्नुहोस्।" },
+    { title: "प्रोफाइल फोटो खिच्नुहोस्", body: "प्रोफाइलका लागि आफ्नो फोटो खिच्नुहोस्। फोटोबिना अगाडि बढ्न नमिल्न सक्छ।" },
+    { title: "वास्तविक नाम लेख्नुहोस्", body: "माथिल्लो कोठामा थर र तल्लो कोठामा नाम लेख्नुहोस्।", note: "क्लबमा हुने प्रतियोगिताका लागि वास्तविक नाममा दर्ता गर्नुपर्छ।" },
+    { title: "इमेल ठेगाना लेख्नुहोस्", body: "आफूले सन्देश हेर्न सक्ने इमेल ठेगाना दिनुहोस्।" },
+    { title: "फोन नम्बर लेख्नुहोस्", body: "जापानी नम्बर लेख्दा सुरुको 0 हटाउनुहोस् (जस्तै 090 → 90)।", note: "जापानको झन्डा अनिवार्य छान्नुहोस्। जापानी फोन नम्बर नभएमा कुनै पनि अङ्कहरू लेख्नुहोस्।", flag: "🇯🇵" },
+    { title: "उपनाम छान्नुहोस्", body: "उपनाम लेखेर त्यसैलाई पूर्वनिर्धारित नाम बनाउने विकल्पमा चिनो लगाउनुहोस्।", note: "नाम अरूले प्रयोग गरिसकेको भए अङ्क वा अङ्ग्रेजीका ठूला अक्षर थप्नुहोस्।" },
+    { title: "जापानको झन्डा छान्नुहोस्", body: "देशहरूको सूचीमा जापानको झन्डा भएको जापान छान्नुहोस्।", note: "जापान नछानेमा तपाईंले सहभागिता अधिकार पाउनुहुने छैन।", flag: "🇯🇵" },
+    { title: "ठेगाना लेख्नुहोस्", body: "आफ्नो ठेगाना भर्नुहोस्। पछि खाताको सेटिङमा परिवर्तन गर्न सक्नुहुन्छ।" },
+    { title: "पासवर्ड बनाउनुहोस्", body: "खाताको पासवर्ड लेख्नुहोस्।" },
+    { title: "सर्तहरू स्वीकार गर्नुहोस्", body: "तीनवटै सर्त पढ्नुहोस्, सबै कोठामा चिनो लगाउनुहोस् र अगाडि बढ्ने बटन थिच्नुहोस्।" },
+    { title: "इमेल हेर्नुहोस्", body: "इमेलबाट प्रमाणीकरण गर्ने विकल्प छानेर इमेलमा आएको कोड हेर्नुहोस्।" },
+    { title: "कोड लेख्नुहोस्", body: "इमेलमा आएको कोड लेखी दर्ता पूरा गर्ने बटन थिच्नुहोस्।" },
+    { title: "Club खोल्नुहोस्", body: "एपको तल बायाँतिरको Club चिह्न थिच्नुहोस्।" },
+    { title: "फिल्टर लगाउनुहोस्", body: "क्लबको अङ्ग्रेजी नाम लेख्ने ठाउँमा GGPL लेखी फिल्टर लगाउनुहोस्।" },
+    { title: "GGPL Shinjuku छान्नुहोस्", body: "GGPL Shinjuku थिचेर माथि दायाँतिरको चेतावनी चिह्न थिच्नुहोस्।" },
+    { title: "जानकारी साझा गर्नुहोस्", body: "विवरण जाँच्नुहोस् र क्लबसँग जानकारी साझा गर्न स्क्रिनको सबैभन्दा तलको बटन थिच्नुहोस्।" }
+  ],
+  pl: [
+    { title: "Pobierz aplikację", body: "Pobierz Game ID z App Store lub Google Play." },
+    { title: "Przejdź do ustawień lokalizacji", body: "Dotknij zielonego przycisku CONTINUAR." },
+    { title: "Zezwól na dostęp do lokalizacji", body: "Gdy pojawi się pytanie, zezwól na dostęp do lokalizacji podczas korzystania z aplikacji." },
+    { title: "Otwórz ekran logowania", body: "Dotknij Entrar / Logar u góry ekranu." },
+    { title: "Rozpocznij rejestrację", body: "Dotknij szarego przycisku rejestracji, aby utworzyć konto." },
+    { title: "Zrób zdjęcie profilowe", body: "Zrób zdjęcie do profilu. Bez niego przejście dalej może być niemożliwe." },
+    { title: "Podaj prawdziwe dane", body: "W górnym polu wpisz nazwisko, a w dolnym imię.", note: "Turnieje na żywo wymagają rejestracji pod prawdziwym imieniem i nazwiskiem." },
+    { title: "Podaj adres e-mail", body: "Wpisz adres, do którego masz dostęp." },
+    { title: "Wpisz numer telefonu", body: "W numerze japońskim pomiń pierwsze zero (090 → 90).", note: "Koniecznie wybierz flagę Japonii. Jeśli nie masz japońskiego numeru, wpisz losowy ciąg cyfr.", flag: "🇯🇵" },
+    { title: "Wybierz pseudonim", body: "Wpisz pseudonim i zaznacz opcję używania go domyślnie.", note: "Jeżeli jest zajęty, dodaj cyfry lub wielkie litery." },
+    { title: "Wybierz flagę Japonii", body: "Na liście krajów wybierz Japonię z japońską flagą.", note: "Bez tego nie otrzymasz uprawnień do udziału.", flag: "🇯🇵" },
+    { title: "Wpisz adres", body: "Podaj adres. Później możesz go zmienić w ustawieniach konta." },
+    { title: "Ustal hasło", body: "Wpisz hasło do swojego konta." },
+    { title: "Zaakceptuj warunki", body: "Przeczytaj trzy punkty, zaznacz pola i przejdź dalej." },
+    { title: "Sprawdź pocztę", body: "Wybierz aktywację przez e-mail i odszukaj wiadomość z kodem." },
+    { title: "Wpisz kod", body: "Wprowadź kod z wiadomości i zakończ rejestrację." },
+    { title: "Otwórz sekcję Club", body: "Dotknij ikony Club w lewym dolnym rogu aplikacji." },
+    { title: "Zastosuj filtr", body: "W polu angielskiej nazwy klubu wpisz GGPL i zastosuj filtr." },
+    { title: "Wybierz GGPL Shinjuku", body: "Dotknij GGPL Shinjuku, a następnie ikony ostrzeżenia u góry po prawej stronie." },
+    { title: "Udostępnij dane", body: "Sprawdź listę danych i dotknij przycisku u dołu ekranu, aby udostępnić je klubowi." }
+  ],
+  he: [
+    { title: "הורידו את האפליקציה", body: "הורידו את Game ID מ־App Store או מ־Google Play." },
+    { title: "פתחו את הגדרות המיקום", body: "לחצו על הכפתור הירוק CONTINUAR." },
+    { title: "אשרו גישה למיקום", body: "כשתופיע הבקשה, אפשרו גישה למיקום בזמן השימוש באפליקציה." },
+    { title: "פתחו את מסך הכניסה", body: "לחצו על Entrar / Logar בחלק העליון של המסך." },
+    { title: "התחילו בהרשמה", body: "לחצו על כפתור ההרשמה האפור כדי ליצור חשבון." },
+    { title: "צלמו תמונת פרופיל", body: "צלמו תמונה לפרופיל. ייתכן שלא תוכלו להמשיך בלעדיה." },
+    { title: "הזינו את שמכם האמיתי", body: "בשדה העליון הזינו את שם המשפחה ובתחתון את השם הפרטי.", note: "להשתתפות בטורנירים במועדון יש להירשם בשם האמיתי." },
+    { title: "הזינו כתובת דוא״ל", body: "השתמשו בכתובת שיש לכם גישה אליה." },
+    { title: "הזינו מספר טלפון", body: "במספר יפני השמיטו את האפס הראשון (090 → 90).", note: "הקפידו לבחור בדגל יפן. אם אין לכם מספר יפני, הזינו רצף ספרות אקראי.", flag: "🇯🇵" },
+    { title: "בחרו כינוי", body: "הזינו כינוי וסמנו את האפשרות להשתמש בו כברירת מחדל.", note: "אם הכינוי תפוס, הוסיפו ספרות או אותיות גדולות באנגלית." },
+    { title: "בחרו בדגל יפן", body: "ברשימת המדינות בחרו ביפן לצד הדגל היפני.", note: "אם לא תבחרו ביפן לא תוכלו לקבל זכויות השתתפות.", flag: "🇯🇵" },
+    { title: "הזינו כתובת", body: "הזינו את כתובתכם. תוכלו לשנות אותה בהמשך בהגדרות החשבון." },
+    { title: "קבעו סיסמה", body: "הזינו סיסמה לחשבון." },
+    { title: "אשרו את התנאים", body: "קראו את שלושת הסעיפים, סמנו את התיבות ולחצו על כפתור ההמשך." },
+    { title: "בדקו את הדוא״ל", body: "בחרו באימות בדוא״ל וחפשו את קוד ההפעלה שנשלח אליכם." },
+    { title: "הזינו את הקוד", body: "הקלידו את הקוד מההודעה ולחצו על הכפתור לסיום ההרשמה." },
+    { title: "פתחו את Club", body: "באפליקציה לחצו על הסמל של Club בצד שמאל למטה." },
+    { title: "הפעילו את המסנן", body: "בשדה לשם המועדון באנגלית כתבו GGPL והפעילו את המסנן." },
+    { title: "בחרו ב־GGPL Shinjuku", body: "לחצו על GGPL Shinjuku ואז על סמל האזהרה בצד ימין למעלה." },
+    { title: "שתפו פרטים", body: "בדקו אילו פרטים ישותפו ולחצו על הכפתור בתחתית המסך כדי לשתף אותם עם המועדון." }
+  ],
+  bn: [
+    { title: "অ্যাপ ডাউনলোড করুন", body: "App Store বা Google Play থেকে Game ID ডাউনলোড করুন।" },
+    { title: "লোকেশন সেটিংস খুলুন", body: "সবুজ CONTINUAR বোতামে চাপুন।" },
+    { title: "লোকেশনের অনুমতি দিন", body: "অনুমতি চাইলে শুধু অ্যাপ ব্যবহারের সময় লোকেশন জানার অনুমতি দিন।" },
+    { title: "লগইন স্ক্রিন খুলুন", body: "স্ক্রিনের উপরে Entrar / Logar-এ চাপুন।" },
+    { title: "নিবন্ধন শুরু করুন", body: "অ্যাকাউন্ট খুলতে ধূসর রঙের নিবন্ধন বোতামে চাপুন।" },
+    { title: "প্রোফাইলের ছবি তুলুন", body: "প্রোফাইলের জন্য নিজের ছবি তুলুন। ছবি না দিলে পরের ধাপে যেতে নাও পারেন।" },
+    { title: "আসল নাম লিখুন", body: "উপরের ঘরে পদবি আর নিচে নিজের নাম লিখুন।", note: "ক্লাবে অনুষ্ঠিত টুর্নামেন্টের জন্য আসল নামে নিবন্ধন করা বাধ্যতামূলক।" },
+    { title: "ইমেইল ঠিকানা দিন", body: "এমন ইমেইল ঠিকানা দিন যেখানে আপনি বার্তা পড়তে পারবেন।" },
+    { title: "ফোন নম্বর লিখুন", body: "জাপানি নম্বরের শুরুর 0 বাদ দিন (যেমন 090 → 90)।", note: "অবশ্যই জাপানের পতাকা বেছে নিন। জাপানি ফোন নম্বর না থাকলে ইচ্ছেমতো কয়েকটি অঙ্ক লিখুন।", flag: "🇯🇵" },
+    { title: "ডাকনাম বাছুন", body: "ডাকনাম লিখে সেটিকে ডিফল্ট হিসেবে ব্যবহারের ঘরে টিক দিন।", note: "নামটি অন্য কেউ ব্যবহার করলে সংখ্যা বা ইংরেজি বড় হাতের অক্ষর যোগ করুন।" },
+    { title: "জাপানের পতাকা বাছুন", body: "দেশের তালিকায় জাপানের পতাকার পাশে জাপান বেছে নিন।", note: "জাপান না বাছলে আপনি অংশগ্রহণের অধিকার পাবেন না।", flag: "🇯🇵" },
+    { title: "ঠিকানা লিখুন", body: "আপনার ঠিকানা দিন। পরে অ্যাকাউন্টের সেটিংস থেকে বদলাতে পারবেন।" },
+    { title: "পাসওয়ার্ড তৈরি করুন", body: "অ্যাকাউন্টের জন্য একটি পাসওয়ার্ড লিখুন।" },
+    { title: "শর্তে সম্মতি দিন", body: "তিনটি শর্ত পড়ে প্রতিটি ঘরে টিক দিন এবং এগিয়ে যাওয়ার বোতামে চাপুন।" },
+    { title: "ইমেইল দেখুন", body: "ইমেইলে যাচাইয়ের বিকল্প বেছে নিন এবং ইমেইলে পাঠানো কোড দেখুন।" },
+    { title: "কোড লিখুন", body: "ইমেইলে পাওয়া কোড লিখে নিবন্ধন শেষ করার বোতামে চাপুন।" },
+    { title: "Club খুলুন", body: "অ্যাপের নিচে বাঁ দিকের Club আইকনে চাপুন।" },
+    { title: "ফিল্টার প্রয়োগ করুন", body: "ক্লাবের ইংরেজি নামের ঘরে GGPL লিখে ফিল্টার প্রয়োগ করুন।" },
+    { title: "GGPL Shinjuku বাছুন", body: "GGPL Shinjuku-তে চাপুন, তারপর উপরে ডান দিকের সতর্কতা চিহ্নে চাপুন।" },
+    { title: "তথ্য শেয়ার করুন", body: "তথ্যগুলো যাচাই করুন। ক্লাবের সঙ্গে শেয়ার করতে স্ক্রিনের একেবারে নিচের বোতামে চাপুন।" }
+  ],
+  ur: [
+    { title: "ایپ ڈاؤن لوڈ کریں", body: "App Store یا Google Play سے Game ID ڈاؤن لوڈ کریں۔" },
+    { title: "لوکیشن کی ترتیبات کھولیں", body: "سبز CONTINUAR بٹن دبائیں۔" },
+    { title: "لوکیشن کی اجازت دیں", body: "پوچھے جانے پر صرف ایپ استعمال کرتے وقت لوکیشن تک رسائی کی اجازت دیں۔" },
+    { title: "لاگ ان اسکرین کھولیں", body: "اسکرین کے اوپر Entrar / Logar پر ٹیپ کریں۔" },
+    { title: "رجسٹریشن شروع کریں", body: "اکاؤنٹ بنانے کے لیے رجسٹریشن کا سرمئی بٹن دبائیں۔" },
+    { title: "پروفائل کی تصویر لیں", body: "پروفائل کے لیے اپنی تصویر لیں۔ اس کے بغیر شاید آپ آگے نہ بڑھ سکیں۔" },
+    { title: "اصلی نام درج کریں", body: "اوپر خاندانی نام اور نیچے اپنا پہلا نام لکھیں۔", note: "کلب میں ہونے والے ٹورنامنٹ کے لیے اصلی نام سے رجسٹریشن ضروری ہے۔" },
+    { title: "ای میل درج کریں", body: "ایسا ای میل پتہ دیں جس پر آپ پیغامات پڑھ سکیں۔" },
+    { title: "فون نمبر درج کریں", body: "جاپانی نمبر کا پہلا صفر نہ لکھیں (090 → 90)۔", note: "جاپان کا جھنڈا ضرور منتخب کریں۔ اگر جاپانی فون نمبر نہیں ہے تو کوئی بھی ہندسے درج کر دیں۔", flag: "🇯🇵" },
+    { title: "عرفی نام منتخب کریں", body: "عرفی نام لکھیں اور اسے بطور ڈیفالٹ استعمال کرنے کا خانہ منتخب کریں۔", note: "اگر یہ نام پہلے سے استعمال میں ہے تو ہندسے یا انگریزی کے بڑے حروف شامل کریں۔" },
+    { title: "جاپان کا جھنڈا منتخب کریں", body: "ملکوں کی فہرست میں جاپان کے جھنڈے کے ساتھ جاپان منتخب کریں۔", note: "جاپان منتخب نہ کرنے پر آپ کو شرکت کے حقوق نہیں ملیں گے۔", flag: "🇯🇵" },
+    { title: "پتہ درج کریں", body: "اپنا پتہ لکھیں۔ بعد میں اکاؤنٹ کی ترتیبات میں اسے بدل سکتے ہیں۔" },
+    { title: "پاس ورڈ بنائیں", body: "اکاؤنٹ کے لیے پاس ورڈ درج کریں۔" },
+    { title: "شرائط قبول کریں", body: "تینوں شرائط پڑھ کر خانے منتخب کریں اور آگے بڑھنے کا بٹن دبائیں۔" },
+    { title: "ای میل دیکھیں", body: "ای میل سے تصدیق کا انتخاب کریں اور موصول ہونے والا کوڈ دیکھیں۔" },
+    { title: "کوڈ درج کریں", body: "ای میل میں آیا ہوا کوڈ درج کر کے رجسٹریشن مکمل کرنے کا بٹن دبائیں۔" },
+    { title: "Club کھولیں", body: "ایپ میں نیچے بائیں طرف Club کے نشان پر ٹیپ کریں۔" },
+    { title: "فلٹر لگائیں", body: "کلب کے انگریزی نام کے خانے میں GGPL لکھیں اور فلٹر لگائیں۔" },
+    { title: "GGPL Shinjuku منتخب کریں", body: "GGPL Shinjuku پر اور پھر اوپر دائیں طرف انتباہ کے نشان پر ٹیپ کریں۔" },
+    { title: "معلومات شیئر کریں", body: "معلومات چیک کریں اور کلب سے شیئر کرنے کے لیے اسکرین کے نیچے والا بٹن دبائیں۔" }
+  ],
+  fa: [
+    { title: "برنامه را دانلود کنید", body: "Game ID را از App Store یا Google Play دانلود کنید." },
+    { title: "تنظیمات مکان را باز کنید", body: "روی دکمه سبز CONTINUAR بزنید." },
+    { title: "دسترسی به مکان را مجاز کنید", body: "وقتی پیام مجوز ظاهر شد، دسترسی به مکان را هنگام استفاده از برنامه مجاز کنید." },
+    { title: "صفحه ورود را باز کنید", body: "بالای صفحه روی Entrar / Logar بزنید." },
+    { title: "ثبت‌نام را شروع کنید", body: "برای ساخت حساب روی دکمه خاکستری ثبت‌نام بزنید." },
+    { title: "عکس پروفایل بگیرید", body: "برای پروفایل خود عکس بگیرید. شاید بدون آن نتوانید ادامه دهید." },
+    { title: "نام واقعی خود را بنویسید", body: "در کادر بالا نام خانوادگی و در کادر پایین نام خود را وارد کنید.", note: "برای مسابقات حضوری باید با نام واقعی ثبت‌نام کنید." },
+    { title: "ایمیل خود را وارد کنید", body: "از نشانی ایمیلی استفاده کنید که به آن دسترسی دارید." },
+    { title: "شماره تلفن را وارد کنید", body: "برای شماره ژاپنی، صفر اول را حذف کنید (090 → 90).", note: "حتماً پرچم ژاپن را انتخاب کنید. اگر شماره ژاپنی ندارید، چند رقم تصادفی وارد کنید.", flag: "🇯🇵" },
+    { title: "نام مستعار انتخاب کنید", body: "نام مستعار خود را بنویسید و گزینه استفاده پیش‌فرض از آن را علامت بزنید.", note: "اگر نام قبلاً انتخاب شده، عدد یا حروف بزرگ انگلیسی اضافه کنید." },
+    { title: "پرچم ژاپن را انتخاب کنید", body: "در فهرست کشورها، ژاپن را کنار پرچم آن انتخاب کنید.", note: "اگر ژاپن را انتخاب نکنید، نمی‌توانید سهمیه دریافت کنید.", flag: "🇯🇵" },
+    { title: "نشانی خود را وارد کنید", body: "نشانی را ثبت کنید. بعداً می‌توانید آن را در تنظیمات حساب تغییر دهید." },
+    { title: "رمز عبور بسازید", body: "برای حساب خود رمز عبور وارد کنید." },
+    { title: "شرایط را بپذیرید", body: "سه بند را بخوانید، کادرها را علامت بزنید و روی ادامه بزنید." },
+    { title: "ایمیل را بررسی کنید", body: "فعال‌سازی با ایمیل را انتخاب کنید و کد فعال‌سازی را در ایمیل خود بیابید." },
+    { title: "کد را وارد کنید", body: "کد ایمیل را وارد کنید و روی دکمه تکمیل ثبت‌نام بزنید." },
+    { title: "بخش Club را باز کنید", body: "در پایین سمت چپ برنامه روی نماد Club بزنید." },
+    { title: "فیلتر را اعمال کنید", body: "در کادر نام انگلیسی باشگاه، GGPL را بنویسید و فیلتر را اعمال کنید." },
+    { title: "گزینه GGPL Shinjuku را انتخاب کنید", body: "روی GGPL Shinjuku و سپس روی نماد هشدار بالا سمت راست بزنید." },
+    { title: "اطلاعات خود را به اشتراک بگذارید", body: "اطلاعات را بررسی کنید و برای اشتراک با باشگاه روی دکمه پایین صفحه بزنید." }
+  ],
+  sv: [
+    { title: "Ladda ner appen", body: "Hämta Game ID från App Store eller Google Play." },
+    { title: "Öppna platsinställningarna", body: "Tryck på den gröna knappen CONTINUAR." },
+    { title: "Tillåt platsåtkomst", body: "När frågan visas tillåter du platsåtkomst medan du använder appen." },
+    { title: "Öppna inloggningen", body: "Tryck på Entrar / Logar högst upp på skärmen." },
+    { title: "Börja registreringen", body: "Tryck på den grå registreringsknappen för att skapa ett konto." },
+    { title: "Ta en profilbild", body: "Ta ett foto till din profil. Du kanske inte kan fortsätta utan en bild." },
+    { title: "Ange ditt riktiga namn", body: "Fyll i efternamnet i det övre fältet och förnamnet i det nedre.", note: "Du måste registrera dig med ditt riktiga namn för att delta i liveturneringar." },
+    { title: "Ange din e-postadress", body: "Använd en e-postadress som du har tillgång till." },
+    { title: "Ange ditt telefonnummer", body: "Utelämna första nollan i japanska nummer (090 → 90).", note: "Välj den japanska flaggan. Om du inte har ett japanskt nummer anger du en slumpmässig följd av siffror.", flag: "🇯🇵" },
+    { title: "Välj ett smeknamn", body: "Skriv ditt smeknamn och kryssa i att du vill använda det som standard.", note: "Om namnet är upptaget kan du lägga till siffror eller stora bokstäver." },
+    { title: "Välj den japanska flaggan", body: "Välj Japan med den japanska flaggan i listan över länder.", note: "Du måste välja Japan för att få deltagarrätter.", flag: "🇯🇵" },
+    { title: "Ange din adress", body: "Fyll i adressen. Du kan ändra den senare i kontoinställningarna." },
+    { title: "Välj lösenord", body: "Ange ett lösenord för kontot." },
+    { title: "Godkänn villkoren", body: "Läs alla tre punkterna, kryssa i rutorna och tryck på knappen för att fortsätta." },
+    { title: "Kontrollera din e-post", body: "Välj aktivering via e-post och leta upp aktiveringskoden i mejlet." },
+    { title: "Ange koden", body: "Skriv in koden från mejlet och slutför registreringen." },
+    { title: "Öppna Club", body: "Tryck på ikonen Club längst ned till vänster i appen." },
+    { title: "Använd filtret", body: "Skriv GGPL i fältet för klubbens engelska namn och använd filtret." },
+    { title: "Välj GGPL Shinjuku", body: "Tryck på GGPL Shinjuku och sedan på varningssymbolen uppe till höger." },
+    { title: "Dela dina uppgifter", body: "Kontrollera vilka uppgifter som delas och tryck längst ned för att dela dem med klubben." }
+  ],
+  uk: [
+    { title: "Завантажте застосунок", body: "Завантажте Game ID з App Store або Google Play." },
+    { title: "Налаштуйте геолокацію", body: "Натисніть зелену кнопку CONTINUAR." },
+    { title: "Дозвольте доступ до геолокації", body: "Коли з’явиться запит, дозвольте доступ до геолокації під час використання застосунку." },
+    { title: "Відкрийте екран входу", body: "Угорі екрана натисніть Entrar / Logar." },
+    { title: "Почніть реєстрацію", body: "Натисніть сіру кнопку реєстрації, щоб створити обліковий запис." },
+    { title: "Зробіть фото профілю", body: "Зробіть фото для профілю. Без нього ви, можливо, не зможете продовжити." },
+    { title: "Укажіть справжнє ім’я", body: "У верхньому полі введіть прізвище, у нижньому — ім’я.", note: "Для участі в очних турнірах потрібно вказати справжні ім’я та прізвище." },
+    { title: "Укажіть електронну адресу", body: "Уведіть адресу, за якою ви зможете отримати листа." },
+    { title: "Введіть номер телефону", body: "Для японського номера пропустіть перший нуль (090 → 90).", note: "Обов’язково виберіть прапор Японії. Якщо у вас немає японського номера, введіть довільний набір цифр.", flag: "🇯🇵" },
+    { title: "Оберіть псевдонім", body: "Уведіть псевдонім і позначте, що хочете використовувати його за замовчуванням.", note: "Якщо цей псевдонім зайнятий, додайте цифри або великі літери." },
+    { title: "Виберіть прапор Японії", body: "У списку країн виберіть Японію з японським прапором.", note: "Інакше ви не зможете отримати право на участь.", flag: "🇯🇵" },
+    { title: "Уведіть адресу", body: "Укажіть свою адресу. Її можна змінити в налаштуваннях облікового запису." },
+    { title: "Створіть пароль", body: "Уведіть пароль для свого облікового запису." },
+    { title: "Прийміть умови", body: "Прочитайте три пункти, поставте позначки та натисніть кнопку продовження." },
+    { title: "Перевірте пошту", body: "Виберіть активацію електронною поштою та знайдіть лист із кодом." },
+    { title: "Уведіть код", body: "Укажіть код із листа й завершіть реєстрацію." },
+    { title: "Відкрийте розділ Club", body: "Натисніть значок Club унизу ліворуч." },
+    { title: "Застосуйте фільтр", body: "У полі англійської назви клубу введіть GGPL і застосуйте фільтр." },
+    { title: "Виберіть GGPL Shinjuku", body: "Натисніть GGPL Shinjuku, потім значок попередження вгорі праворуч." },
+    { title: "Поділіться даними", body: "Перевірте перелік даних і натисніть кнопку внизу екрана, щоб передати їх клубу." }
   ]
 };
 
@@ -5345,10 +6395,207 @@ const locales = {
   hi: "hi-IN",
   ms: "ms-MY",
   nl: "nl-NL",
-  tr: "tr-TR"
+  tr: "tr-TR",
+  ar: "ar-SA",
+  mn: "mn-MN",
+  ne: "ne-NP",
+  pl: "pl-PL",
+  he: "he-IL",
+  bn: "bn-BD",
+  ur: "ur-PK",
+  fa: "fa-IR",
+  sv: "sv-SE",
+  uk: "uk-UA"
 };
 
-let currentLang = "en";
+const languageGroups = [
+  { region: "americas", items: [
+    { id: "en", flag: "🇺🇸", name: "English" },
+    { id: "ptBR", flag: "🇧🇷", name: "Português (Brasil)" }
+  ] },
+  { region: "eastAsia", items: [
+    { id: "ja", flag: "🇯🇵", name: "日本語" },
+    { id: "ko", flag: "🇰🇷", name: "한국어" },
+    { id: "zh", flag: "🇨🇳", name: "简体中文" },
+    { id: "zhTW", flag: "🇹🇼", name: "繁體中文（台灣）" },
+    { id: "zhHK", flag: "🇭🇰", name: "繁體中文（香港）" },
+    { id: "mn", flag: "🇲🇳", name: "Монгол" }
+  ] },
+  { region: "southeastAsia", items: [
+    { id: "th", flag: "🇹🇭", name: "ไทย" },
+    { id: "vi", flag: "🇻🇳", name: "Tiếng Việt" },
+    { id: "id", flag: "🇮🇩", name: "Bahasa Indonesia" },
+    { id: "tl", flag: "🇵🇭", name: "Filipino" },
+    { id: "ms", flag: "🇲🇾", name: "Bahasa Melayu" }
+  ] },
+  { region: "southAsia", items: [
+    { id: "hi", flag: "🇮🇳", name: "हिन्दी" },
+    { id: "ne", flag: "🇳🇵", name: "नेपाली" },
+    { id: "bn", flag: "🇧🇩", name: "বাংলা" },
+    { id: "ur", flag: "🇵🇰", name: "اردو" }
+  ] },
+  { region: "middleEast", items: [
+    { id: "ar", flag: "🇸🇦", name: "العربية" },
+    { id: "he", flag: "🇮🇱", name: "עברית" },
+    { id: "fa", flag: "🇮🇷", name: "فارسی" },
+    { id: "tr", flag: "🇹🇷", name: "Türkçe" }
+  ] },
+  { region: "europe", items: [
+    { id: "es", flag: "🇪🇸", name: "Español" },
+    { id: "fr", flag: "🇫🇷", name: "Français" },
+    { id: "de", flag: "🇩🇪", name: "Deutsch" },
+    { id: "it", flag: "🇮🇹", name: "Italiano" },
+    { id: "nl", flag: "🇳🇱", name: "Nederlands" },
+    { id: "pl", flag: "🇵🇱", name: "Polski" },
+    { id: "sv", flag: "🇸🇪", name: "Svenska" },
+    { id: "uk", flag: "🇺🇦", name: "Українська" },
+    { id: "ru", flag: "🇷🇺", name: "Русский" }
+  ] }
+];
+
+const pickerCopy = {
+  en: { title: "Choose a language", search: "Search languages", empty: "No languages found",
+    americas: "Americas", eastAsia: "East Asia", southeastAsia: "Southeast Asia", southAsia: "South Asia", europe: "Europe", middleEast: "Middle East" },
+  ja: { title: "言語を選択", search: "言語を検索", empty: "該当する言語がありません",
+    americas: "アメリカ大陸", eastAsia: "東アジア", southeastAsia: "東南アジア", southAsia: "南アジア", europe: "ヨーロッパ", middleEast: "中東" },
+  zh: { title: "选择语言", search: "搜索语言", empty: "未找到匹配的语言",
+    americas: "美洲", eastAsia: "东亚", southeastAsia: "东南亚", southAsia: "南亚", europe: "欧洲", middleEast: "中东" },
+  zhTW: { title: "選擇語言", search: "搜尋語言", empty: "找不到相符的語言",
+    americas: "美洲", eastAsia: "東亞", southeastAsia: "東南亞", southAsia: "南亞", europe: "歐洲", middleEast: "中東" },
+  zhHK: { title: "選擇語言", search: "搜尋語言", empty: "找不到相符的語言",
+    americas: "美洲", eastAsia: "東亞", southeastAsia: "東南亞", southAsia: "南亞", europe: "歐洲", middleEast: "中東" },
+  ko: { title: "언어 선택", search: "언어 검색", empty: "일치하는 언어가 없습니다",
+    americas: "아메리카 대륙", eastAsia: "동아시아", southeastAsia: "동남아시아", southAsia: "남아시아", europe: "유럽", middleEast: "중동" },
+  th: { title: "เลือกภาษา", search: "ค้นหาภาษา", empty: "ไม่พบภาษาที่ค้นหา",
+    americas: "อเมริกา", eastAsia: "เอเชียตะวันออก", southeastAsia: "เอเชียตะวันออกเฉียงใต้", southAsia: "เอเชียใต้", europe: "ยุโรป", middleEast: "ตะวันออกกลาง" },
+  vi: { title: "Chọn ngôn ngữ", search: "Tìm ngôn ngữ", empty: "Không tìm thấy ngôn ngữ",
+    americas: "Châu Mỹ", eastAsia: "Đông Á", southeastAsia: "Đông Nam Á", southAsia: "Nam Á", europe: "Châu Âu", middleEast: "Trung Đông" },
+  id: { title: "Pilih bahasa", search: "Cari bahasa", empty: "Bahasa tidak ditemukan",
+    americas: "Amerika", eastAsia: "Asia Timur", southeastAsia: "Asia Tenggara", southAsia: "Asia Selatan", europe: "Eropa", middleEast: "Timur Tengah" },
+  tl: { title: "Pumili ng wika", search: "Maghanap ng wika", empty: "Walang nahanap na wika",
+    americas: "Amerika", eastAsia: "Silangang Asya", southeastAsia: "Timog-Silangang Asya", southAsia: "Katimugang Asya", europe: "Europa", middleEast: "Gitnang Silangan" },
+  es: { title: "Elige un idioma", search: "Buscar idioma", empty: "No se encontraron idiomas",
+    americas: "América", eastAsia: "Asia oriental", southeastAsia: "Sudeste asiático", southAsia: "Asia meridional", europe: "Europa", middleEast: "Oriente Medio" },
+  fr: { title: "Choisissez une langue", search: "Rechercher une langue", empty: "Aucune langue trouvée",
+    americas: "Amériques", eastAsia: "Asie de l’Est", southeastAsia: "Asie du Sud-Est", southAsia: "Asie du Sud", europe: "Europe", middleEast: "Moyen-Orient" },
+  de: { title: "Sprache auswählen", search: "Sprache suchen", empty: "Keine Sprache gefunden",
+    americas: "Amerika", eastAsia: "Ostasien", southeastAsia: "Südostasien", southAsia: "Südasien", europe: "Europa", middleEast: "Naher Osten" },
+  it: { title: "Scegli la lingua", search: "Cerca una lingua", empty: "Nessuna lingua trovata",
+    americas: "Americhe", eastAsia: "Asia orientale", southeastAsia: "Sud-est asiatico", southAsia: "Asia del Sud", europe: "Europa", middleEast: "Medio Oriente" },
+  ptBR: { title: "Escolha o idioma", search: "Buscar idioma", empty: "Nenhum idioma encontrado",
+    americas: "Américas", eastAsia: "Ásia Oriental", southeastAsia: "Sudeste Asiático", southAsia: "Ásia Meridional", europe: "Europa", middleEast: "Oriente Médio" },
+  ru: { title: "Выберите язык", search: "Поиск языка", empty: "Язык не найден",
+    americas: "Америка", eastAsia: "Восточная Азия", southeastAsia: "Юго-Восточная Азия", southAsia: "Южная Азия", europe: "Европа", middleEast: "Ближний Восток" },
+  hi: { title: "भाषा चुनें", search: "भाषा खोजें", empty: "कोई भाषा नहीं मिली",
+    americas: "अमेरिकाज़", eastAsia: "पूर्वी एशिया", southeastAsia: "दक्षिण-पूर्व एशिया", southAsia: "दक्षिणी एशिया", europe: "यूरोप", middleEast: "मध्य पूर्व" },
+  ms: { title: "Pilih bahasa", search: "Cari bahasa", empty: "Bahasa tidak ditemui",
+    americas: "Amerika", eastAsia: "Asia Timur", southeastAsia: "Asia Tenggara", southAsia: "Asia Selatan", europe: "Eropah", middleEast: "Timur Tengah" },
+  nl: { title: "Kies een taal", search: "Taal zoeken", empty: "Geen taal gevonden",
+    americas: "Amerika", eastAsia: "Oost-Azië", southeastAsia: "Zuidoost-Azië", southAsia: "Zuid-Azië", europe: "Europa", middleEast: "Midden-Oosten" },
+  tr: { title: "Dil seçin", search: "Dil ara", empty: "Dil bulunamadı",
+    americas: "Amerika", eastAsia: "Doğu Asya", southeastAsia: "Güneydoğu Asya", southAsia: "Güney Asya", europe: "Avrupa", middleEast: "Orta Doğu" },
+  ar: { title: "اختر اللغة", search: "ابحث عن لغة", empty: "لم يتم العثور على لغة مطابقة",
+    americas: "الأمريكتان", eastAsia: "شرق آسيا", southeastAsia: "جنوب شرق آسيا", southAsia: "جنوب آسيا", europe: "أوروبا", middleEast: "الشرق الأوسط" },
+  mn: { title: "Хэл сонгох", search: "Хэл хайх", empty: "Хэл олдсонгүй",
+    americas: "Америк", eastAsia: "Зүүн Ази", southeastAsia: "Зүүн өмнөд Ази", southAsia: "Өмнөд Ази", europe: "Европ", middleEast: "Ойрх Дорнод" },
+  ne: { title: "भाषा छान्नुहोस्", search: "भाषा खोज्नुहोस्", empty: "भाषा भेटिएन",
+    americas: "अमेरिकास", eastAsia: "पूर्वी एशिया", southeastAsia: "दक्षिण पूर्वी एशिया", southAsia: "दक्षिणी एशिया", europe: "युरोप", middleEast: "मध्यपूर्व" },
+  pl: { title: "Wybierz język", search: "Szukaj języka", empty: "Nie znaleziono języka",
+    americas: "Ameryka", eastAsia: "Azja Wschodnia", southeastAsia: "Azja Południowo-Wschodnia", southAsia: "Azja Południowa", europe: "Europa", middleEast: "Bliski Wschód" },
+  he: { title: "בחירת שפה", search: "חיפוש שפה", empty: "לא נמצאה שפה מתאימה",
+    americas: "אמריקה", eastAsia: "מזרח אסיה", southeastAsia: "דרום־מזרח אסיה", southAsia: "דרום אסיה", europe: "אירופה", middleEast: "המזרח התיכון" },
+  bn: { title: "ভাষা বেছে নিন", search: "ভাষা খুঁজুন", empty: "কোনো ভাষা পাওয়া যায়নি",
+    americas: "আমেরিকা", eastAsia: "পূর্ব এশিয়া", southeastAsia: "দক্ষিণ পূর্ব এশিয়া", southAsia: "দক্ষিণ এশিয়া", europe: "ইউরোপ", middleEast: "মধ্যপ্রাচ্য" },
+  ur: { title: "زبان منتخب کریں", search: "زبان تلاش کریں", empty: "کوئی زبان نہیں ملی",
+    americas: "امیریکاز", eastAsia: "مشرقی ایشیا", southeastAsia: "جنوب مشرقی ایشیا", southAsia: "جنوبی ایشیا", europe: "یورپ", middleEast: "مشرق وسطیٰ" },
+  fa: { title: "انتخاب زبان", search: "جستجوی زبان", empty: "زبانی پیدا نشد",
+    americas: "امریکا", eastAsia: "شرق آسیا", southeastAsia: "جنوب شرق آسیا", southAsia: "جنوب آسیا", europe: "اروپا", middleEast: "خاورمیانه" },
+  sv: { title: "Välj språk", search: "Sök språk", empty: "Inga språk hittades",
+    americas: "Nord- och Sydamerika", eastAsia: "Östasien", southeastAsia: "Sydostasien", southAsia: "Sydasien", europe: "Europa", middleEast: "Mellanöstern" },
+  uk: { title: "Виберіть мову", search: "Пошук мови", empty: "Мову не знайдено",
+    americas: "Американський регіон", eastAsia: "Східна Азія", southeastAsia: "Південно-Східна Азія", southAsia: "Південна Азія", europe: "Європа", middleEast: "Близький Схід" }
+};
+
+const rightToLeft = new Set(["ar", "he", "ur", "fa"]);
+
+function preferredLanguage(tags) {
+  for (const tag of tags) {
+    const parts = tag.toLowerCase().replaceAll("_", "-").split("-");
+    const base = parts[0];
+    if (base === "zh" || base === "yue") {
+      if (parts.includes("hans")) return "zh";
+      if (base === "yue" || parts.includes("hk") || parts.includes("mo")) return "zhHK";
+      return parts.includes("hant") || parts.includes("tw") ? "zhTW" : "zh";
+    }
+    const code = ({ pt: "ptBR", fil: "tl", iw: "he", in: "id" })[base] || base;
+    if (Object.hasOwn(locales, code)) return code;
+  }
+  return "en";
+}
+
+function isReceptionDevice(device, search) {
+  const override = new URLSearchParams(search).get("kiosk");
+  if (override === "1" || override === "0") return override === "1";
+  // Desktop-mode iPad Safari identifies itself as a touch-capable Mac.
+  return /iPad/.test(device.userAgent) || (device.platform === "MacIntel" && device.maxTouchPoints > 1);
+}
+
+const languageDialog = document.querySelector("#languages");
+const searchField = document.querySelector("#language-search");
+const languageGroupsNode = document.querySelector("#language-groups");
+
+function normalizeSearch(value) {
+  return value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replaceAll("ł", "l").trim();
+}
+
+function filterLanguages() {
+  const query = normalizeSearch(searchField.value);
+  for (const group of languageGroupsNode.children) {
+    const choices = group.querySelectorAll("[data-language]");
+    for (const choice of choices) choice.hidden = !choice.dataset.search.includes(query);
+    group.hidden = !group.querySelector("[data-language]:not([hidden])");
+  }
+  document.querySelector("#no-languages").hidden = !!languageGroupsNode.querySelector("section:not([hidden])");
+  languageDialog.scrollTop = 0;
+}
+
+function renderLanguages() {
+  if (!languageDialog) return;
+  const locale = locales[currentLang];
+  const { title, search, empty } = pickerCopy[currentLang];
+  document.querySelector("#languages-title").textContent = title;
+  document.querySelector("#no-languages").textContent = empty;
+  searchField.placeholder = search;
+  searchField.setAttribute("aria-label", search);
+  searchField.value = "";
+  const names = [locale, "en", "ja"].map(tag => new Intl.DisplayNames(tag, { type: "language" }));
+  const countries = [locale, "en", "ja"].map(tag => new Intl.DisplayNames(tag, { type: "region" }));
+  languageGroupsNode.innerHTML = languageGroups.map(({ region, items }) => {
+    const heading = pickerCopy[currentLang][region];
+    const buttons = items.map(({ id, flag, name }) => {
+      const selected = id === currentLang;
+      const tag = locales[id];
+      if (selected) document.querySelector("#language-name").textContent = name;
+      const language = tag.split("-")[0];
+      const country = tag.split("-").pop();
+      const words = [name, id, tag, heading, ...names.map(n => n.of(language)), ...countries.map(n => n.of(country))];
+      const label = names[0].of(language);
+      return `<button type="button" class="language-tile" data-language="${id}" aria-pressed="${selected}"
+        data-search="${escapeHtml(normalizeSearch(words.join(" ")))}">
+        <span class="language-flag" aria-hidden="true">${flag}</span>
+        <span class="language-copy"><bdi lang="${tag}">${name}</bdi>
+          ${label === name ? "" : `<small>${escapeHtml(label)}</small>`}
+        </span>
+        ${selected ? '<svg class="jg-icon" aria-hidden="true"><use href="#icon-check"></use></svg>' : ""}
+      </button>`;
+    }).join("");
+    return `<section><h3>${escapeHtml(heading)}</h3><div class="language-grid">${buttons}</div></section>`;
+  }).join("");
+}
+
+const device = window.navigator;
+const receptionMode = device && isReceptionDevice(device, window.location.search);
+let currentLang = !device || receptionMode ? "en" : preferredLanguage(device.languages?.length ? device.languages : [device.language || "en"]);
 let currentFilter = "tournament";
 let currentCashGamePeriod = "day";
 let scheduleDay = todayInJst();
@@ -5399,7 +6646,17 @@ function formatPrizeRank(rank) {
     hi: `स्थान ${place}`,
     ms: `Tempat ke-${place}`,
     nl: `${place}e plaats`,
-    tr: `${place}. sıra`
+    tr: `${place}. sıra`,
+    ar: `المركز ${place}`,
+    he: `מקום ${place}`,
+    fa: `رتبه ${place}`,
+    ur: `مقام ${place}`,
+    sv: `Plats ${place}`,
+    pl: `${place}. miejsce`,
+    uk: `${place}-е місце`,
+    bn: `স্থান ${place}`,
+    ne: `स्थान ${place}`,
+    mn: `${place}-р байр`
   };
   return labels[currentLang] || rankText;
 }
@@ -5483,7 +6740,7 @@ function renderGameIdGuide() {
           <img src="${gameIdGuideImages[step.imageKey]}" alt="" loading="lazy">
         </figure>
       ` : ""}
-      <p>${escapeHtml(step.body)}</p>
+      <p>${escapeHtml(step.body).replace("090 → 90", "<bdi dir=\"ltr\">090 → 90</bdi>")}</p>
       ${step.note ? `
         <p class="gameid-step-note ${step.flag ? "gameid-step-note-alert" : ""}">
           ${step.flag ? `<span class="gameid-flag-badge" aria-hidden="true">${step.flag}</span>` : ""}
@@ -5497,16 +6754,13 @@ function renderGameIdGuide() {
 function applyLanguage(lang) {
   currentLang = translations[lang] ? lang : "en";
   document.documentElement.lang = locales[currentLang] || currentLang;
+  document.documentElement.dir = rightToLeft.has(currentLang) ? "rtl" : "ltr";
 
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     node.innerHTML = renderProtectedText(t(node.dataset.i18n));
   });
 
-  const languageSelect = document.querySelector("#language-select");
-  if (languageSelect) {
-    languageSelect.value = currentLang;
-  }
-
+  renderLanguages();
   renderGameIdGuide();
   renderEvents();
 }
@@ -5515,6 +6769,7 @@ function formatDate(dateValue) {
   const date = new Date(`${dateValue}T00:00:00+09:00`);
   if (Number.isNaN(date.getTime())) return dateValue;
   return new Intl.DateTimeFormat(locales[currentLang], {
+    calendar: "gregory", numberingSystem: "latn",
     timeZone: "Asia/Tokyo",
     month: "short",
     day: "numeric",
@@ -5556,6 +6811,7 @@ function renderScheduleStatus() {
   if (!timestamp || !Number.isFinite(updated.getTime())) return warning;
 
   const formatted = new Intl.DateTimeFormat(locales[currentLang], {
+    calendar: "gregory", numberingSystem: "latn",
     timeZone: "Asia/Tokyo", year: "numeric", month: "short", day: "numeric",
     hour: "2-digit", minute: "2-digit", hourCycle: "h23"
   }).format(updated);
@@ -5606,7 +6862,17 @@ const ringGameGuideCopy = {
   hi: ["न्यूनतम बाय-इन", "कोई न्यूनतम सीमा नहीं", "रेक / अधिकतम सीमा", "शुक्रवार, शनिवार और सार्वजनिक अवकाश से एक दिन पहले", "असीमित (300 से अधिक चिप्स)", "प्रति दिन", "आपके जमा किए गए चिप्स अगली बार आने तक रखे जाते हैं। उनकी संख्या ऐप में नहीं दिखती। जानने के लिए स्टाफ़ से पूछें।"],
   ms: ["Buy-in minimum", "Tiada minimum", "Rake / had maksimum", "Jumaat, Sabtu dan sehari sebelum cuti umum", "Tanpa had (lebih daripada 300 cip)", "sehari", "Kami menyimpan cip anda sehingga kunjungan seterusnya. Baki tidak dipaparkan dalam aplikasi. Sila tanya kakitangan kami untuk menyemak baki."],
   nl: ["Minimale buy-in", "Geen minimum", "Rake / maximum", "Op vrijdag, zaterdag en de avond vóór een feestdag", "Onbeperkt (meer dan 300 chips)", "per dag", "We bewaren je chips tot je volgende bezoek. Je saldo staat niet in de app. Vraag een medewerker hoeveel chips je nog hebt."],
-  tr: ["Minimum giriş", "Alt sınır yok", "Komisyon / Üst sınır", "Cuma, cumartesi ve resmî tatillerden önceki geceler", "Sınırsız (300 fişten fazla)", "günlük", "Bize emanet ettiğiniz fişleri bir sonraki ziyaretinize kadar saklarız. Bakiyeniz uygulamada görünmez. Kaç fişiniz olduğunu öğrenmek için görevlilere danışın."]
+  tr: ["Minimum giriş", "Alt sınır yok", "Komisyon / Üst sınır", "Cuma, cumartesi ve resmî tatillerden önceki geceler", "Sınırsız (300 fişten fazla)", "günlük", "Bize emanet ettiğiniz fişleri bir sonraki ziyaretinize kadar saklarız. Bakiyeniz uygulamada görünmez. Kaç fişiniz olduğunu öğrenmek için görevlilere danışın."],
+  ar: ["الحد الأدنى للدخول", "لا حد أدنى", "العمولة / الحد الأقصى", "ليالي الجمعة والسبت وعشية العطلات الرسمية", "بلا حد أقصى (أكثر من 300 رقاقة)", "يوميًا", "نحتفظ برقائقك حتى زيارتك التالية. رصيدك لا يظهر في التطبيق، لذا اسأل الموظفين عنه."],
+  mn: ["Доод хэмжээ", "Доод хязгааргүй", "Шимтгэл / дээд хэмжээ", "Баасан, Бямба гараг болон нийтээр амрах баярын өмнөх орой", "Хязгааргүй (300-аас дээш чип)", "өдөрт", "Хадгалуулсан чипийг дараагийн удаа ирэх хүртэл хадгална. Үлдэгдэл аппад харагдахгүй тул ажилтнаас асуугаарай."],
+  ne: ["न्यूनतम बाइ-इन", "न्यूनतम सीमा छैन", "रेक / अधिकतम सीमा", "शुक्रबार, शनिबार र सार्वजनिक बिदाको अघिल्लो रात", "असीमित (300 भन्दा बढी चिप्स)", "प्रतिदिन", "तपाईंले जम्मा गरेका चिप्स अर्को पटक आउँदासम्म राखिन्छन्। एपमा मौज्दात देखिँदैन। जान्नका लागि कर्मचारीलाई सोध्नुहोस्।"],
+  pl: ["Minimalne wpisowe", "Bez minimum", "Prowizja / limit", "W piątki, soboty i wieczory przed świętami", "Bez limitu (ponad 300 żetonów)", "za dzień", "Przechowamy Twoje żetony do następnej wizyty. Aplikacja nie pokazuje salda. O liczbę żetonów zapytaj obsługę."],
+  he: ["כניסה מינימלית", "ללא מינימום", "עמלה / תקרה", "בימי שישי, בשבתות ובערבי חג", "ללא הגבלה (מעל 300 צ׳יפים)", "ליום", "הצ׳יפים שהפקדתם נשמרים עד לביקור הבא. היתרה אינה מוצגת באפליקציה. לבירור היתרה פנו לצוות."],
+  bn: ["সর্বনিম্ন বাই-ইন", "সর্বনিম্ন সীমা নেই", "রেক / সর্বোচ্চ সীমা", "শুক্রবার, শনিবার ও সরকারি ছুটির আগের রাত", "সীমাহীন (300-এর বেশি চিপস)", "প্রতিদিন", "আপনার জমা রাখা চিপস পরের বার আসা পর্যন্ত সুরক্ষিত থাকবে। অ্যাপে ব্যালেন্স দেখা যায় না। জানতে কর্মীদের জিজ্ঞাসা করুন।"],
+  ur: ["کم از کم بائی اِن", "کوئی کم از کم حد نہیں", "ریک / بالائی حد", "جمعہ، ہفتہ اور سرکاری چھٹی سے پہلے کی رات", "لامحدود (300 سے زیادہ چپس)", "فی دن", "آپ کی چپس اگلی بار آنے تک محفوظ رہیں گی۔ تعداد ایپ میں نہیں دکھائی جاتی، اس لیے عملے سے پوچھیں۔"],
+  fa: ["حداقل ورودی", "بدون حداقل", "کارمزد / سقف", "جمعه‌ها، شنبه‌ها و شب قبل از تعطیلات رسمی", "نامحدود (بیش از 300 ژتون)", "در روز", "ژتون‌های شما تا مراجعه بعدی نزد ما می‌ماند. موجودی در برنامه نمایش داده نمی‌شود. برای اطلاع از آن از کارکنان بپرسید."],
+  sv: ["Lägsta inköp", "Ingen nedre gräns", "Rake / tak", "Fredagar, lördagar och kvällar före helgdagar", "Obegränsat (över 300 marker)", "per dag", "Vi förvarar dina marker till nästa besök. Saldot visas inte i appen. Fråga personalen hur många marker du har kvar."],
+  uk: ["Мін. бай-ін", "Без мінімуму", "Рейк / ліміт", "Щоп’ятниці, щосуботи й напередодні свят", "Без обмежень (понад 300 фішок)", "на день", "Ми зберігаємо фішки до вашого наступного візиту. Їх кількість не відображається в застосунку. Зверніться до персоналу, щоб дізнатися залишок."]
 };
 
 const ringGamePrices = {
@@ -5698,7 +6964,7 @@ function renderCashGameGuide(event) {
 function displayCount(value) {
   const raw = String(value ?? "");
   if (!/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw)) return raw;
-  return Number(raw.replaceAll(",", "")).toLocaleString(locales[currentLang]);
+  return Number(raw.replaceAll(",", "")).toLocaleString(locales[currentLang], { numberingSystem: "latn" });
 }
 
 function displayEntryFee(value) {
@@ -5721,7 +6987,17 @@ function formatChipAmount(item) {
     if (currentLang === "fr") return `${chips} ${single ? "jeton" : "jetons"}`;
     if (currentLang === "de") return `${chips} ${single ? "Chip" : "Chips"}`;
     if (currentLang === "it") return `${chips} chip`;
-    if (currentLang === "ru") return `${chips} ${russianUnit(item.chips, "фишка", "фишки", "фишек")}`;
+    if (currentLang === "ru") return `${chips} ${pluralUnit(item.chips, "фишка", "фишки", "фишек")}`;
+    if (currentLang === "uk") return `${chips} ${pluralUnit(item.chips, "фішка", "фішки", "фішок")}`;
+    if (currentLang === "pl") return `${chips} ${pluralUnit(item.chips, "żeton", "żetony", "żetonów")}`;
+    if (currentLang === "sv") return `${chips} ${single ? "mark" : "marker"}`;
+    if (currentLang === "mn") return `${chips} чип`;
+    if (currentLang === "ar") return `${chips} رقاقة`;
+    if (currentLang === "he") return `${chips} ${single ? "צ׳יפ" : "צ׳יפים"}`;
+    if (currentLang === "fa") return `${chips} ژتون`;
+    if (currentLang === "ur") return `${chips} ${single ? "چپ" : "چپس"}`;
+    if (currentLang === "ne") return `${chips} ${single ? "चिप" : "चिप्स"}`;
+    if (currentLang === "bn") return `${chips} ${single ? "চিপ" : "চিপস"}`;
     if (currentLang === "hi") return `${chips} ${single ? "चिप" : "चिप्स"}`;
     if (currentLang === "ms") return `${chips} cip`;
     if (currentLang === "tr") return `${chips} fiş`;
@@ -5748,6 +7024,16 @@ function formatChipAmount(item) {
   if (currentLang === "ms") return `Sehingga ${amount}`;
   if (currentLang === "nl") return `Maximaal ${amount}`;
   if (currentLang === "tr") return `En fazla ${amount}`;
+  if (currentLang === "ar") return `حتى ${amount}`;
+  if (currentLang === "he") return `עד ${amount}`;
+  if (currentLang === "fa") return `تا ${amount}`;
+  if (currentLang === "ur") return `${amount} تک`;
+  if (currentLang === "ne") return `${amount}सम्म`;
+  if (currentLang === "bn") return `${amount} পর্যন্ত`;
+  if (currentLang === "mn") return `${amount} хүртэл`;
+  if (currentLang === "pl") return `Do ${amount}`;
+  if (currentLang === "sv") return `Upp till ${amount}`;
+  if (currentLang === "uk") return `До ${amount}`;
   return `Up to ${amount}`;
 }
 
@@ -5766,6 +7052,15 @@ function formatYenAmount(price) {
   if (currentLang === "ptBR") return `${value} ienes`;
   if (currentLang === "ru") return `${value} иен`;
   if (currentLang === "hi") return `${value} येन`;
+  if (currentLang === "ar") return `${value} ين`;
+  if (currentLang === "he") return `${value} ין`;
+  if (currentLang === "ur") return `${value} ین`;
+  if (currentLang === "fa") return `${value} ین`;
+  if (currentLang === "ne") return `${value} येन`;
+  if (currentLang === "bn") return `${value} ইয়েন`;
+  if (currentLang === "mn") return `${value} иен`;
+  if (currentLang === "pl") return `${value} jenów`;
+  if (currentLang === "uk") return `${value} єн`;
   return `${value} yen`;
 }
 
@@ -5824,8 +7119,8 @@ function renderCashGameRates(rates, copy, isNight) {
   `;
 }
 
-function russianUnit(number, one, few, many) {
-  const form = new Intl.PluralRules("ru").select(Number(String(number).replaceAll(",", "")));
+function pluralUnit(number, one, few, many) {
+  const form = new Intl.PluralRules(locales[currentLang]).select(Number(String(number).replaceAll(",", "")));
   return { one, few, many }[form] || many;
 }
 
@@ -5833,10 +7128,14 @@ function entryRightCount(number) {
   const singular = {
     en: "entry right", es: "derecho de participación", fr: "droit de participation",
     de: "Teilnahmerecht", it: "diritto di partecipazione", ptBR: "direito de participação",
-    nl: "deelnamerecht"
+    nl: "deelnamerecht", sv: "deltagarrätt", he: "זכות השתתפות", ur: "حقِ شرکت"
   };
   let unit = number === "1" && singular[currentLang] ? singular[currentLang] : t("entryRights");
-  if (currentLang === "ru") unit = russianUnit(number, "право на участие", "права на участие", unit);
+  if (currentLang === "ru") unit = pluralUnit(number, "право на участие", "права на участие", unit);
+  if (currentLang === "uk") unit = pluralUnit(number, "право на участь", "права на участь", unit);
+  if (currentLang === "pl") unit = pluralUnit(number, "uprawnienie do udziału", "uprawnienia do udziału", unit);
+  if (currentLang === "ar") return `عدد حقوق المشاركة: ${displayCount(number)}`;
+  if (currentLang === "bn") return `${displayCount(number)}টি ${unit}`;
   if (currentLang === "ko") return `${unit} ${number}개`;
   return `${displayCount(number)}${/^(ja|zh)/.test(currentLang) ? "" : " "}${unit}`;
 }
@@ -6047,16 +7346,38 @@ window.addEventListener("pageshow", (event) => {
 window.addEventListener("focus", resumeEvents);
 window.addEventListener("online", resumeEvents);
 
-document.querySelector("#language-select")?.addEventListener("change", (event) => {
-  applyLanguage(event.target.value);
+document.querySelector("#language-select")?.addEventListener("click", () => {
+  languageDialog.showModal();
+  filterLanguages();
 });
+
+searchField?.addEventListener("input", filterLanguages);
+languageDialog?.addEventListener("click", (event) => {
+  const choice = event.target.closest("[data-language]");
+  if (choice) {
+    languageDialog.close();
+    applyLanguage(choice.dataset.language);
+  } else if (event.target === languageDialog) {
+    const box = languageDialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) languageDialog.close();
+  }
+});
+languageDialog?.addEventListener("close", () => {
+  searchField.value = "";
+  filterLanguages();
+});
+
+function selectFilter(filter) {
+  currentFilter = filter;
+  document.querySelectorAll("[data-filter]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
+  });
+}
 
 document.querySelectorAll("[data-filter]").forEach((button) => {
   button.addEventListener("click", () => {
-    currentFilter = button.dataset.filter;
-    document.querySelectorAll("[data-filter]").forEach((filterButton) => {
-      filterButton.setAttribute("aria-pressed", String(filterButton.dataset.filter === currentFilter));
-    });
+    selectFilter(button.dataset.filter);
     renderEvents();
   });
 });
@@ -6095,5 +7416,43 @@ document.addEventListener("click", (event) => {
   }
 });
 
+function enableReceptionReset() {
+  const idleTime = 3 * 60 * 1000;
+  let deadline;
+  let timer;
+  function activity() {
+    deadline = Date.now() + idleTime;
+    if (!timer) timer = setTimeout(checkIdle, idleTime);
+  }
+  function checkIdle() {
+    clearTimeout(timer);
+    timer = null;
+    if (!deadline || document.hidden) return;
+    const remaining = deadline - Date.now();
+    if (remaining > 0) {
+      timer = setTimeout(checkIdle, remaining);
+      return;
+    }
+    deadline = null;
+    document.querySelectorAll("dialog[open]").forEach(dialog => dialog.close());
+    document.querySelector("#gameid")?.classList.remove("is-expanded");
+    selectFilter("tournament");
+    currentCashGamePeriod = "day";
+    scheduleDay = selectedDate = todayInJst();
+    applyLanguage("en");
+    if (window.location.hash && window.location.protocol !== "file:") {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+  for (const type of ["pointerdown", "pointerup", "touchmove", "keydown", "input", "wheel", "scroll"]) {
+    document.addEventListener(type, activity, { passive: true, capture: true });
+  }
+  document.addEventListener("visibilitychange", checkIdle);
+  window.addEventListener("pageshow", checkIdle);
+  activity();
+}
+
+if (receptionMode) enableReceptionReset();
 applyLanguage(currentLang);
 loadEvents();

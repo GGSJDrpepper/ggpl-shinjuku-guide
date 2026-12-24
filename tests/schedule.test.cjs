@@ -10,7 +10,7 @@ const tournaments = ["2026-12-24", "2026-12-25", "2026-12-27"].map(date => ({
   category: "tournament", date, title: "Game " + date, importedAt
 }));
 
-async function guide(start, protocol = "https:") {
+async function guide(start, protocol = "https:", device = null) {
   let now = Date.parse(start + "+09:00");
   const timers = new Map();
   const listeners = {};
@@ -23,8 +23,8 @@ async function guide(start, protocol = "https:") {
     addEventListener: (name, fn) => { listeners[name] = fn; }
   };
   const page = vm.createContext({
-    document, window: { location: { protocol }, addEventListener: document.addEventListener },
-    AbortController,
+    document, window: { navigator: device, location: { protocol }, addEventListener: document.addEventListener, scrollTo() {} },
+    AbortController, URLSearchParams,
     Date: class extends Date {
       constructor(...args) { super(...(args.length ? args : [now])); }
       static now() { return now; }
@@ -116,7 +116,7 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
   }];
   await tick(5 * minute);
   const langs = vm.runInContext("Object.keys(locales)", page);
-  assert.equal(langs.length, 20);
+  assert.equal(langs.length, 30);
   for (const lang of langs) {
     page.applyLanguage(lang);
     assert.equal(list.innerHTML.match(/aria-controls="jg-guide"/g).length, 2);
@@ -135,7 +135,7 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
 test("all language options have complete page, ring game and registration copy", async () => {
   const { page, document } = await guide("2026-12-24T18:00");
   const html = readFileSync(require.resolve("../docs/index.html"), "utf8");
-  const options = [...html.matchAll(/<option value="(\w+)"/g)].map(m => m[1]).sort();
+  const options = Array.from(vm.runInContext("languageGroups.flatMap(g => g.items.map(i => i.id))", page)).sort();
   const keys = new Set([...html.matchAll(/data-i18n="(\w+)"/g), ...app.matchAll(/\bt\("(\w+)"\)/g)].map(m => m[1]));
   const { locales, translations, gameIdGuideSteps, ringGameGuideCopy } = vm.runInContext(
     "({ locales, translations, gameIdGuideSteps, ringGameGuideCopy })", page);
@@ -143,6 +143,8 @@ test("all language options have complete page, ring game and registration copy",
   for (const lang of options) {
     page.applyLanguage(lang);
     assert.equal(document.documentElement.lang, locales[lang]);
+    assert.equal(document.documentElement.dir, ["ar", "he", "fa", "ur"].includes(lang) ? "rtl" : "ltr");
+    assert.ok(vm.runInContext(`["search", "title", "empty", ...languageGroups.map(g => g.region)].every(k => pickerCopy["${lang}"][k])`, page));
     for (const key of keys) assert.ok(translations[lang][key]?.trim(), lang + ": " + key);
     assert.equal(ringGameGuideCopy[lang].filter(Boolean).length, 7);
     const steps = gameIdGuideSteps[lang];
@@ -175,7 +177,7 @@ test("PokerGuild conditions retain seat deadlines, totals and placement counts",
     page.applyLanguage(lang);
     const discount = page.tournamentTitle(offer);
     const title = page.tournamentTitle(satellite);
-    const thousand = (1000).toLocaleString(page.document.documentElement.lang);
+    const thousand = (1000).toLocaleString(page.document.documentElement.lang, { numberingSystem: "latn" });
     assert.ok(discount.includes("Friday Classic 4K") && discount.includes("2") && discount.includes(thousand));
     assert.equal(page.displayEntryFee("1,000 JPY"), thousand + " JPY");
     assert.equal(page.displayEntryFee("Free"), "Free");
@@ -196,4 +198,51 @@ test("PokerGuild conditions retain seat deadlines, totals and placement counts",
   page.applyLanguage("en");
   assert.equal(page.formatChipAmount({ chips: "1" }), "1 chip");
   assert.equal(page.entryRightCount("1"), "1 entry right");
+});
+
+test("device language preferences, Chinese variants and reception overrides", async () => {
+  const { page } = await guide("2026-12-24T18:00");
+  for (const [id, tag] of Object.entries(vm.runInContext("locales", page))) {
+    assert.equal(page.preferredLanguage(["xx", tag]), id);
+  }
+  assert.equal(page.preferredLanguage(["zh-Hant"]), "zhTW");
+  assert.equal(page.preferredLanguage(["zh-Hant-HK"]), "zhHK");
+  assert.equal(page.preferredLanguage(["zh-Hans-HK"]), "zh");
+  assert.equal(page.preferredLanguage(["fil-PH"]), "tl");
+  assert.equal(page.preferredLanguage(["xx"]), "en");
+  const ipad = { platform: "MacIntel", maxTouchPoints: 5 };
+  assert.ok(page.isReceptionDevice(ipad, ""));
+  assert.ok(page.isReceptionDevice({ userAgent: "iPad" }, ""));
+  assert.ok(!page.isReceptionDevice(ipad, "?kiosk=0"));
+  assert.ok(!page.isReceptionDevice({ platform: "MacIntel", maxTouchPoints: 0 }, ""));
+  assert.ok(page.isReceptionDevice({}, "?kiosk=1"));
+});
+
+test("reception resets after inactivity, including after sleep; personal devices do not", async () => {
+  const phone = { languages: ["ar-EG"], userAgent: "iPhone" };
+  const guest = await guide("2026-12-24T14:00", "https:", phone);
+  assert.equal(guest.document.documentElement.lang, "ar-SA");
+  guest.page.applyLanguage("pl");
+  await guest.tick(4 * minute);
+  assert.equal(guest.document.documentElement.lang, "pl-PL");
+  const ipad = { ...phone, platform: "MacIntel", maxTouchPoints: 5 };
+  const { page, document, listeners, tick, next, list } = await guide("2026-12-24T14:00", "https:", ipad);
+  assert.equal(document.documentElement.lang, "en-US");
+  page.applyLanguage("he");
+  next();
+  await tick(2 * minute);
+  listeners.pointerdown();
+  await tick(2 * minute);
+  assert.equal(document.documentElement.lang, "he-IL");
+  await tick(minute);
+  assert.equal(document.documentElement.lang, "en-US");
+  assert.match(list.innerHTML, /Game 2026-12-24/);
+  listeners.pointerdown();
+  page.applyLanguage("ne");
+  document.hidden = true;
+  listeners.visibilitychange();
+  await tick(4 * minute);
+  document.hidden = false;
+  listeners.visibilitychange();
+  assert.equal(document.documentElement.lang, "en-US");
 });

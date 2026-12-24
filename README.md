@@ -10,6 +10,15 @@ The GitHub Pages publish copy is in `docs`, because GitHub Pages can publish fro
 
 The site includes `noindex,nofollow` and `robots.txt` so search engines are asked not to index it. Anyone who has the URL can still open the site.
 
+## Language selection and reception mode
+
+The globe button opens a searchable list of 30 language and regional options. On personal devices the first supported browser language is selected, falling back to English. You can change it at any time.
+
+- [Reception link](https://ggsjdrpepper.github.io/ggpl-shinjuku-guide/?kiosk=1): starts in English on any device. After three minutes without interaction the guide closes dialogs, clears the search, collapses registration steps and returns to the top with today's tournament schedule in English.
+- [Personal link](https://ggsjdrpepper.github.io/ggpl-shinjuku-guide/?kiosk=0): uses browser language preferences without the idle reset, including on a personal iPad.
+
+Without an override, iPads use reception mode. The settings do not change the PokerGuild refresh schedule.
+
 ## Main files
 
 - `outputs/site/index.html`: page structure and content
