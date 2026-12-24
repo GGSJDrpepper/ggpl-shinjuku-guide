@@ -168,497 +168,7 @@
     "weekday": "daily",
     "source": "Store rules",
     "recurring": true,
-    "date": "2026-12-24"
-  },
-  {
-    "id": "pokerguild-T26112300019",
-    "source": "PokerGuild",
-    "sourceId": "T26112300019",
-    "category": "tournament",
-    "date": "2026-12-24",
-    "start": "13:45",
-    "late": "16:45",
-    "title": {
-      "en": "Daily Deep Stack 3K [500 JPY off if seated by the end of Lv.3]",
-      "ja": "Daily Deep Stack 3K 【Lv.3終了時までのご着席で500円引き】",
-      "zh": "Daily Deep Stack 3K 【在Lv.3结束前入座可优惠500日元】",
-      "zhTW": "Daily Deep Stack 3K 【在Lv.3結束前入座可享500日圓優惠】",
-      "zhHK": "Daily Deep Stack 3K 【於Lv.3結束前入座可享500日圓優惠】",
-      "ko": "Daily Deep Stack 3K [Lv.3 종료 전 착석 시 500엔 할인]",
-      "th": "Daily Deep Stack 3K [ลด 500 เยน หากนั่งก่อนจบ Lv.3]",
-      "vi": "Daily Deep Stack 3K [giảm 500 yên nếu ngồi trước khi Lv.3 kết thúc]",
-      "id": "Daily Deep Stack 3K [diskon 500 yen jika duduk sebelum Lv.3 berakhir]",
-      "tl": "Daily Deep Stack 3K [500 yen discount if seated before Lv.3 ends]",
-      "es": "Daily Deep Stack 3K [500 yenes de descuento si te sientas antes de terminar Lv.3]",
-      "fr": "Daily Deep Stack 3K [500 yens de réduction si assis avant la fin du Lv.3]",
-      "de": "Daily Deep Stack 3K [500 Yen Rabatt bei Sitzplatz bis Ende Lv.3]",
-      "it": "Daily Deep Stack 3K [sconto di 500 yen se ti siedi entro la fine del Lv.3]",
-      "ptBR": "Daily Deep Stack 3K [desconto de 500 ienes se sentado antes do fim do Lv.3]"
-    },
-    "description": {
-      "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 19:00. Check PokerGuild for full terms.",
-      "ja": "PokerGuildに掲載されたGoodGame Poker Live SHINJUKUのトーナメント情報です。プライズ: JG Free。終了予定: 19:00。詳細条件はPokerGuildで確認してください。",
-      "zh": "此信息来自 PokerGuild 的 GoodGame Poker Live Shinjuku 赛程。奖励: JG Free。预计结束: 19:00。完整条件请查看 PokerGuild。",
-      "zhTW": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎勵: JG Free。預計結束: 19:00。完整條件請查看 PokerGuild。",
-      "zhHK": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎賞: JG Free。預計結束: 19:00。完整條件請查看 PokerGuild。",
-      "ko": "PokerGuild의 GoodGame Poker Live Shinjuku 토너먼트 정보입니다. 프라이즈: JG Free. 종료 예정: 19:00. 자세한 조건은 PokerGuild에서 확인하세요.",
-      "th": "ข้อมูลนี้นำเข้าจาก PokerGuild สำหรับ GoodGame Poker Live Shinjuku. รางวัล: JG Free. เวลาจบโดยประมาณ: 19:00. โปรดตรวจสอบเงื่อนไขทั้งหมดใน PokerGuild.",
-      "vi": "Thông tin được nhập từ PokerGuild cho GoodGame Poker Live Shinjuku. Giải thưởng: JG Free. Dự kiến kết thúc: 19:00. Vui lòng kiểm tra điều kiện đầy đủ trên PokerGuild.",
-      "id": "Informasi ini diimpor dari PokerGuild untuk GoodGame Poker Live Shinjuku. Hadiah: JG Free. Perkiraan selesai: 19:00. Periksa PokerGuild untuk syarat lengkap.",
-      "tl": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 19:00. Check PokerGuild for full terms.",
-      "es": "Importado desde PokerGuild para GoodGame Poker Live Shinjuku. Premio: JG Free. Final estimado: 19:00. Consulta PokerGuild para ver todos los términos.",
-      "fr": "Importé depuis PokerGuild pour GoodGame Poker Live Shinjuku. Prix : JG Free. Fin estimée : 19:00. Consultez PokerGuild pour les conditions complètes.",
-      "de": "Von PokerGuild für GoodGame Poker Live Shinjuku importiert. Preis: JG Free. Voraussichtliches Ende: 19:00. Vollständige Bedingungen auf PokerGuild prüfen.",
-      "it": "Importato da PokerGuild per GoodGame Poker Live Shinjuku. Premio: JG Free. Fine prevista: 19:00. Controlla PokerGuild per i termini completi.",
-      "ptBR": "Importado do PokerGuild para GoodGame Poker Live Shinjuku. Prêmio: JG Free. Término previsto: 19:00. Confira os termos completos no PokerGuild."
-    },
-    "entry": "3,000 JPY",
-    "reEntry": "3,000 JPY",
-    "addon": "",
-    "game": "No-Limit Hold'em",
-    "stack": "30,000",
-    "prize": {
-      "en": "JG Free",
-      "ja": "JG Free",
-      "zh": "JG Free",
-      "zhTW": "JG Free",
-      "zhHK": "JG Free",
-      "ko": "JG Free",
-      "th": "JG Free",
-      "vi": "JG Free",
-      "id": "JG Free",
-      "tl": "JG Free",
-      "es": "JG Free",
-      "fr": "JG Free",
-      "de": "JG Free",
-      "it": "JG Free",
-      "ptBR": "JG Free"
-    },
-    "prizeDetails": [
-      {
-        "rank": "1",
-        "items": {
-          "en": [
-            "JG Free 20権利推薦"
-          ],
-          "ja": [
-            "JG Free 20権利推薦"
-          ],
-          "zh": [
-            "JG Free 20権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 20権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 20権利推薦"
-          ],
-          "ko": [
-            "JG Free 20権利推薦"
-          ],
-          "th": [
-            "JG Free 20権利推薦"
-          ],
-          "vi": [
-            "JG Free 20権利推薦"
-          ],
-          "id": [
-            "JG Free 20権利推薦"
-          ],
-          "tl": [
-            "JG Free 20権利推薦"
-          ],
-          "es": [
-            "JG Free 20権利推薦"
-          ],
-          "fr": [
-            "JG Free 20権利推薦"
-          ],
-          "de": [
-            "JG Free 20権利推薦"
-          ],
-          "it": [
-            "JG Free 20権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 20権利推薦"
-          ]
-        }
-      },
-      {
-        "rank": "2",
-        "items": {
-          "en": [
-            "JG Free 10権利推薦"
-          ],
-          "ja": [
-            "JG Free 10権利推薦"
-          ],
-          "zh": [
-            "JG Free 10権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 10権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 10権利推薦"
-          ],
-          "ko": [
-            "JG Free 10権利推薦"
-          ],
-          "th": [
-            "JG Free 10権利推薦"
-          ],
-          "vi": [
-            "JG Free 10権利推薦"
-          ],
-          "id": [
-            "JG Free 10権利推薦"
-          ],
-          "tl": [
-            "JG Free 10権利推薦"
-          ],
-          "es": [
-            "JG Free 10権利推薦"
-          ],
-          "fr": [
-            "JG Free 10権利推薦"
-          ],
-          "de": [
-            "JG Free 10権利推薦"
-          ],
-          "it": [
-            "JG Free 10権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 10権利推薦"
-          ]
-        }
-      },
-      {
-        "rank": "3",
-        "items": {
-          "en": [
-            "JG Free 5権利推薦"
-          ],
-          "ja": [
-            "JG Free 5権利推薦"
-          ],
-          "zh": [
-            "JG Free 5権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 5権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 5権利推薦"
-          ],
-          "ko": [
-            "JG Free 5権利推薦"
-          ],
-          "th": [
-            "JG Free 5権利推薦"
-          ],
-          "vi": [
-            "JG Free 5権利推薦"
-          ],
-          "id": [
-            "JG Free 5権利推薦"
-          ],
-          "tl": [
-            "JG Free 5権利推薦"
-          ],
-          "es": [
-            "JG Free 5権利推薦"
-          ],
-          "fr": [
-            "JG Free 5権利推薦"
-          ],
-          "de": [
-            "JG Free 5権利推薦"
-          ],
-          "it": [
-            "JG Free 5権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 5権利推薦"
-          ]
-        }
-      }
-    ],
-    "end": "19:00",
-    "link": "https://pokerguild.jp/en/tournaments/T26112300019",
-    "importedAt": "2026-12-24T18:45:25+09:00"
-  },
-  {
-    "id": "pokerguild-T26112300027",
-    "source": "PokerGuild",
-    "sourceId": "T26112300027",
-    "category": "tournament",
-    "date": "2026-12-24",
-    "start": "17:45",
-    "late": "20:55",
-    "title": {
-      "en": "Thursday Double Stack 3K [1,000 JPY off if seated by the end of Lv.2]",
-      "ja": "Thursday Double Stack 3K【Lv.2終了時までのご着席で1,000円引き】",
-      "zh": "Thursday Double Stack 3K【在Lv.2结束前入座可优惠1,000日元】",
-      "zhTW": "Thursday Double Stack 3K【在Lv.2結束前入座可享1,000日圓優惠】",
-      "zhHK": "Thursday Double Stack 3K【於Lv.2結束前入座可享1,000日圓優惠】",
-      "ko": "Thursday Double Stack 3K [Lv.2 종료 전 착석 시 1,000엔 할인]",
-      "th": "Thursday Double Stack 3K [ลด 1,000 เยน หากนั่งก่อนจบ Lv.2]",
-      "vi": "Thursday Double Stack 3K [giảm 1.000 yên nếu ngồi trước khi Lv.2 kết thúc]",
-      "id": "Thursday Double Stack 3K [diskon 1.000 yen jika duduk sebelum Lv.2 berakhir]",
-      "tl": "Thursday Double Stack 3K [1,000 yen discount if seated before Lv.2 ends]",
-      "es": "Thursday Double Stack 3K [1.000 yenes de descuento si te sientas antes de terminar Lv.2]",
-      "fr": "Thursday Double Stack 3K [1 000 yens de réduction si assis avant la fin du Lv.2]",
-      "de": "Thursday Double Stack 3K [1.000 Yen Rabatt bei Sitzplatz bis Ende Lv.2]",
-      "it": "Thursday Double Stack 3K [sconto di 1.000 yen se ti siedi entro la fine del Lv.2]",
-      "ptBR": "Thursday Double Stack 3K [desconto de 1.000 ienes se sentado antes do fim do Lv.2]"
-    },
-    "description": {
-      "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 23:15. Check PokerGuild for full terms.",
-      "ja": "PokerGuildに掲載されたGoodGame Poker Live SHINJUKUのトーナメント情報です。プライズ: JG Free。終了予定: 23:15。詳細条件はPokerGuildで確認してください。",
-      "zh": "此信息来自 PokerGuild 的 GoodGame Poker Live Shinjuku 赛程。奖励: JG Free。预计结束: 23:15。完整条件请查看 PokerGuild。",
-      "zhTW": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎勵: JG Free。預計結束: 23:15。完整條件請查看 PokerGuild。",
-      "zhHK": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎賞: JG Free。預計結束: 23:15。完整條件請查看 PokerGuild。",
-      "ko": "PokerGuild의 GoodGame Poker Live Shinjuku 토너먼트 정보입니다. 프라이즈: JG Free. 종료 예정: 23:15. 자세한 조건은 PokerGuild에서 확인하세요.",
-      "th": "ข้อมูลนี้นำเข้าจาก PokerGuild สำหรับ GoodGame Poker Live Shinjuku. รางวัล: JG Free. เวลาจบโดยประมาณ: 23:15. โปรดตรวจสอบเงื่อนไขทั้งหมดใน PokerGuild.",
-      "vi": "Thông tin được nhập từ PokerGuild cho GoodGame Poker Live Shinjuku. Giải thưởng: JG Free. Dự kiến kết thúc: 23:15. Vui lòng kiểm tra điều kiện đầy đủ trên PokerGuild.",
-      "id": "Informasi ini diimpor dari PokerGuild untuk GoodGame Poker Live Shinjuku. Hadiah: JG Free. Perkiraan selesai: 23:15. Periksa PokerGuild untuk syarat lengkap.",
-      "tl": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 23:15. Check PokerGuild for full terms.",
-      "es": "Importado desde PokerGuild para GoodGame Poker Live Shinjuku. Premio: JG Free. Final estimado: 23:15. Consulta PokerGuild para ver todos los términos.",
-      "fr": "Importé depuis PokerGuild pour GoodGame Poker Live Shinjuku. Prix : JG Free. Fin estimée : 23:15. Consultez PokerGuild pour les conditions complètes.",
-      "de": "Von PokerGuild für GoodGame Poker Live Shinjuku importiert. Preis: JG Free. Voraussichtliches Ende: 23:15. Vollständige Bedingungen auf PokerGuild prüfen.",
-      "it": "Importato da PokerGuild per GoodGame Poker Live Shinjuku. Premio: JG Free. Fine prevista: 23:15. Controlla PokerGuild per i termini completi.",
-      "ptBR": "Importado do PokerGuild para GoodGame Poker Live Shinjuku. Prêmio: JG Free. Término previsto: 23:15. Confira os termos completos no PokerGuild."
-    },
-    "entry": "3,000 JPY",
-    "reEntry": "3,000 JPY",
-    "addon": "",
-    "game": "No-Limit Hold'em",
-    "stack": "20,000",
-    "prize": {
-      "en": "JG Free",
-      "ja": "JG Free",
-      "zh": "JG Free",
-      "zhTW": "JG Free",
-      "zhHK": "JG Free",
-      "ko": "JG Free",
-      "th": "JG Free",
-      "vi": "JG Free",
-      "id": "JG Free",
-      "tl": "JG Free",
-      "es": "JG Free",
-      "fr": "JG Free",
-      "de": "JG Free",
-      "it": "JG Free",
-      "ptBR": "JG Free"
-    },
-    "prizeDetails": [
-      {
-        "rank": "1",
-        "items": {
-          "en": [
-            "JG Free 20権利推薦"
-          ],
-          "ja": [
-            "JG Free 20権利推薦"
-          ],
-          "zh": [
-            "JG Free 20権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 20権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 20権利推薦"
-          ],
-          "ko": [
-            "JG Free 20権利推薦"
-          ],
-          "th": [
-            "JG Free 20権利推薦"
-          ],
-          "vi": [
-            "JG Free 20権利推薦"
-          ],
-          "id": [
-            "JG Free 20権利推薦"
-          ],
-          "tl": [
-            "JG Free 20権利推薦"
-          ],
-          "es": [
-            "JG Free 20権利推薦"
-          ],
-          "fr": [
-            "JG Free 20権利推薦"
-          ],
-          "de": [
-            "JG Free 20権利推薦"
-          ],
-          "it": [
-            "JG Free 20権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 20権利推薦"
-          ]
-        }
-      },
-      {
-        "rank": "2",
-        "items": {
-          "en": [
-            "JG Free 12権利推薦"
-          ],
-          "ja": [
-            "JG Free 12権利推薦"
-          ],
-          "zh": [
-            "JG Free 12権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 12権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 12権利推薦"
-          ],
-          "ko": [
-            "JG Free 12権利推薦"
-          ],
-          "th": [
-            "JG Free 12権利推薦"
-          ],
-          "vi": [
-            "JG Free 12権利推薦"
-          ],
-          "id": [
-            "JG Free 12権利推薦"
-          ],
-          "tl": [
-            "JG Free 12権利推薦"
-          ],
-          "es": [
-            "JG Free 12権利推薦"
-          ],
-          "fr": [
-            "JG Free 12権利推薦"
-          ],
-          "de": [
-            "JG Free 12権利推薦"
-          ],
-          "it": [
-            "JG Free 12権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 12権利推薦"
-          ]
-        }
-      },
-      {
-        "rank": "3",
-        "items": {
-          "en": [
-            "JG Free 8権利推薦"
-          ],
-          "ja": [
-            "JG Free 8権利推薦"
-          ],
-          "zh": [
-            "JG Free 8権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 8権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 8権利推薦"
-          ],
-          "ko": [
-            "JG Free 8権利推薦"
-          ],
-          "th": [
-            "JG Free 8権利推薦"
-          ],
-          "vi": [
-            "JG Free 8権利推薦"
-          ],
-          "id": [
-            "JG Free 8権利推薦"
-          ],
-          "tl": [
-            "JG Free 8権利推薦"
-          ],
-          "es": [
-            "JG Free 8権利推薦"
-          ],
-          "fr": [
-            "JG Free 8権利推薦"
-          ],
-          "de": [
-            "JG Free 8権利推薦"
-          ],
-          "it": [
-            "JG Free 8権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 8権利推薦"
-          ]
-        }
-      },
-      {
-        "rank": "4",
-        "items": {
-          "en": [
-            "JG Free 5権利推薦"
-          ],
-          "ja": [
-            "JG Free 5権利推薦"
-          ],
-          "zh": [
-            "JG Free 5権利推薦"
-          ],
-          "zhTW": [
-            "JG Free 5権利推薦"
-          ],
-          "zhHK": [
-            "JG Free 5権利推薦"
-          ],
-          "ko": [
-            "JG Free 5権利推薦"
-          ],
-          "th": [
-            "JG Free 5権利推薦"
-          ],
-          "vi": [
-            "JG Free 5権利推薦"
-          ],
-          "id": [
-            "JG Free 5権利推薦"
-          ],
-          "tl": [
-            "JG Free 5権利推薦"
-          ],
-          "es": [
-            "JG Free 5権利推薦"
-          ],
-          "fr": [
-            "JG Free 5権利推薦"
-          ],
-          "de": [
-            "JG Free 5権利推薦"
-          ],
-          "it": [
-            "JG Free 5権利推薦"
-          ],
-          "ptBR": [
-            "JG Free 5権利推薦"
-          ]
-        }
-      }
-    ],
-    "end": "23:15",
-    "link": "https://pokerguild.jp/en/tournaments/T26112300027",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "date": "2026-12-25"
   },
   {
     "id": "pokerguild-T26112300020",
@@ -878,7 +388,7 @@
     ],
     "end": "19:00",
     "link": "https://pokerguild.jp/en/tournaments/T26112300020",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26112300021",
@@ -1098,7 +608,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26112300021",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26112300022",
@@ -1318,7 +828,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26112300022",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26112300024",
@@ -1538,7 +1048,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26112300024",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26112300023",
@@ -1758,7 +1268,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26112300023",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26112300025",
@@ -1878,7 +1388,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26112300025",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000003",
@@ -2098,7 +1608,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000003",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000009",
@@ -2318,7 +1828,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26113000009",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000004",
@@ -2538,7 +2048,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000004",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000010",
@@ -2658,7 +2168,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26113000010",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000016",
@@ -2878,7 +2388,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000016",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000011",
@@ -3098,7 +2608,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26113000011",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000006",
@@ -3318,7 +2828,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000006",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000007",
@@ -3538,7 +3048,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000007",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000012",
@@ -3758,7 +3268,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26113000012",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000008",
@@ -3978,7 +3488,7 @@
     ],
     "end": "19:30",
     "link": "https://pokerguild.jp/en/tournaments/T26113000008",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26113000013",
@@ -4198,7 +3708,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26113000013",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700005",
@@ -4418,7 +3928,7 @@
     ],
     "end": "19:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700005",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700006",
@@ -4638,7 +4148,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700006",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700007",
@@ -4858,7 +4368,7 @@
     ],
     "end": "19:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700007",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700008",
@@ -4978,7 +4488,7 @@
     ],
     "end": "23:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700008",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700009",
@@ -5198,7 +4708,7 @@
     ],
     "end": "19:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700009",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700010",
@@ -5418,7 +4928,7 @@
     ],
     "end": "23:15",
     "link": "https://pokerguild.jp/en/tournaments/T26120700010",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700011",
@@ -5638,7 +5148,7 @@
     ],
     "end": "19:00",
     "link": "https://pokerguild.jp/en/tournaments/T26120700011",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
   },
   {
     "id": "pokerguild-T26120700012",
@@ -5908,6 +5418,446 @@
     ],
     "end": "23:15",
     "link": "https://pokerguild.jp/en/tournaments/T26120700012",
-    "importedAt": "2026-12-24T18:45:25+09:00"
+    "importedAt": "2026-12-25T05:26:02+09:00"
+  },
+  {
+    "id": "pokerguild-T26120700013",
+    "source": "PokerGuild",
+    "sourceId": "T26120700013",
+    "category": "tournament",
+    "date": "2027-01-08",
+    "start": "13:45",
+    "late": "16:45",
+    "title": {
+      "en": "Daily Deep Stack 3K [500 JPY off if seated by the end of Lv.3]",
+      "ja": "Daily Deep Stack 3K 【Lv.3終了時までのご着席で500円引き】",
+      "zh": "Daily Deep Stack 3K 【在Lv.3结束前入座可优惠500日元】",
+      "zhTW": "Daily Deep Stack 3K 【在Lv.3結束前入座可享500日圓優惠】",
+      "zhHK": "Daily Deep Stack 3K 【於Lv.3結束前入座可享500日圓優惠】",
+      "ko": "Daily Deep Stack 3K [Lv.3 종료 전 착석 시 500엔 할인]",
+      "th": "Daily Deep Stack 3K [ลด 500 เยน หากนั่งก่อนจบ Lv.3]",
+      "vi": "Daily Deep Stack 3K [giảm 500 yên nếu ngồi trước khi Lv.3 kết thúc]",
+      "id": "Daily Deep Stack 3K [diskon 500 yen jika duduk sebelum Lv.3 berakhir]",
+      "tl": "Daily Deep Stack 3K [500 yen discount if seated before Lv.3 ends]",
+      "es": "Daily Deep Stack 3K [500 yenes de descuento si te sientas antes de terminar Lv.3]",
+      "fr": "Daily Deep Stack 3K [500 yens de réduction si assis avant la fin du Lv.3]",
+      "de": "Daily Deep Stack 3K [500 Yen Rabatt bei Sitzplatz bis Ende Lv.3]",
+      "it": "Daily Deep Stack 3K [sconto di 500 yen se ti siedi entro la fine del Lv.3]",
+      "ptBR": "Daily Deep Stack 3K [desconto de 500 ienes se sentado antes do fim do Lv.3]"
+    },
+    "description": {
+      "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 19:00. Check PokerGuild for full terms.",
+      "ja": "PokerGuildに掲載されたGoodGame Poker Live SHINJUKUのトーナメント情報です。プライズ: JG Free。終了予定: 19:00。詳細条件はPokerGuildで確認してください。",
+      "zh": "此信息来自 PokerGuild 的 GoodGame Poker Live Shinjuku 赛程。奖励: JG Free。预计结束: 19:00。完整条件请查看 PokerGuild。",
+      "zhTW": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎勵: JG Free。預計結束: 19:00。完整條件請查看 PokerGuild。",
+      "zhHK": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎賞: JG Free。預計結束: 19:00。完整條件請查看 PokerGuild。",
+      "ko": "PokerGuild의 GoodGame Poker Live Shinjuku 토너먼트 정보입니다. 프라이즈: JG Free. 종료 예정: 19:00. 자세한 조건은 PokerGuild에서 확인하세요.",
+      "th": "ข้อมูลนี้นำเข้าจาก PokerGuild สำหรับ GoodGame Poker Live Shinjuku. รางวัล: JG Free. เวลาจบโดยประมาณ: 19:00. โปรดตรวจสอบเงื่อนไขทั้งหมดใน PokerGuild.",
+      "vi": "Thông tin được nhập từ PokerGuild cho GoodGame Poker Live Shinjuku. Giải thưởng: JG Free. Dự kiến kết thúc: 19:00. Vui lòng kiểm tra điều kiện đầy đủ trên PokerGuild.",
+      "id": "Informasi ini diimpor dari PokerGuild untuk GoodGame Poker Live Shinjuku. Hadiah: JG Free. Perkiraan selesai: 19:00. Periksa PokerGuild untuk syarat lengkap.",
+      "tl": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 19:00. Check PokerGuild for full terms.",
+      "es": "Importado desde PokerGuild para GoodGame Poker Live Shinjuku. Premio: JG Free. Final estimado: 19:00. Consulta PokerGuild para ver todos los términos.",
+      "fr": "Importé depuis PokerGuild pour GoodGame Poker Live Shinjuku. Prix : JG Free. Fin estimée : 19:00. Consultez PokerGuild pour les conditions complètes.",
+      "de": "Von PokerGuild für GoodGame Poker Live Shinjuku importiert. Preis: JG Free. Voraussichtliches Ende: 19:00. Vollständige Bedingungen auf PokerGuild prüfen.",
+      "it": "Importato da PokerGuild per GoodGame Poker Live Shinjuku. Premio: JG Free. Fine prevista: 19:00. Controlla PokerGuild per i termini completi.",
+      "ptBR": "Importado do PokerGuild para GoodGame Poker Live Shinjuku. Prêmio: JG Free. Término previsto: 19:00. Confira os termos completos no PokerGuild."
+    },
+    "entry": "3,000 JPY",
+    "reEntry": "3,000 JPY",
+    "addon": "",
+    "game": "No-Limit Hold'em",
+    "stack": "30,000",
+    "prize": {
+      "en": "JG Free",
+      "ja": "JG Free",
+      "zh": "JG Free",
+      "zhTW": "JG Free",
+      "zhHK": "JG Free",
+      "ko": "JG Free",
+      "th": "JG Free",
+      "vi": "JG Free",
+      "id": "JG Free",
+      "tl": "JG Free",
+      "es": "JG Free",
+      "fr": "JG Free",
+      "de": "JG Free",
+      "it": "JG Free",
+      "ptBR": "JG Free"
+    },
+    "prizeDetails": [
+      {
+        "rank": "1",
+        "items": {
+          "en": [
+            "JG Free 20権利推薦"
+          ],
+          "ja": [
+            "JG Free 20権利推薦"
+          ],
+          "zh": [
+            "JG Free 20権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 20権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 20権利推薦"
+          ],
+          "ko": [
+            "JG Free 20権利推薦"
+          ],
+          "th": [
+            "JG Free 20権利推薦"
+          ],
+          "vi": [
+            "JG Free 20権利推薦"
+          ],
+          "id": [
+            "JG Free 20権利推薦"
+          ],
+          "tl": [
+            "JG Free 20権利推薦"
+          ],
+          "es": [
+            "JG Free 20権利推薦"
+          ],
+          "fr": [
+            "JG Free 20権利推薦"
+          ],
+          "de": [
+            "JG Free 20権利推薦"
+          ],
+          "it": [
+            "JG Free 20権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 20権利推薦"
+          ]
+        }
+      },
+      {
+        "rank": "2",
+        "items": {
+          "en": [
+            "JG Free 10権利推薦"
+          ],
+          "ja": [
+            "JG Free 10権利推薦"
+          ],
+          "zh": [
+            "JG Free 10権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 10権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 10権利推薦"
+          ],
+          "ko": [
+            "JG Free 10権利推薦"
+          ],
+          "th": [
+            "JG Free 10権利推薦"
+          ],
+          "vi": [
+            "JG Free 10権利推薦"
+          ],
+          "id": [
+            "JG Free 10権利推薦"
+          ],
+          "tl": [
+            "JG Free 10権利推薦"
+          ],
+          "es": [
+            "JG Free 10権利推薦"
+          ],
+          "fr": [
+            "JG Free 10権利推薦"
+          ],
+          "de": [
+            "JG Free 10権利推薦"
+          ],
+          "it": [
+            "JG Free 10権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 10権利推薦"
+          ]
+        }
+      },
+      {
+        "rank": "3",
+        "items": {
+          "en": [
+            "JG Free 5権利推薦"
+          ],
+          "ja": [
+            "JG Free 5権利推薦"
+          ],
+          "zh": [
+            "JG Free 5権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 5権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 5権利推薦"
+          ],
+          "ko": [
+            "JG Free 5権利推薦"
+          ],
+          "th": [
+            "JG Free 5権利推薦"
+          ],
+          "vi": [
+            "JG Free 5権利推薦"
+          ],
+          "id": [
+            "JG Free 5権利推薦"
+          ],
+          "tl": [
+            "JG Free 5権利推薦"
+          ],
+          "es": [
+            "JG Free 5権利推薦"
+          ],
+          "fr": [
+            "JG Free 5権利推薦"
+          ],
+          "de": [
+            "JG Free 5権利推薦"
+          ],
+          "it": [
+            "JG Free 5権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 5権利推薦"
+          ]
+        }
+      }
+    ],
+    "end": "19:00",
+    "link": "https://pokerguild.jp/en/tournaments/T26120700013",
+    "importedAt": "2026-12-25T05:26:02+09:00"
+  },
+  {
+    "id": "pokerguild-T26120700014",
+    "source": "PokerGuild",
+    "sourceId": "T26120700014",
+    "category": "tournament",
+    "date": "2027-01-08",
+    "start": "17:45",
+    "late": "20:55",
+    "title": {
+      "en": "Friday Classic 4K [1,000 JPY off if seated by the end of Lv.2]",
+      "ja": "Friday Classic 4K 【Lv.2終了時までのご着席で1,000円引き】",
+      "zh": "Friday Classic 4K 【在Lv.2结束前入座可优惠1,000日元】",
+      "zhTW": "Friday Classic 4K 【在Lv.2結束前入座可享1,000日圓優惠】",
+      "zhHK": "Friday Classic 4K 【於Lv.2結束前入座可享1,000日圓優惠】",
+      "ko": "Friday Classic 4K [Lv.2 종료 전 착석 시 1,000엔 할인]",
+      "th": "Friday Classic 4K [ลด 1,000 เยน หากนั่งก่อนจบ Lv.2]",
+      "vi": "Friday Classic 4K [giảm 1.000 yên nếu ngồi trước khi Lv.2 kết thúc]",
+      "id": "Friday Classic 4K [diskon 1.000 yen jika duduk sebelum Lv.2 berakhir]",
+      "tl": "Friday Classic 4K [1,000 yen discount if seated before Lv.2 ends]",
+      "es": "Friday Classic 4K [1.000 yenes de descuento si te sientas antes de terminar Lv.2]",
+      "fr": "Friday Classic 4K [1 000 yens de réduction si assis avant la fin du Lv.2]",
+      "de": "Friday Classic 4K [1.000 Yen Rabatt bei Sitzplatz bis Ende Lv.2]",
+      "it": "Friday Classic 4K [sconto di 1.000 yen se ti siedi entro la fine del Lv.2]",
+      "ptBR": "Friday Classic 4K [desconto de 1.000 ienes se sentado antes do fim do Lv.2]"
+    },
+    "description": {
+      "en": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 23:00. Check PokerGuild for full terms.",
+      "ja": "PokerGuildに掲載されたGoodGame Poker Live SHINJUKUのトーナメント情報です。プライズ: JG Free。終了予定: 23:00。詳細条件はPokerGuildで確認してください。",
+      "zh": "此信息来自 PokerGuild 的 GoodGame Poker Live Shinjuku 赛程。奖励: JG Free。预计结束: 23:00。完整条件请查看 PokerGuild。",
+      "zhTW": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎勵: JG Free。預計結束: 23:00。完整條件請查看 PokerGuild。",
+      "zhHK": "此資訊來自 PokerGuild 的 GoodGame Poker Live Shinjuku 賽程。獎賞: JG Free。預計結束: 23:00。完整條件請查看 PokerGuild。",
+      "ko": "PokerGuild의 GoodGame Poker Live Shinjuku 토너먼트 정보입니다. 프라이즈: JG Free. 종료 예정: 23:00. 자세한 조건은 PokerGuild에서 확인하세요.",
+      "th": "ข้อมูลนี้นำเข้าจาก PokerGuild สำหรับ GoodGame Poker Live Shinjuku. รางวัล: JG Free. เวลาจบโดยประมาณ: 23:00. โปรดตรวจสอบเงื่อนไขทั้งหมดใน PokerGuild.",
+      "vi": "Thông tin được nhập từ PokerGuild cho GoodGame Poker Live Shinjuku. Giải thưởng: JG Free. Dự kiến kết thúc: 23:00. Vui lòng kiểm tra điều kiện đầy đủ trên PokerGuild.",
+      "id": "Informasi ini diimpor dari PokerGuild untuk GoodGame Poker Live Shinjuku. Hadiah: JG Free. Perkiraan selesai: 23:00. Periksa PokerGuild untuk syarat lengkap.",
+      "tl": "Imported from PokerGuild for GoodGame Poker Live Shinjuku. Prize: JG Free. Expected end: 23:00. Check PokerGuild for full terms.",
+      "es": "Importado desde PokerGuild para GoodGame Poker Live Shinjuku. Premio: JG Free. Final estimado: 23:00. Consulta PokerGuild para ver todos los términos.",
+      "fr": "Importé depuis PokerGuild pour GoodGame Poker Live Shinjuku. Prix : JG Free. Fin estimée : 23:00. Consultez PokerGuild pour les conditions complètes.",
+      "de": "Von PokerGuild für GoodGame Poker Live Shinjuku importiert. Preis: JG Free. Voraussichtliches Ende: 23:00. Vollständige Bedingungen auf PokerGuild prüfen.",
+      "it": "Importato da PokerGuild per GoodGame Poker Live Shinjuku. Premio: JG Free. Fine prevista: 23:00. Controlla PokerGuild per i termini completi.",
+      "ptBR": "Importado do PokerGuild para GoodGame Poker Live Shinjuku. Prêmio: JG Free. Término previsto: 23:00. Confira os termos completos no PokerGuild."
+    },
+    "entry": "4,000 JPY",
+    "reEntry": "4,000 JPY",
+    "addon": "",
+    "game": "No-Limit Hold'em",
+    "stack": "30,000",
+    "prize": {
+      "en": "JG Free",
+      "ja": "JG Free",
+      "zh": "JG Free",
+      "zhTW": "JG Free",
+      "zhHK": "JG Free",
+      "ko": "JG Free",
+      "th": "JG Free",
+      "vi": "JG Free",
+      "id": "JG Free",
+      "tl": "JG Free",
+      "es": "JG Free",
+      "fr": "JG Free",
+      "de": "JG Free",
+      "it": "JG Free",
+      "ptBR": "JG Free"
+    },
+    "prizeDetails": [
+      {
+        "rank": "1",
+        "items": {
+          "en": [
+            "JG Free 30権利推薦"
+          ],
+          "ja": [
+            "JG Free 30権利推薦"
+          ],
+          "zh": [
+            "JG Free 30権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 30権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 30権利推薦"
+          ],
+          "ko": [
+            "JG Free 30権利推薦"
+          ],
+          "th": [
+            "JG Free 30権利推薦"
+          ],
+          "vi": [
+            "JG Free 30権利推薦"
+          ],
+          "id": [
+            "JG Free 30権利推薦"
+          ],
+          "tl": [
+            "JG Free 30権利推薦"
+          ],
+          "es": [
+            "JG Free 30権利推薦"
+          ],
+          "fr": [
+            "JG Free 30権利推薦"
+          ],
+          "de": [
+            "JG Free 30権利推薦"
+          ],
+          "it": [
+            "JG Free 30権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 30権利推薦"
+          ]
+        }
+      },
+      {
+        "rank": "2",
+        "items": {
+          "en": [
+            "JG Free 12権利推薦"
+          ],
+          "ja": [
+            "JG Free 12権利推薦"
+          ],
+          "zh": [
+            "JG Free 12権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 12権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 12権利推薦"
+          ],
+          "ko": [
+            "JG Free 12権利推薦"
+          ],
+          "th": [
+            "JG Free 12権利推薦"
+          ],
+          "vi": [
+            "JG Free 12権利推薦"
+          ],
+          "id": [
+            "JG Free 12権利推薦"
+          ],
+          "tl": [
+            "JG Free 12権利推薦"
+          ],
+          "es": [
+            "JG Free 12権利推薦"
+          ],
+          "fr": [
+            "JG Free 12権利推薦"
+          ],
+          "de": [
+            "JG Free 12権利推薦"
+          ],
+          "it": [
+            "JG Free 12権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 12権利推薦"
+          ]
+        }
+      },
+      {
+        "rank": "3",
+        "items": {
+          "en": [
+            "JG Free 8権利推薦"
+          ],
+          "ja": [
+            "JG Free 8権利推薦"
+          ],
+          "zh": [
+            "JG Free 8権利推薦"
+          ],
+          "zhTW": [
+            "JG Free 8権利推薦"
+          ],
+          "zhHK": [
+            "JG Free 8権利推薦"
+          ],
+          "ko": [
+            "JG Free 8権利推薦"
+          ],
+          "th": [
+            "JG Free 8権利推薦"
+          ],
+          "vi": [
+            "JG Free 8権利推薦"
+          ],
+          "id": [
+            "JG Free 8権利推薦"
+          ],
+          "tl": [
+            "JG Free 8権利推薦"
+          ],
+          "es": [
+            "JG Free 8権利推薦"
+          ],
+          "fr": [
+            "JG Free 8権利推薦"
+          ],
+          "de": [
+            "JG Free 8権利推薦"
+          ],
+          "it": [
+            "JG Free 8権利推薦"
+          ],
+          "ptBR": [
+            "JG Free 8権利推薦"
+          ]
+        }
+      }
+    ],
+    "end": "23:00",
+    "link": "https://pokerguild.jp/en/tournaments/T26120700014",
+    "importedAt": "2026-12-25T05:26:02+09:00"
   }
 ]
