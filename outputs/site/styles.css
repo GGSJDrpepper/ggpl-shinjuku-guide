@@ -1657,6 +1657,44 @@ html:has(#jg-guide[open]) {
   margin: 0;
 }
 
+.jg-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 265px;
+  gap: 28px;
+  align-items: center;
+}
+
+.jg-line {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  color: #006b3e;
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  text-wrap: balance;
+}
+
+.jg-line img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 265px;
+  background: white;
+}
+
+.jg-line > span {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.jg-line:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
 .jg-content ol {
   margin: 24px 0 4px;
   list-style: none;
@@ -1716,6 +1754,9 @@ html:has(#jg-guide[open]) {
   .jg-content h2 { font-size: 26px; }
   .jg-content h3 { font-size: 18px; }
   .jg-content li { padding-left: 42px; }
+  .jg-intro { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .jg-line { justify-self: center; }
+  .jg-line img { max-width: 212px; }
 }
 
 .empty-state {

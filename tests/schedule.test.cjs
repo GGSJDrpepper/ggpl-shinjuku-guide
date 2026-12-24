@@ -123,7 +123,7 @@ test("JG Free nominations and the guide use the selected language, not JOPT tick
     assert.match(list.innerHTML, /JG Free · [^<]*20/);
     assert.doesNotMatch(list.innerHTML, />[^<]*\bprize\b|プライズ/i);
     if (lang !== "ja") assert.doesNotMatch(list.innerHTML, /権利/);
-    for (const key of ["jgTitle", "jgIntro", "jgApplyText", "jgCheckText", "jgPlayText", "jgExample", "jgClose"]) {
+    for (const key of ["jgTitle", "jgIntro", "jgLine", "jgRegister", "jgApplyText", "jgCheckText", "jgPlayText", "jgExample", "jgClose"]) {
       assert.ok(page.t(key) && page.t(key) !== key);
       if (lang !== "en") assert.notEqual(page.t(key), vm.runInContext(`translations.en.${key}`, page));
     }
